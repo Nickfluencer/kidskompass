@@ -1,0 +1,1064 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<style>/* aus äußerem Kopf übernommen (Normalisierung 19.11.2026) */
+/* v4 Karten: Aktivität als Überschrift. Top 3 mit farbiger Fläche (.full), Liste als schlichte Zeilen (.row); Details hinter Antippen */
+.card.k4,.alt .card.k4{display:block;padding:0;overflow:hidden;border:1px solid var(--line);background:var(--surface);box-shadow:none;border-radius:22px}
+.top3 .card.k4{border:1px solid #ffd9b8;box-shadow:0 6px 24px -14px rgba(120,70,20,.4);background:#fff;border-radius:26px}
+.k4.in{--kb:var(--sky);--kf:var(--sky-strong);--kd:#1d4a73}
+.k4.out{--kb:var(--sage);--kf:#8a6400;--kd:#5c4300}
+.k4.ev{--kb:var(--peach-soft);--kf:var(--warn);--kd:#7a3610}
+.k-hero{background:var(--kb);padding:14px 16px 16px}
+.k-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;min-height:34px}
+.k-badges{display:flex;flex-wrap:wrap;gap:6px}
+.kb{background:#fff;color:var(--kd);border-radius:999px;padding:3px 10px;font-size:.76rem;font-weight:800;white-space:nowrap}
+.k-mark{flex:none;width:38px;height:38px;border-radius:50%;border:0;background:#fff;color:var(--kf);font-size:1.15rem;line-height:1;cursor:pointer}
+.k-mark[aria-pressed="true"]{background:var(--kf);color:#fff}
+.k-title{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin-top:18px}
+.k4 h3{font-family:var(--display);font-weight:600;font-size:1.4rem;line-height:1.18;margin:0;color:var(--kd);overflow-wrap:anywhere;text-wrap:balance}
+.k4 .rank{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--kf);color:#fff;font-size:.82rem;font-weight:700;margin-right:7px;vertical-align:3px;font-family:var(--body)}
+.k-sub{font-size:.86rem;font-weight:700;color:var(--kf);margin-top:4px}
+.k-emo{font-size:2rem;line-height:1;flex:none}
+.k-main{padding:12px 16px 14px}
+.k-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.k-two>div,.k-facts>div{background:var(--bg);border-radius:14px;padding:8px 10px;min-width:0}
+.k-two small,.k-facts small{display:block;font-size:.68rem;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.k-two b{display:block;font-size:.98rem;font-weight:800;line-height:1.25}
+.okc{color:var(--ok)} .noc{color:#a33a3a} .wac{color:var(--warn)}
+.k-act{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-top:10px}
+.k-btn{display:flex;align-items:center;justify-content:center;gap:6px;height:44px;padding:0 14px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);font-weight:800;font-size:.9rem;text-decoration:none;cursor:pointer;white-space:nowrap}
+.k-btn.pri{background:var(--sky-strong);border-color:var(--sky-strong);color:#fff}
+.k-btn[aria-pressed="true"]{background:#e9f7ef;border-color:#bfe3cd;color:var(--ok)}
+.k-btn i{font-style:normal;display:inline-block;transition:transform .2s}
+.k4.open .k-btn i,.k4.open .k-chev{transform:rotate(180deg)}
+.k-rowbtn{display:flex;align-items:center;gap:12px;width:100%;padding:11px 14px;border:0;background:none;text-align:left;cursor:pointer;color:var(--ink)}
+.k-ric{flex:none;width:42px;height:42px;border-radius:13px;background:var(--kb);display:grid;place-items:center;font-size:1.3rem}
+.k-rt{flex:1;min-width:0;display:grid;gap:1px}
+.k-rt b{font-family:var(--display);font-weight:600;font-size:1rem;line-height:1.25;overflow-wrap:anywhere}
+.k-rt span{font-size:.82rem;color:var(--muted);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.k-rt .k-rs{color:var(--ink);font-weight:700;white-space:normal}
+.k-star{flex:none;color:var(--warn);font-size:1rem}
+.k4:not(.gem) .k-star{display:none}
+.k-chev{flex:none;color:var(--muted);font-size:.9rem;transition:transform .2s}
+.k-body{display:none;padding:0 16px 16px}
+.k4.row .k-body{padding:2px 14px 14px}
+.k4.open .k-body{display:block;animation:fadein .2s ease}
+.k-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.k-facts>div{text-align:center;padding:7px 6px}
+.k-facts b{display:block;font-size:.84rem;font-weight:800;line-height:1.25;overflow-wrap:anywhere}
+.k-row{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px}
+.k-lab{font-size:.8rem;font-weight:800;color:var(--muted);margin-bottom:6px}
+.k-chips,.k-go{display:flex;flex-wrap:wrap;gap:6px}
+.k-chips span{background:var(--sage);border-radius:999px;padding:4px 11px;font-size:.85rem;font-weight:700}
+.k-go span{background:var(--bg);border-radius:999px;padding:4px 11px;font-size:.85rem;font-weight:700}
+.k-go span.best{background:var(--sky);color:var(--sky-strong)}
+.k-ages{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:8px;font-size:.82rem;font-weight:700}
+.k-ages .ok{color:var(--ok)} .k-ages .no{color:#a33a3a}
+.k-txt{font-size:.92rem}
+.k-know{margin:0;padding-left:18px;font-size:.9rem;display:grid;gap:2px}
+.k-foot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}
+.k-foot .wide{grid-column:1/-1}
+.k-src{font-size:.82rem;color:var(--muted);margin:8px 0 0}
+.k-src a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
+.k4 .chk{color:var(--warn)}
+.k-shareall{width:100%;height:50px;border:0;border-radius:16px;background:var(--sky-strong);color:#fff;font-family:var(--display);font-weight:600;font-size:1.02rem;cursor:pointer;margin-top:12px}
+#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:#fff;font-weight:700;font-size:.88rem;padding:10px 16px;border-radius:999px;z-index:60;max-width:calc(100vw - 32px);text-align:center;opacity:0;pointer-events:none;transition:opacity .2s}
+#toast.on{opacity:1}
+#copybox{position:fixed;left:12px;right:12px;bottom:12px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px;z-index:61;box-shadow:0 10px 40px -12px rgba(60,40,10,.45);display:grid;gap:8px}
+#copybox textarea{width:100%;height:150px;border:1px solid var(--line);border-radius:12px;padding:10px;font:inherit;font-size:.88rem}
+
+/* v5 Eingabe: Wunschleiste (Tag, Zeit, Drinnen/Draußen) immer sichtbar; Startort, Alter, Reichweite hinter der Profilzeile */
+.qf{background:var(--cockpit);border:2px solid var(--cockpit-line);border-radius:28px;padding:4px 16px 16px;display:grid;gap:0}
+.qrow{padding:14px 0;border-top:1px dashed var(--cockpit-line);min-width:0}
+.qrow:first-child{border-top:0}
+.ql{font-weight:800;font-size:1rem;margin-bottom:9px}
+.ql small{font-weight:600;color:var(--muted);font-size:.78rem;margin-left:4px}
+.qf select{width:100%;height:46px;font-size:1rem;-webkit-appearance:none;appearance:none;border:0;border-radius:999px;background-color:var(--surface);color:var(--ink);font-weight:800;padding:0 34px 0 16px;cursor:pointer;box-shadow:0 1px 0 var(--cockpit-line);background-image:linear-gradient(45deg,transparent 50%,var(--warn) 50%),linear-gradient(135deg,var(--warn) 50%,transparent 50%);background-position:calc(100% - 19px) 21px,calc(100% - 14px) 21px;background-size:5px 5px;background-repeat:no-repeat}
+.qset{padding-bottom:0}
+#qf #ask{background:none;border:0;border-radius:0;padding:0 2px 4px;font-size:1rem;font-weight:400}
+#qf #ask .row:first-child{border-top:0;padding-top:12px}
+.qf .days{gap:5px}
+.qf .day{border:0;border-radius:16px;padding:8px 0 7px;box-shadow:0 1px 0 var(--cockpit-line)}
+.qf .day .dw{font-size:.66rem}
+.qf .day.on{background:var(--sky-strong);box-shadow:none;transform:translateY(-2px)}
+.qf .day.on .dn{color:#fff}
+.qf .tiles .chips{gap:6px}
+.qf .tiles .chip{flex:1 1 22%;min-width:0;height:auto;display:grid;justify-items:center;gap:1px;border:0;border-radius:16px;padding:8px 4px 7px;box-shadow:0 1px 0 var(--cockpit-line)}
+.qf .tiles .chip .ce{font-size:1.25rem;line-height:1.2}
+.qf .tiles .chip .cl{font-size:.8rem;font-weight:800;white-space:nowrap}
+.qf #tz.tiles .chip:nth-last-child(n+5),.qf #tz.tiles .chip:nth-last-child(n+5)~.chip{flex-basis:30%}
+.qf .tiles .chip[aria-pressed="true"]{box-shadow:none}
+.prof{display:flex;align-items:center;gap:12px;width:100%;border:0;background:var(--surface);border-radius:18px;padding:12px 14px;color:var(--ink);cursor:pointer;text-align:left;box-shadow:0 1px 0 var(--cockpit-line)}
+.prof .pi{flex:none;width:40px;height:40px;border-radius:13px;background:var(--sage);display:grid;place-items:center;font-size:1.25rem}
+.prof .pt{flex:1;min-width:0;display:grid;gap:1px}
+.prof .pt b{font-weight:800;font-size:.98rem}
+.prof .pt span{font-size:.82rem;font-weight:700;color:var(--sky-strong);overflow-wrap:anywhere}
+.prof .pt em{font-style:normal;font-size:.74rem;font-weight:600;color:var(--muted)}
+.prof .pc{flex:none;color:var(--warn);font-size:.95rem;transition:transform .2s}
+body.asking .prof .pc{transform:rotate(180deg)}
+#ask .gobtn{background:var(--sky-strong);width:100%}
+.evstate{text-align:center;font-size:.78rem;color:var(--muted);font-weight:600;margin-top:-10px}
+body:not(.newbie) .intro{display:none}
+.lust{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:12px 14px}
+.lust-l{font-weight:800;font-size:.9rem;margin-bottom:8px}
+</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kinderausflüge Stuttgart</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Hell und warm: Creme als Grund, Orange als Akzent, Gelb für Auswahlfelder und draußen, Himmelblau für drinnen und aktive Knöpfe; alles weich gerundet. Eine Spalte, Satz-Filter oben, Top 3 groß, Alternativen kompakt */
+  --bg:#fffbf6; --surface:#ffffff; --ink:#3a332c; --muted:#8a7f74; --line:#f3e9dc; --cockpit:#eaf4ff; --cockpit-line:#cfe4fb;
+  --sage:#fff0c2; --sage-strong:#2f80c4; --peach:#ffa45c; --peach-soft:#ffe6d1; --sky:#ddeeff; --sky-strong:#2f6fa8;
+  --ok:#2e7d52; --warn:#c45a1c;
+  --display:"Fredoka", "Nunito", system-ui, sans-serif;
+  --body:"Nunito", "Segoe UI", system-ui, sans-serif;
+  color-scheme: light;
+}
+html{color-scheme:light}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
+.wrap{max-width:640px;margin:0 auto;padding:22px 16px 56px;display:flex;flex-direction:column;gap:20px}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--peach);outline-offset:2px}
+
+/* Kopf */
+.brand{font-family:var(--display);font-weight:600;font-size:.85rem;color:var(--sage-strong);letter-spacing:.02em}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.6rem,6vw,2.1rem);line-height:1.15;margin:4px 0 0;text-wrap:balance}
+.namebox{display:flex;gap:8px;margin-top:12px}
+.namebox input{flex:1;min-width:0;height:44px;border-radius:999px;border:1px solid var(--line);background:var(--surface);padding:0 16px}
+.btn{border:0;border-radius:999px;background:var(--sage-strong);color:var(--surface);font-weight:700;height:44px;padding:0 18px;cursor:pointer}
+.namechg{border:0;background:none;color:var(--muted);font-size:.8rem;padding:2px 0;cursor:pointer;text-decoration:underline}
+
+/* Satz-Filter */
+.ask{background:var(--cockpit);border:2px solid var(--cockpit-line);border-radius:28px;padding:18px 18px 20px;display:grid;gap:12px;font-size:1.05rem;font-weight:600}
+.ask .head{font-family:var(--display);font-weight:600;font-size:.9rem;color:var(--sky-strong);text-transform:uppercase;letter-spacing:.06em}
+.ask select{background-color:var(--surface)!important;box-shadow:0 1px 0 var(--cockpit-line)}
+.tog{background:var(--surface)!important;color:var(--muted)}
+.tog[aria-pressed="true"]{background:var(--sage-strong)!important;color:#fff!important}
+.reshead{display:flex;align-items:center;gap:12px;margin-top:8px}
+.reshead::before,.reshead::after{content:"";flex:1;height:2px;background:var(--peach-soft);border-radius:2px}
+.reshead span{font-family:var(--display);font-weight:600;font-size:.9rem;color:var(--warn);text-transform:uppercase;letter-spacing:.06em}
+.line{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.ask select{-webkit-appearance:none;appearance:none;height:40px;border:0;border-radius:999px;background-color:var(--sage);color:var(--ink);font-weight:800;padding:0 30px 0 14px;cursor:pointer;max-width:100%;
+  background-image:linear-gradient(45deg,transparent 50%,var(--warn) 50%),linear-gradient(135deg,var(--warn) 50%,transparent 50%);
+  background-position:calc(100% - 17px) 18px,calc(100% - 12px) 18px;background-size:5px 5px;background-repeat:no-repeat}
+.kid{display:inline-flex;align-items:center;gap:2px}
+.x{border:0;background:none;color:var(--muted);font-size:1.1rem;cursor:pointer;width:28px;height:28px;border-radius:50%}
+.add{border:1px dashed var(--peach);background:none;color:var(--warn);border-radius:999px;height:36px;padding:0 12px;font-weight:700;cursor:pointer}
+.tog{border:0;border-radius:999px;height:40px;padding:0 14px;background:var(--bg);color:var(--muted);font-weight:700;cursor:pointer}
+.tog[aria-pressed="true"]{background:var(--sage-strong);color:var(--surface)}
+
+/* Ergebnisse */
+.summary{font-family:var(--display);font-weight:600;font-size:1.2rem;margin:4px 0 0;text-wrap:balance}
+.sub{color:var(--muted);font-size:.85rem;font-weight:600;margin:2px 0 0}
+h2{font-family:var(--display);font-weight:600;font-size:1.15rem;margin:8px 0 0}
+.list{display:grid;gap:12px}
+.card{background:var(--surface);border-radius:24px;padding:16px;display:grid;grid-template-columns:56px 1fr;gap:14px;align-items:start}
+.ic{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;font-size:1.7rem}
+.ev .ic{background:var(--peach-soft)} .in .ic{background:var(--sky)} .out .ic{background:var(--sage)}
+.src{margin-top:8px;font-size:.82rem;color:var(--muted)}
+.src summary{cursor:pointer;font-weight:700;list-style:none;display:inline-flex;gap:4px;align-items:center}
+.src summary::-webkit-details-marker{display:none}
+.src summary::after{content:"▾";font-size:.75rem}
+.src[open] summary::after{content:"▴"}
+.src p{margin:4px 0 0}
+.src a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
+.card h3{font-family:var(--display);font-weight:600;font-size:1.15rem;line-height:1.2;margin:0}
+.rank{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--peach);color:#2b1608;font-size:.9rem;margin-right:6px;vertical-align:2px}
+.meta{display:flex;flex-wrap:wrap;gap:4px 12px;color:var(--muted);font-size:.88rem;font-weight:600;margin-top:4px}
+.meta .chk{color:var(--warn)}
+.feat{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.feat span{background:var(--bg);border-radius:999px;padding:3px 11px;font-size:.88rem;font-weight:700}
+.go{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center}
+.go span{font-size:.85rem;font-weight:700;font-variant-numeric:tabular-nums;color:var(--muted);background:var(--bg);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.go span.best{background:var(--sky);color:var(--sky-strong)}
+.go .age{background:none;padding:3px 4px}
+.age.ok{color:var(--ok)} .age.no{color:var(--warn)}
+.for{margin-top:10px;font-size:.88rem;color:var(--muted)}
+.for b{color:var(--ink)}
+.top3 .card{background:#fff1e3;border:1px solid #ffd9b8;box-shadow:0 6px 24px -14px rgba(120,70,20,.4)}
+.card{position:relative}
+.spb{display:inline-block;font-size:.72rem;font-weight:700;padding:3px 9px;border-radius:999px;white-space:nowrap;margin-bottom:5px}
+.sp-day .spb{background:#ff8a3d;color:#fff}
+.sp-until .spb{background:#f6c94c;color:#5a4300}
+.evstate{font-size:.8rem;font-weight:500;color:var(--sky-strong);border-top:1px dashed var(--cockpit-line);padding-top:10px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.78rem;color:var(--muted);margin-top:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.top3 .card .feat span,.top3 .card .go span{background:#fff}
+.top3 .card .go span.best{background:var(--sky)}
+.top3 .card .go .age{background:none}
+.alt .card{grid-template-columns:44px 1fr;padding:12px 14px;border-radius:20px}
+.alt .ic{width:44px;height:44px;border-radius:14px;font-size:1.35rem}
+.alt h3{font-size:1.02rem}
+.empty{color:var(--muted)}
+.more{border:0;background:var(--sky);color:var(--ink);border-radius:999px;height:44px;font-weight:800;cursor:pointer}
+.cal{background:var(--surface);border-radius:24px;padding:16px 18px;display:grid;gap:10px}
+.cal .m{font-family:var(--display);font-weight:600}
+.cal ul{margin:2px 0 0;padding-left:18px;color:var(--muted);font-weight:600;font-size:.92rem}
+footer{color:var(--muted);font-size:.8rem}
+@media (max-width:420px){.card{grid-template-columns:44px 1fr;gap:12px}.ic{width:44px;height:44px;font-size:1.35rem;border-radius:14px}}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+
+.card{display:block!important}
+.hd{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.kind{font-size:.75rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.rows{display:grid;grid-template-columns:118px 1fr;gap:10px 10px;margin:0;padding-top:12px;border-top:1px solid var(--line)}
+.rows dt{font-size:.85rem;font-weight:800;color:var(--muted);padding-top:2px}
+.rows dd{margin:0;font-weight:600;min-width:0}
+.rows .go,.rows .feat{margin-top:6px}
+.rows dd>.feat:first-child{margin-top:0}
+.note{font-size:.82rem;color:var(--muted);font-weight:600;margin-top:2px}
+.ages{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;font-size:.85rem;font-weight:700}
+.free{color:var(--ok)}
+.chk{color:var(--warn)}
+.alt .rows{grid-template-columns:108px 1fr}
+@media (max-width:420px){.rows{grid-template-columns:1fr;gap:2px}.rows dd{margin-bottom:8px}.alt .rows{grid-template-columns:1fr}}
+
+.facts{display:flex;flex-wrap:wrap;gap:4px 14px;font-weight:700;font-size:.92rem}
+.card .go{margin-top:8px}
+.go .note{background:none!important;color:var(--muted);font-weight:600}
+.blk{margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.lab{font-size:.85rem;font-weight:800;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
+.lab .ages{margin:0;font-size:.82rem}
+.blk .feat{margin-top:6px}
+.txt{font-weight:600;font-size:.92rem;margin-top:2px}
+.fitall{display:inline-block;margin-top:4px;font-size:.8rem;font-weight:800;color:var(--ok);background:#e9f7ef;border-radius:999px;padding:2px 10px}
+.pract{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.pract span{font-size:.8rem;font-weight:700;color:var(--sky-strong);background:var(--sky);border-radius:8px;padding:2px 8px}
+
+@media (max-width:480px){
+  body{font-size:15px}
+  .ask{padding:16px 14px 16px;gap:10px;font-size:1rem;border-radius:24px}
+  .line{gap:6px}
+  .tog{height:34px;padding:0 11px;font-size:.88rem}
+  .ask select{font-size:.95rem}
+  .card{display:block!important;padding:14px 14px 12px;border-radius:20px}
+  .hd{gap:0;margin-bottom:10px}
+  .ic{display:none!important}
+  .card h3{font-size:1.08rem}
+  .alt .card{padding:12px;border:1px solid #efe3d3}
+  .facts{gap:4px 12px}
+  .go{gap:6px}
+  .go span{padding:4px 9px;font-size:.85rem}
+  .feat span{font-size:.85rem;padding:5px 10px}
+  .blk{padding-top:10px;margin-top:10px}
+  .top3 .card{border:1px solid #ffc999}
+  .list{gap:12px}
+  .alt h2{font-size:1.1rem}
+}
+
+details.fold{background:#fff;border:1.5px solid #f3d9bd;border-radius:20px;padding:0 14px}
+details.fold>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:14px 0;font-family:var(--display);font-weight:600;font-size:1.05rem}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold .ft{flex:1}
+details.fold .fc{background:var(--peach-soft);color:#b5531a;font-family:inherit;font-size:.8rem;font-weight:800;border-radius:999px;padding:3px 10px}
+details.fold .fa{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#ff8a3d;color:#fff;font-size:.9rem;transition:transform .2s}
+details.fold[open] .fa{transform:rotate(180deg)}
+details.fold[open]{padding-bottom:14px}
+details.fold>summary:after{content:"aufklappen";font-family:system-ui,sans-serif;font-size:.75rem;font-weight:700;color:var(--muted);order:2}
+details.fold[open]>summary:after{content:"zuklappen"}
+details.fold .fa{order:3}
+.intro{margin:8px 0 0;color:var(--muted);font-size:.98rem;line-height:1.45;max-width:34em}
+
+.ask .lt{color:var(--ink);font-weight:700}
+@media (max-width:480px){
+  .ask{gap:0;padding:18px 16px 14px}
+  .ask .head{margin-bottom:4px}
+  .ask .line{padding:13px 0;gap:8px 7px;border-top:1px dashed var(--cockpit-line)}
+  .ask .head+.line{border-top:0}
+  .ask .lt{font-size:1.02rem;margin-right:2px}
+  .ask select{height:36px;font-weight:700;font-size:.93rem;padding:0 28px 0 12px}
+  .tog{height:32px;padding:0 11px;font-size:.85rem;font-weight:600}
+  .evstate{margin-top:6px}
+}
+
+/* v2 Bedienung */
+.wrap>*{min-width:0}
+#results{grid-template-columns:minmax(0,1fr)}
+.top3wrap{min-width:0}
+.sumbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;background:rgba(255,251,246,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);margin:0 -16px;padding:10px 16px;border-bottom:1px solid var(--line)}
+.sumtxt{flex:1;min-width:0;text-align:left;border:0;background:none;padding:0;cursor:pointer;display:grid;gap:1px;color:var(--ink)}
+.sumtxt b{font-family:var(--display);font-weight:600;font-size:1rem}
+.sumtxt span{font-size:.8rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sumbtn{border:0;border-radius:999px;background:var(--sky-strong);color:#fff;font-weight:700;font-size:.85rem;height:36px;padding:0 14px;cursor:pointer;white-space:nowrap}
+body:not(.asking) #ask{display:none}
+#ask{display:grid;gap:0;padding:6px 16px 16px;animation:fadein .25s ease}
+.ask .row{padding:14px 0;border-top:1px dashed var(--cockpit-line)}
+.ask .row:first-child{border-top:0}
+.rl{font-weight:700;color:var(--ink);font-size:1rem;margin-bottom:9px}
+.rl small{font-weight:600;color:var(--muted);font-size:.78rem;margin-left:4px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{border:1.5px solid #d7e6f6;background:#fff;color:var(--ink);border-radius:999px;height:36px;padding:0 13px;font-weight:600;font-size:.9rem;cursor:pointer;transition:transform .12s,background .15s,color .15s}
+.chip[aria-pressed="true"]{background:var(--sky-strong);border-color:var(--sky-strong);color:#fff}
+.chip:active,.day:active,.gobtn:active,.sumbtn:active{transform:scale(.95)}
+.chip.pop{animation:pop .25s ease}
+@keyframes pop{50%{transform:scale(1.08)}}
+@keyframes fadein{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.day{border:1.5px solid #d7e6f6;background:#fff;border-radius:14px;padding:7px 0 6px;display:grid;justify-items:center;gap:1px;cursor:pointer;color:var(--ink);transition:transform .12s}
+.day .dw{font-size:.68rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.02em}
+.day .dn{font-family:var(--display);font-weight:600;font-size:1.05rem}
+.day .dot{width:6px;height:6px;border-radius:50%;background:#ff8a3d;margin-top:2px}
+.day .dot.off{background:transparent}
+.day.on{background:var(--sky-strong);border-color:var(--sky-strong);color:#fff}
+.day.on .dw{color:#dbe9f7}
+.selwrap select{width:100%}
+.gobtn{margin-top:6px;border:0;border-radius:16px;height:50px;background:#ff8a3d;color:#fff;font-family:var(--display);font-weight:600;font-size:1.05rem;cursor:pointer;transition:transform .12s}
+.evstate{text-align:center;border-top:0!important;padding-top:10px!important}
+/* v2 Karten */
+.card .ic{display:none}
+.spb{margin-bottom:6px}
+.quick{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:8px;font-size:.88rem}
+.qgo{font-weight:800;color:var(--sky-strong);background:var(--sky);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.qfree{font-weight:800;color:var(--ok);background:#e9f7ef;border-radius:999px;padding:3px 10px}
+.qkids{color:var(--ink);font-weight:600;flex-basis:100%}
+.more-body{display:none}
+.card.open .more-body{display:block;animation:fadein .2s ease}
+.cfoot{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-top:10px}
+.cfoot .src{margin-top:4px}
+.tog-d{font-size:.85rem;font-weight:700;color:var(--muted)}
+.tog-d i{font-style:normal;display:inline-block;transition:transform .2s}
+.card.open .tog-d i{transform:rotate(180deg)}
+.route{font-size:.85rem;font-weight:800;color:var(--sky-strong);text-decoration:none;background:var(--sky);border-radius:999px;padding:6px 12px}
+.top3 .card .route{background:#fff}
+.dots{display:none}
+.empty{background:#fff;border:1.5px dashed #f3d9bd;border-radius:20px;padding:20px;text-align:center}
+.empty .eb{font-size:2rem}
+.empty p{margin:6px 0 12px;font-weight:600}
+.sugs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.sug{border:0;border-radius:999px;background:#ff8a3d;color:#fff;font-weight:700;height:38px;padding:0 14px;cursor:pointer}
+
+body.asking .sumbar{display:none}
+.hint{font-size:.78rem;color:var(--muted);margin-top:6px}
+.kidsel{display:grid;gap:8px}
+.kid{display:flex;align-items:center;gap:8px}
+.kid .selwrap{flex:1}
+.kx{border:0;background:#fff;border-radius:50%;width:36px;height:36px;font-size:1.1rem;color:var(--muted);cursor:pointer;flex:none}
+.kadd{justify-self:start;border:1.5px dashed #ffb27a;background:none;color:#c2591b;border-radius:999px;height:36px;padding:0 14px;font-weight:700;cursor:pointer}
+#ask select{width:100%;height:44px;font-size:1rem}
+
+/* v7 Abgleich Eingabe/Ergebnis. Regeln: (1) Jede Karte = weiße Fläche, 1px Linie, Radius 24. (2) Jedes Bedienfeld und jede Faktenkachel = Creme-Fläche, Radius 14, ohne Rand. (3) Pillen nur für Schlagworte und Marken. (4) Blau = antippbar/gewählt/Hauptaktion. (5) Pfirsich, Himmelblau, Gelb nur als Typfarbe der Karte (Termin, drinnen, draußen); Orange nur für „besonderer Termin“. */
+:root{--tile:#f8efe2;--r-card:24px;--r-ctl:14px;--sh-card:0 8px 26px -18px rgba(120,70,20,.45)}
+.qf,.card.k4,.top3 .card.k4,details.fold,.empty{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:none}
+.qf,.top3 .card.k4{box-shadow:var(--sh-card)}
+.qrow,.k-row,.top3 .k-row,#qf #ask .row{border-top:1px dashed var(--line)}
+.qrow:first-child,#qf #ask .row:first-child{border-top:0}
+.ql,.rl{font-weight:800;font-size:1rem;color:var(--ink)}
+#qf select,#qf #ask select{background-color:var(--tile)!important;border-radius:var(--r-ctl);box-shadow:none;height:46px;background-image:linear-gradient(45deg,transparent 50%,var(--sky-strong) 50%),linear-gradient(135deg,var(--sky-strong) 50%,transparent 50%);background-position:calc(100% - 19px) 21px,calc(100% - 14px) 21px;background-size:5px 5px;background-repeat:no-repeat}
+.qf .tiles .chip{background:var(--tile);border-radius:var(--r-ctl);box-shadow:none}
+.qf .tiles .chip[aria-pressed="true"]{background:var(--sky-strong);color:#fff}
+.chip{border:0;background:var(--tile);height:38px;font-weight:700}
+.chip[aria-pressed="true"]{background:var(--sky-strong);color:#fff}
+.prof{background:var(--tile);border-radius:var(--r-ctl);box-shadow:none}
+.prof .pi{background:var(--surface);border-radius:12px}
+.prof .pc{color:var(--sky-strong)}
+.kx{background:var(--tile)}
+.kadd{border:1.5px dashed var(--cockpit-line);color:var(--sky-strong);border-radius:var(--r-ctl);height:40px}
+.k-two>div,.k-facts>div{background:var(--tile);border-radius:var(--r-ctl)}
+.k-btn{height:46px;border:0;background:var(--tile);border-radius:var(--r-ctl)}
+.gobtn,#ask .gobtn,.k-shareall,.k-btn.pri,.sug{height:46px;border:0;border-radius:var(--r-ctl);background:var(--sky-strong);color:#fff;font-family:var(--body);font-weight:800;font-size:.95rem}
+.sug{height:40px}
+.k-btn[aria-pressed="true"]{background:#e9f7ef;color:var(--ok)}
+.k-chips span,.k-go span{background:var(--tile)}
+.k-go span.best{background:var(--sky);color:var(--sky-strong)}
+.k-ric{border-radius:var(--r-ctl)}
+details.fold{padding:0 12px}
+details.fold .fc{background:var(--tile);color:var(--ink)}
+details.fold .fa{background:var(--tile);color:var(--sky-strong)}
+.alt .card.k4{border:0;background:var(--tile);border-radius:var(--r-ctl)}
+.k4.row .k-facts>div,.k4.row .k-btn:not(.pri),.k4.row .k-chips span,.k4.row .k-go span:not(.best){background:var(--surface)}
+.k4.row .k-row{border-top-color:#e8dcc9}
+.reshead::before,.reshead::after{background:var(--line)}
+.reshead span{color:var(--ink)}
+.empty{border-style:solid}
+.hint,.evstate{color:var(--muted)}
+.more{height:46px;border:0;border-radius:var(--r-ctl);background:var(--tile);color:var(--sky-strong);font-weight:800;font-size:.92rem;cursor:pointer;width:100%}
+
+/* v8: Top-Karte beginnt mit Überschrift und Symbol; Marke und Merken in der Zeile darunter */
+.k-title{margin-top:0;align-items:flex-start}
+.k-top{margin-top:14px;align-items:center;min-height:0}
+.k-mark{width:auto;height:34px;border-radius:999px;padding:0 13px;font-size:.8rem;font-weight:800;font-family:var(--body);white-space:nowrap}
+.brand .by{font-family:var(--body);font-weight:600;font-size:.76rem;color:var(--muted);letter-spacing:0}
+
+/* v9: Einstellungen starten immer eingeklappt; blaue Schaltfläche zeigt, dass man aufklappen kann */
+.prof{align-items:center;flex-wrap:wrap}
+.prof .pb{flex:1 1 100%;display:flex;justify-content:center;align-items:center;gap:5px;height:42px;padding:0 14px;border-radius:var(--r-ctl);background:var(--sky-strong);color:#fff;font-weight:800;font-size:.86rem;white-space:nowrap}
+.prof .pb i{font-style:normal;display:inline-block;transition:transform .2s;font-size:.8rem}
+body.asking .prof .pb i{transform:rotate(180deg)}
+
+/* v10: Top-Karte. Oben die Infos (Zeit, Anfahrt), darunter alle antippbaren Dinge in einer Zeile (Teilen, Quelle, Details) */
+.k-act3{grid-template-columns:minmax(0,1fr) auto auto;gap:6px}
+.k-act3 .k-btn{padding:0 12px;font-size:.88rem}
+.k-main .k-src{margin:10px 2px 0}
+
+/* v11: Leiste unten (Ideen, Suchen, Gemerkt); Suchen und Gemerkt sind eigene Ansichten */
+body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:6px 6px calc(8px + env(safe-area-inset-bottom))}
+.tabbar button{display:grid;justify-items:center;gap:1px;border:0;background:none;padding:6px 0;border-radius:var(--r-ctl);color:var(--muted);font-weight:700;font-size:.78rem;cursor:pointer;font-family:var(--body)}
+.tabbar .ti-e{font-size:1.35rem;line-height:1.2;filter:grayscale(1);opacity:.65;transition:transform .15s}
+.tabbar button[aria-current="page"]{color:var(--sky-strong);background:var(--sky)}
+.tabbar button[aria-current="page"] .ti-e{filter:none;opacity:1;transform:translateY(-1px) scale(1.08)}
+.tcount{display:inline-block;min-width:18px;height:18px;line-height:18px;border-radius:999px;background:var(--sky-strong);color:#fff;font-size:.7rem;padding:0 5px;margin-left:2px;vertical-align:1px}
+@media(min-width:700px){.tabbar{left:50%;right:auto;width:440px;transform:translateX(-50%);bottom:14px;border:1px solid var(--line);border-radius:22px;box-shadow:var(--sh-card);padding:6px}body{padding-bottom:100px}}
+#toast{bottom:calc(92px + env(safe-area-inset-bottom))!important}
+#copybox{bottom:calc(88px + env(safe-area-inset-bottom))!important}
+.find{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);padding:14px;display:grid;gap:12px;box-shadow:var(--sh-card)}
+.find-bar{display:block}
+.find-bar input{width:100%;height:50px;border:0;border-radius:var(--r-ctl);background:var(--tile);padding:0 16px;font:inherit;font-size:1.02rem;font-weight:700;color:var(--ink);min-width:0}
+.find-bar input:focus{outline:2px solid var(--sky-strong);outline-offset:0}
+.f-h{font-family:var(--display);font-weight:600;font-size:1.05rem;padding:2px 2px 0}
+.f-empty{background:var(--tile);border-radius:var(--r-ctl);padding:14px;font-size:.92rem;line-height:1.5;color:var(--ink)}
+.f-ex{display:flex;flex-wrap:wrap;gap:6px}
+#fres .card.k4{border:0;background:var(--tile);border-radius:var(--r-ctl)}
+#fres .k4.row .k-facts>div,#fres .k4.row .k-btn:not(.pri),#fres .k4.row .k-chips span,#fres .k4.row .k-go span:not(.best){background:var(--surface)}
+
+.k-when{font-size:.95rem;font-weight:800;margin-top:6px;color:var(--ink)}
+.k-when .okc{color:var(--ok)} .k-when .wac{color:var(--warn)} .k-when .noc{color:var(--muted)}
+.k-warn{display:inline-block;margin:10px 0 0;background:#fff4d6;color:#7a5200;border-radius:10px;padding:5px 10px;font-size:.8rem;font-weight:800}
+.k-main .k-src,.k-body .k-src{margin:10px 0 0;padding-top:8px;border-top:1px dashed var(--line)}
+.k-act3{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr)!important}
+.kb-new{background:#e3f6ea!important;color:#1f6b43!important}
+.k-rnew{display:inline-block;background:#e3f6ea;color:#1f6b43;border-radius:999px;padding:0 7px;font-size:.7rem;font-weight:800;margin-left:6px;vertical-align:1px}
+.wkb{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:var(--sky);border:0;border-radius:var(--r-ctl);padding:10px 14px;cursor:pointer;font:inherit;color:var(--ink)}
+.wkb .wi{font-size:1.25rem;flex:none}
+.wkb .wt{flex:1;min-width:0}
+.wkb b{display:block;font-weight:800;font-size:.95rem}
+.wkb span.ws{display:block;font-size:.85rem;color:var(--muted);font-weight:700}
+.wkb .wn{color:#1f6b43}
+.wkb .wa{flex:none;color:var(--sky-strong);font-weight:800;font-size:1.3rem}
+.calm{background:var(--tile);border-radius:var(--r-ctl);padding:10px 14px;font-weight:700;font-size:.92rem;margin:0 0 10px}
+.burst{position:fixed;pointer-events:none;z-index:70;font-size:1.2rem;animation:burst .9s ease-out forwards}
+@keyframes burst{to{transform:translate(var(--dx),var(--dy)) scale(.6);opacity:0}}
+@media (prefers-reduced-motion:reduce){.burst{display:none}}
+body.finding #wkb{display:none!important}
+body.finding #qf,body.finding #evstate,body.finding #summary,body.finding #sub,body.finding .reshead,body.finding #results,body.finding .intro,body.finding #greet{display:none!important}
+
+.nope{margin:18px 0 6px;text-align:center}.nope p{font-weight:800;margin:0 0 10px;color:var(--ink)}.nope .sug{height:40px;padding:0 14px;font-size:.9rem}</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand">Kinderausflüge Stuttgart <span class="by">· von Kidskompass.AI</span></div>
+  <h1 id="greet">Hallo! Was machen wir mit den Kids?</h1>
+  <p class="intro">Sag uns kurz, wann und mit wem ihr loswollt – wir finden die schönsten Ideen in eurer Nähe. Auch die, die es nur an diesem Tag gibt.</p>
+</header>
+
+<section class="find" id="find" hidden aria-label="Suchen und gemerkte Ideen">
+  <div class="find-bar" id="findbar"><input id="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="🔍 Ort, Termin, Stadtteil …" aria-label="Suchen nach Ort, Termin oder Stadtteil"></div>
+  <div id="fres" style="display:grid;gap:10px"></div>
+</section>
+<section class="qf" id="qf" aria-label="Eure Suche">
+  <div class="qrow"><div class="ql">Wann?</div><div class="selwrap"><select id="datum" aria-label="Tag"></select></div><div class="hint">✨ = an dem Tag gibt es besondere Termine</div></div>
+  <div class="qrow"><div class="ql">Um welche Zeit?</div><div class="chips tiles" id="tz" role="group" aria-label="Tageszeit"></div></div>
+  <div class="qrow"><div class="ql">Drinnen oder draußen?</div><div class="chips tiles" id="io" role="group" aria-label="Drinnen oder draußen"></div></div>
+  <div class="qrow"><div class="ql">Wie weit darf’s sein?</div><div class="chips" id="reach" role="group" aria-label="Anfahrt"></div></div>
+  <div class="qrow"><div class="ql">Worauf habt ihr Lust? <small>optional</small></div><div class="chips" id="cats" role="group" aria-label="Worauf habt ihr Lust"></div></div>
+  <div class="qrow qset">
+    <button class="prof" id="prof" type="button" aria-expanded="false" aria-controls="ask"></button>
+    <div class="ask" id="ask">
+      <div class="row"><div class="rl">Wo startet ihr?</div><div class="selwrap"><select id="bezirk" aria-label="Stadtbezirk"></select></div></div>
+      <div class="row"><div class="rl">Wie alt sind die Kids?</div><div class="kidsel" id="ages"></div></div>
+      <button class="gobtn" id="gobtn">Speichern ✓</button>
+    </div>
+  </div>
+</section>
+<div class="evstate" id="evstate">🔄 Termine werden geladen …</div>
+
+<div class="reshead" aria-hidden="true"><span>✨ Deine Ideen</span></div>
+<div>
+  <p class="summary" id="summary"></p>
+  <p class="sub" id="sub"></p>
+</div>
+<div id="results" style="display:grid;gap:20px"></div>
+
+
+<nav class="tabbar" id="tabbar" aria-label="Ansichten">
+  <button type="button" data-tab="ideen" aria-current="page"><span class="ti-e" aria-hidden="true">🏠</span><span>Entdecken</span></button>
+  <button type="button" data-tab="suchen"><span class="ti-e" aria-hidden="true">🔍</span><span>Suchen</span></button>
+  <button type="button" data-tab="gemerkt"><span class="ti-e" aria-hidden="true">⭐</span><span>Gemerkt <b class="tcount" id="markn" hidden>0</b></span></button>
+</nav>
+<footer>Unter jedem Vorschlag steht die Quelle. Gelber Hinweis = noch nicht bestätigt, bitte vorher prüfen. Anfahrtszeiten grob geschätzt. Termine werden täglich für die nächsten 7 Tage aktualisiert, für Kinder von 0 bis 10 Jahren.<br>Ein Angebot von Kidskompass.AI</footer>
+</div>
+
+<script>
+const BEZIRKE={"Bad Cannstatt":[48.805,9.215],"Birkach":[48.722,9.205],"Botnang":[48.778,9.120],"Degerloch":[48.745,9.170],"Feuerbach":[48.812,9.160],"Hedelfingen":[48.765,9.255],"Mitte":[48.776,9.177],"Möhringen":[48.725,9.145],"Mühlhausen":[48.840,9.235],"Münster":[48.820,9.215],"Nord":[48.795,9.180],"Obertürkheim":[48.760,9.270],"Ost":[48.785,9.205],"Plieningen":[48.705,9.210],"Sillenbuch":[48.745,9.215],"Stammheim":[48.850,9.150],"Süd":[48.758,9.165],"Untertürkheim":[48.780,9.250],"Vaihingen":[48.730,9.105],"Wangen":[48.775,9.240],"Weilimdorf":[48.815,9.110],"West":[48.773,9.150],"Zuffenhausen":[48.830,9.170]};
+
+const ALL=[0,1,2,3,4,5,6], TAG=d=>Object.fromEntries(d.map(x=>[x,true]));
+/* o: Wochentag (0=So) -> [von,bis] oder true (Zeiten unbekannt); "day" = draußen, tagsüber; null = Zeiten vorher prüfen
+   d: Zeitraum, x: Einzeltermine, c: ev | ort | spiel, v: offiziell bestätigt */
+const DATA=[]; /* feste Orte kommen aus daten/orte.json, Termine aus daten/termine.json */
+/* Quelle als Link: @account -> Instagram, domain.de -> Website, StZ -> Stuttgarter Zeitung; p.u = direkter Link zum Originalbeitrag */
+function srcHtml(p){
+  const A=(href,txt)=>`<a href="${href}" target="_blank" rel="noopener">${txt}</a>`;
+  let h=String(p.q||"").replace(/@([A-Za-z0-9_][A-Za-z0-9._]*[A-Za-z0-9_])|\b((?:[a-z0-9-]+\.)+(?:de|com|org|net|tv|eu)(?:\/[^\s,;)]*)?)|\b(StZ|Stuttgarter Zeitung)\b/gi,
+    (m,ig,dom,stz)=>ig?A("https://www.instagram.com/"+ig+"/",m):dom?A("https://"+dom,m):A("https://www.stuttgarter-zeitung.de/",m));
+  if(p.u&&/^https:\/\//.test(p.u)) h+=" · "+A(p.u,"Originalbeitrag öffnen ↗");
+  return h;
+}
+/* Überschriften der festen Orte: was die Kinder dort tun (Karte zeigt sie groß, Name klein darunter) */
+const HL={"Der Spielplatz": "Klettern auf zwei Etagen", "KinderWunder": "Kaufladen spielen und Bällebad", "OH LENI – Sand Stories": "Im Indoor-Sand buddeln", "Treffpunkt Pfaffenäcker": "Bauen mit Softbausteinen", "Kölle Zoo: Koi füttern": "Koi füttern", "Haus des Waldes": "Wald zum Anfassen", "Junges Schloss: Ausstellung SCHÄTZE": "Schatzsuche mit Rutsche", "Jugendfarm Stammheim: Familientag": "Tiere füttern auf der Farm", "Sonnenhof": "Ponyreiten und Tiere streicheln", "Spielzelt Leonberg": "Rutschen und toben im Zelt", "Griffwerk Kinderwelt": "Bällebad und Krabbeltunnel", "Spielbauernhof Holzgerlingen": "Bauernhof spielen", "Haus der Familie: Rollende Bücherei": "Vorlesen und basteln", "Haus der Familie: KreAktivier dich": "Malen und basteln", "Hasenspielplatz Rötestraße": "Hühner und Hasen besuchen", "Spielplatz Lenaustraße": "Hangrutsche und Wasserpumpe", "Inklusiver Spielplatz Breitscheidstraße": "Karussell und Nestschaukel", "Lindenspür-Spielplatz": "Spielen am Wasserlauf", "Dschungelspielplatz Seestraße": "Tunnelrutsche im Dschungel", "Neckarine": "Spielschiff am Neckar", "Spielplatz Wannenäcker": "Tunnelrutsche und viel Platz", "Großer Spielplatz Unterer Schlossgarten": "Spielen im Schlossgarten", "Spielplatz Klingenstraße": "Hüpfen auf Bodentrampolinen", "Tobler-Spielplatz Strombergstraße": "Spielschiff für Kleine", "Waldebene Ost": "Piratenschiff und Seilbahn", "Eiernest-Spielplatz": "Seilgondel und Wasserpumpe", "Waldspielplatz Bürgerwald": "Klettern im Wald", "Waldspielplatz Dürrlewang": "Mini-Kletterparcours im Wald", "Spielplatz am Clara-Zetkin-Haus": "Spielplatz im Wald", "Spielplatz am Palmschen Schloss": "Holzkugelbahn", "Walderlebnispfad Krummbachtal": "Kugelbahn im Wald", "Café Paule": "Spielecke im Kindercafé", "Frechdachs Indoorspielplatz": "Spielen mit Naturspielzeug", "VitArena Bewegungslandschaft": "Hüpfen und bouldern", "Bewegungslandschaft Sporthalle Waldau": "In die Schaumstoffgrube springen", "Sprungbude Bad Cannstatt": "Trampolin springen", "Kinderbaustelle im StadtPalais": "Bauen auf der Kinderbaustelle", "Jugendfarm Elsental": "Tiere füttern auf der Farm", "Jugendfarm Möhringen-Vaihingen": "Tiere füttern auf der Farm", "Kinder- und Jugendfarm Zuffenhausen": "Tiere füttern auf der Farm", "Jugendfarm Birkach": "Tiere füttern auf der Farm", "Jugendfarm Riedenberg": "Tiere füttern auf der Farm", "Etzelfarm": "Tiere füttern auf der Farm", "Robinson Jugendfarm Botnang": "Tiere füttern auf der Farm", "Kinder- und Jugendfarm Weilimdorf": "Tiere füttern auf der Farm", "Abenteuerspielplatz Dracheninsel": "Hütten bauen und klettern", "Aktivspielplatz Raitelsberg": "Hütten bauen und klettern", "Naturkundemuseum am Löwentor": "Dinos und Mammut bestaunen", "Naturkundemuseum Schloss Rosenstein": "Eisbär und Wal bestaunen", "Linden-Museum: Was ist deine Superkraft?": "Drachen und Fabelwesen entdecken", "Planetarium: Kindershows": "Sterne schauen unter der Kuppel", "Theodor-Heuss-Haus mit Kinderspur": "Der Kinderspur folgen", "Mercedes-Benz Museum: 130 Jahre Nutzfahrzeuge": "Lkw und Busse bestaunen", "Theater in der Badewanne": "Figurentheater schauen", "Theater am Faden": "Marionetten schauen", "JES Junges Ensemble Stuttgart": "Theater schauen", "EKiZ-Café im Eltern-Kind-Zentrum West": "Spielecke und Krabbelinsel", "Moki Store": "Spielecke im Laden", "Kinderbibliothek der Stadtbibliothek": "Bilderbücher anschauen", "Spielplatz Karlshöhe": "Spielplatz mit Aussicht", "Bambilicious": "Klettern und Bällebad", "TobiDu Kinderland": "Klettern im Dschungel", "Stadtteilbibliothek Stammheim": "Bücher im Wuselwald", "Stadtteilbibliothek Zuffenhausen": "Bilderbücher entdecken", "Stadtteilbibliothek Vaihingen": "Bilderbücher entdecken", "Stadtteilbibliothek Möhringen": "Bilderbücher entdecken", "Stadtteilbibliothek Neugereut": "Bilderbücher entdecken", "Kletterspielplatz auf der Waldau": "Klettern und balancieren", "Pumptrack & Spielplatz Plieningen": "Laufrad fahren auf Wellen", "Spielhaus Unterer Schlossgarten": "Spielen und basteln"};
+
+const CAL=[
+[1,"Stuttgarter Kinderfilmtage (eher ab Schulalter)","Kirche Kunterbunt: Familien-Kirche mit Trampolin und Mitmachstationen (Ev. Kirchengemeinde West, Heilige Familie), Termine im Gemeindeblatt"],
+[2,"Ziegenbabys auf dem Killesberg","Familienkonzerte des SWR Symphonieorchesters im Neuen Schloss (z. B. Faschingskonzert)","Kinder- und Jugendbuchwochen","Kinderfasching: Rathaus (Rosenmontag), Kinderumzug Sillenbuch, Kinderfasnet Cannstatt und Hofener Umzug (Faschingsdienstag), Kinderfasching in der Eiswelt"],
+[4,"Familiensonntag im Kunstmuseum (ab 4 J., frei) – nach der Wiedereröffnung 2027 wieder prüfen","Tage der offenen Baustelle am Hauptbahnhof (Bagger, Kinder-Gabelstapler)","Ballonblühen im Blühenden Barock","Esslinger Entenrennen"],
+[6,"Kinder- und Familienfestival am Schlossplatz","Kessel Festival auf dem Wasen mit Familienbereich","Murmelbahnen im Blühenden Barock","Erdbeeren pflücken","Feuerwehrfeste mit Rundfahrten (z. B. FF Asperg)"],
+[7,"WaldauSommer unterm Fernsehturm (Mitmach-Rallye)","Kinder- und Familientag im Mercedes-Benz Museum","Sommerwochen im Theodor-Heuss-Haus (freier Eintritt, Basteln ab 4)","Sommeroase: Wasserspielplatz im Alten Schloss","Lichterfestival Killesberg","Maislabyrinth Schmiden (ab Ende Juli)","Biergarten im Tal Feuerbach mit Hüpfburg, Katzenbacher Hof Büsnau, Stadtstrand Cannstatt (XXL-Sandkasten)"],
+[8,"Sommerfest Haus des Waldes","Märchenfest im Blühenden Barock (1. Augustwochenende)","Wasserspieltage der Spielmobile Mobifant","Hüpfburgland Hofis Funpark"],
+[9,"Weltkindertag-Feste in den Stadtbezirken","Stuttgarter Kinderfest in der Innenstadt","Kürbisausstellung im Blühenden Barock (bis Anfang Nov)","Drachenfeste (Sept/Okt)","Stammheimer Kindergipfel und Remmi-Demmi-Kinderfest Weilimdorf zum Weltkindertag"],
+[10,"Kirbe in Degerloch","Spatzentreff Indoor-Spielplatz Christuskirche Feuerbach (Herbstferien)","Halloween in der Wilhelma (Kostüm = freier Eintritt)","KunstSinnFestival bei EINS+ALLES"],
+[11,"Martinimärkte in Cannstatt, Sillenbuch und an der Rosenbergkirche","Kinderturntag (Tag des Kinderturnens)","VfB-Laternenumzug","Winterspielplätze starten","Laternenumzüge der Kirchengemeinden","Adventsmärkte in den Bezirken am Samstag vor dem 1. Advent (Hofen, Möhringen, Weilimdorf mit Dampfzug, Wangen mit Kasperle, Zazenhausen, Rohracker, Rot, Obertürkheim)"],
+[12,"Kinder-Märchenland auf dem Weihnachtsmarkt","Waldweihnacht am Haus des Waldes","Cannstatter Nikolausmarkt","Feuerbacher Weihnachtsmarkt an der Kelter","LEGO Winter City im StadtPalais","Winterlichter im Lapidarium (Vorjahr ab Ende Nov)","Weihnachts-Suchspiel im Naturkundemuseum (Vorjahr 29.11.–6.1.)","Kindertheater im Advent: FITZ, Theater in der Badewanne (Killesberg), Nellys Puppentheater, Theater am Faden"]
+];
+
+const CHIPS={
+"Bambilicious":["Klettern","Rutschen","Bällebad","Toben"],
+"TobiDu Kinderland":["Klettern","Rutschen","Trampolin","Bällebad"],
+"Stadtteilbibliothek Stammheim":["Bücher entdecken","Wuselwald","Kuschelecken","Vorlesen"],
+"Stadtteilbibliothek Zuffenhausen":["Bücher entdecken","Vorlesen","Ausleihen"],
+"Stadtteilbibliothek Vaihingen":["Bücher entdecken","Vorlesen","Ausleihen"],
+"Stadtteilbibliothek Möhringen":["Bücher entdecken","Vorlesen","Ausleihen"],
+"Stadtteilbibliothek Neugereut":["Bücher entdecken","Vorlesen","Ausleihen"],
+"Kletterspielplatz auf der Waldau":["Klettern","Rutschen","Balancieren"],
+"Pumptrack & Spielplatz Plieningen":["Laufrad fahren","Rutschen","Klettern"],
+"Spielhaus Unterer Schlossgarten":["Spielen","Basteln","Draußen toben"],
+"EKiZ-Café im Eltern-Kind-Zentrum West":["Spielecke","Krabbelinsel","Andere Kinder treffen"],
+"Moki Store":["Spielecke","Kinderschminken (Events)"],
+"Kinderbibliothek der Stadtbibliothek":["Bilderbücher anschauen","Vorlesen","Spielen"],
+"Spielplatz Karlshöhe":["Spielplatz","Aussicht"],
+"Der Spielplatz":["Klettern","Rutschen","Stapelsteine","Basteln in der Werkstatt"],
+"KinderWunder":["Bällebad","Rutschen","Kaufladen spielen","Tierarzt & Werkbank"],
+"OH LENI – Sand Stories":["Im Indoor-Sand buddeln","Montessori-Spiele","Klettern"],
+"Treffpunkt Pfaffenäcker":["Softbausteine bauen","Rutschauto fahren","Klettern"],
+"Kölle Zoo: Koi füttern":["Koi füttern","Tiere anschauen"],
+"Haus des Waldes":["Ausstellung zum Anfassen","Waldspielplatz","Teich","Waldspaziergang"],
+"Junges Schloss: Ausstellung SCHÄTZE":["Schatzsuche","Rutschen","Wippen","Kaufladen mit Scanner"],
+"Jugendfarm Stammheim: Familientag":["Tiere füttern","Draußen spielen","Farm entdecken"],
+"Sonnenhof":["Tiere streicheln","Ponyreiten","Hof entdecken"],
+"Spielzelt Leonberg":["Rutschen","Klettern","Bobbycar fahren","Toben"],
+"Griffwerk Kinderwelt":["Bällebad","Klettern","Tunnel krabbeln","Rutschen"],
+"Spielbauernhof Holzgerlingen":["Bauernhof spielen","Klettern","Rutschen","Toben"],
+"Haus der Familie: Rollende Bücherei":["Vorlesen","Basteln","Bücher entdecken"],
+"Haus der Familie: KreAktivier dich":["Basteln","Malen","Kreativ werden"],
+"Café Paule":["Spielecke","Andere Kinder treffen","Kuchen"],
+"Frechdachs Indoorspielplatz":["Mit Naturspielzeug spielen","Klettern","Rutschen"],
+"VitArena Bewegungslandschaft":["Hüpfen","Bouldern","Balancieren","Rutschen"],
+"Bewegungslandschaft Sporthalle Waldau":["In die Schaumstoffgrube springen","Turnen","Klettern"],
+"Sprungbude Bad Cannstatt":["Trampolin springen","Toben"],
+"Kinderbaustelle im StadtPalais":["Mit Schaumstoffsteinen bauen","Rutschen","Stadt erfinden"],
+"Jugendfarm Elsental":["Tiere füttern","Draußen spielen","Farm entdecken"],
+"Jugendfarm Möhringen-Vaihingen":["Tiere füttern","Draußen spielen","Farm entdecken"],
+"Kinder- und Jugendfarm Zuffenhausen":["Tiere füttern","Draußen spielen","Farm entdecken"],
+"Jugendfarm Birkach":["Tiere füttern","Draußen spielen","Farm entdecken"],
+"Jugendfarm Riedenberg":["Tiere füttern","Draußen spielen","Farm entdecken"],
+"Etzelfarm":["Tiere füttern","Draußen spielen","Farm entdecken"],
+"Robinson Jugendfarm Botnang":["Tiere füttern","Draußen spielen","Farm entdecken"],
+"Kinder- und Jugendfarm Weilimdorf":["Tiere füttern","Draußen spielen","Farm entdecken"],
+"Abenteuerspielplatz Dracheninsel":["Hütten bauen","Klettern","Abenteuer"],
+"Aktivspielplatz Raitelsberg":["Hütten bauen","Klettern","Abenteuer"],
+"Naturkundemuseum am Löwentor":["Dinos bestaunen","Mammut","Fossilien suchen"],
+"Naturkundemuseum Schloss Rosenstein":["Tiere bestaunen","Eisbär & Wal","Lebensräume entdecken"],
+"Linden-Museum: Was ist deine Superkraft?":["Drachen entdecken","Fabelwesen","Mitmach-Ausstellung"],
+"Planetarium: Kindershows":["Sterne schauen","Weltraumreise","Kuppel-Kino"],
+"Theodor-Heuss-Haus mit Kinderspur":["Kinderspur folgen","Basteln","Entdecken"],
+"Mercedes-Benz Museum: 130 Jahre Nutzfahrzeuge":["Lkw & Busse anschauen","Autos bestaunen","Rampen laufen"],
+"Theater in der Badewanne":["Figurentheater","Hand- & Stabpuppen","Musik"],
+"Theater am Faden":["Marionetten","Schattenspiel","Stabpuppen"],
+"JES Junges Ensemble Stuttgart":["Theater schauen","Musik"]
+};
+const chipsOf=p=>p.chips||CHIPS[p.n]||p.k.flatMap(x=>x.split(/, | und /)).map(x=>x.replace(/\s*\(.*\)/,"")).slice(0,4);
+
+
+const CATS={toben:"Toben",natur:"Tiere & Natur",basteln:"Basteln",staunen:"Staunen",feste:"Feste",cafe:"Kaffeepause"};
+const CATBTN={toben:"🤸 Toben",natur:"🐐 Tiere & Natur",basteln:"🎨 Basteln",staunen:"🎭 Staunen",feste:"🎪 Feste & Märkte",cafe:"☕ Kaffeepause"};
+const CAT_RULES=[
+ ["feste",/Weihnachtsmarkt|Adventsmarkt|Nikolausmarkt|Christkindlesmarkt|Sternenmarkt|Martini|Fasching|Fasnet|Kinderumzug|Christbaumloben|Märchenland|Kinderfest/i],
+ ["toben",/Spielplatz|Indoor|Spielzelt|Griffwerk|KinderWunder|VitArena|Bewegungslandschaft|Sprungbude|Disco|Kinderturntag|Pfaffenäcker|Frechdachs|Aktivspielplatz|Abenteuer|Dracheninsel|Spielbauernhof|Sand Stories|Spielwelt|Klettern|Rutsch|Bällebad|Trampolin|Toben/i],
+ ["natur",/Jugendfarm|Farm|Sonnenhof|Bauernhof|Koi|Naturkunde|Haus des Waldes|Wald(?!au)|Tiere|Ziegen/i],
+ ["basteln",/Bastel|Werkstatt|Kinderbaustelle|LEGO|Schätze|SCHÄTZE|Bücherei|Bibliothek|KreAktivier|Café Paule|Linden-Museum|Haus der Geschichte|Heuss|Kunterbunt|Advent im Haus|Malen|Vorlesen|Holzwerkstatt/i],
+ ["staunen",/Theater|Puppen|Planetarium|Weihnachtssingen|Zauber|Musical|Traumpfade|leuchtet|Bilderbuch|Lichter|Erlebnisdorf|Feluna|Mercedes|Ssst|Adventstürchen|Tannenbaum|Kasper|Hase und der Igel|Schokoladenschiff|Eichhorn/i]
+];
+function catsOf(p){
+  if(p._cats) return p._cats;
+  if(p.c==="cafe") return p._cats=["cafe"];
+  const txt=[p.n,...(p.k||[]),...chipsOf(p)].join(" ");
+  let c=CAT_RULES.filter(r=>r[1].test(txt)).map(r=>r[0]);
+  if(p.c==="spiel"&&!c.includes("toben")) c.unshift("toben");
+  if(!c.length) c=["basteln"];
+  return p._cats=c.slice(0,2);
+}
+const $=s=>document.querySelector(s);
+const DN=["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
+const DK=["So","Mo","Di","Mi","Do","Fr","Sa"];
+const MN=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
+const pad=n=>String(n).padStart(2,"0");
+const iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const fromIso=s=>{const [y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d);};
+const fh=h=>`${Math.floor(h)}${h%1?":"+pad(Math.round(h%1*60)):""}`;
+const fage=a=>a<1?"unter 1":String(a).replace(".",",");
+
+let S={bezirk:"Feuerbach",datum:"",von:14,bis:18,tz:"nachmittag",reach:"oepnv",kids:[2.5],modes:{fuss:true,rad:true,oepnv:true,auto:false},max:30,io:"alle",cats:[],free:false,showFar:false,done:false};
+const TZ={jetzt:["Jetzt",9,13],vormittag:["Vormittag",9,12],mittag:["Mittag",11,15],nachmittag:["Nachmittag",14,18],abend:["Abend",16,20],tag:["Ganzer Tag",9,18]};
+const REACH={fuss:["🚶 Um die Ecke",["fuss"],15],rad:["🚲 Mit dem Rad",["fuss","rad"],20],oepnv:["🚋 Mit der Bahn",["fuss","rad","oepnv"],30],auto:["🚗 Auch weiter",["fuss","rad","oepnv","auto"],45]};
+let HAD_STATE=false;
+try{const s=JSON.parse(localStorage.getItem("kas-v1")||"null");if(s){Object.assign(S,s,{datum:"",showFar:false});HAD_STATE=!!s.done;}}catch(e){}
+if(!TZ[S.tz])S.tz="nachmittag"; if(!REACH[S.reach])S.reach="oepnv";
+function applyPrefs(){const t=TZ[S.tz];S.von=t[1];S.bis=t[2];if(S.tz==="jetzt"){const n=new Date();const v=Math.max(8,Math.min(18,Math.floor((n.getHours()+n.getMinutes()/60)*2)/2));S.von=v;S.bis=Math.min(v+4,22);}const r=REACH[S.reach];S.modes={fuss:false,rad:false,oepnv:false,auto:false};r[1].forEach(m=>S.modes[m]=true);S.max=r[2];}
+applyPrefs();
+function save(){try{localStorage.setItem("kas-v1",JSON.stringify(S));}catch(e){}}
+function nextDow(dow){const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()+(dow-d.getDay()+7)%7);return d;}
+S.datum=iso(new Date().getHours()>=17?(()=>{const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()+1);return d;})():(()=>{const d=new Date();d.setHours(0,0,0,0);return d;})());
+if(S.modes&&S.modes.fuss===undefined)S.modes.fuss=true;
+const isToday=()=>S.datum===iso(new Date());
+if(isToday())S.tz="jetzt";else if(S.tz==="jetzt"||S.tz==="mittag")S.tz="tag";
+
+function km(a,b){const r=x=>x*Math.PI/180;const dLa=r(b[0]-a[0]),dLo=r(b[1]-a[1]);const h=Math.sin(dLa/2)**2+Math.cos(r(a[0]))*Math.cos(r(b[0]))*Math.sin(dLo/2)**2;return 2*6371*Math.asin(Math.sqrt(h));}
+function times(p){
+  const d=km(BEZIRKE[S.bezirk],p.ll), t={};
+  if(!p.auto && d<=15) t.rad=Math.round(3+d*4.5);
+  if(!p.auto && d<=4) t.fuss=Math.round(3+d*17);
+  if(!p.auto) t.oepnv=Math.round(8+Math.min(d,6)*3+Math.max(0,d-6)*1.6);
+  t.auto=Math.round(6+Math.min(d,8)*2.6+Math.max(0,d-8)*1.1);
+  return t;
+}
+function hoursOn(p,ds){
+  const day=fromIso(ds).getDay();
+  if(p.x){const m=p.x.find(e=>e.d===ds);return m?(m.h||true):false;}
+  if(p.d && (ds<p.d[0]||ds>p.d[1])) return false;
+  if(p.skip && p.skip.some(z=>ds>=z[0]&&ds<=z[1])) return false;
+  if(p.o==="day") return [8,19];
+  if(p.o===null||p.o===undefined) return true;
+  return p.o[day]||false;
+}
+const fitsAge=(p,a)=>a>=p.a[0]&&a<=p.a[1];
+
+var OPEN={};
+var CARDS=[],TOP=[];
+var MARK={gem:{},war:{}};
+try{const m=JSON.parse(localStorage.getItem("kas-marks")||"null");if(m&&m.gem&&m.war)MARK=m;}catch(e){}
+function saveMark(){try{localStorage.setItem("kas-marks",JSON.stringify(MARK));}catch(e){}}
+function render(){
+  applyPrefs(); save(); renderDays(); renderSum(); updMarkN();
+  CARDS.length=0;
+  const ds=S.datum, dObj=fromIso(ds);
+  const res={ev:[],ort:[],spiel:[],cafe:[]}; let far=0;
+  for(const p of DATA){
+    const h=hoursOn(p,ds); if(!h) continue;
+    if(Array.isArray(h)){const ov=Math.min(h[1],S.bis)-Math.max(h[0],S.von); if(ov<1 && !(p.x&&ov>0)) continue;}
+    if(S.io!=="alle" && p.t!==S.io) continue;
+    if(S.cats&&S.cats.length && !catsOf(p).some(c=>S.cats.includes(c))) continue;
+    if(S.free && !/kostenlos/.test(p.cost||"")) continue;
+    if(!S.kids.some(a=>fitsAge(p,a))) continue;
+    const t=times(p); const allowed=["fuss","rad","oepnv","auto"].filter(m=>S.modes[m]&&t[m]!==undefined);
+    if(!allowed.length) continue;
+    const best=Math.min(...allowed.map(m=>t[m]));
+    if(best>S.max){far++; if(!S.showFar) continue;}
+    res[p.c].push({p,h,t,allowed,best});
+  }
+  const score=r=>{const p=r.p;let s=0;
+    const sk=specOf(p); if(sk) s+=sk.k==="day"?50:25; if(p.c==="spiel"||p.c==="cafe") s-=15;
+    if(S.kids.every(a=>fitsAge(p,a))) s+=12; if(p.v) s+=6; if(Array.isArray(r.h)) s+=5;
+    if(r.best>S.max) s-=30;
+    if(MARK.war[p.n]) s-=25; if(MARK.gem[p.n]) s+=10;
+    if(p.c==="ev"&&catsOf(p).includes("feste")){ if(p.x&&r.best>15) s-=35; else if(r.best>20) s-=15; }
+    if(/bibliothek/i.test(p.n)&&p.c==="ort"&&r.best>15) s-=25;
+    return s-r.best*1.0;};
+  for(const k in res) res[k].sort((a,b)=>score(b)-score(a));
+  const all=[...res.ev,...res.ort,...res.spiel,...res.cafe].sort((a,b)=>score(b)-score(a));
+  const top=[];const seen=new Set();let sp=0,cf=0;const cafeOk=S.io==="in"||S.cats.includes("cafe"),cafeOnly=S.cats.includes("cafe");
+  const allFit=r=>S.kids.every(a=>fitsAge(r.p,a)), known=r=>Array.isArray(r.h)&&!/prüfen|voraussichtlich|unbekannt/.test(r.p.note||"");
+  const catCount={};
+  const isSp=(r,k)=>{const x=specOf(r.p);return x&&x.k===k;};
+  const p1=all.filter(r=>allFit(r)&&known(r));
+  const spOk=r=>allFit(r)&&(known(r)||(r.p.c==="ev"&&r.h!==null));
+  const pools=[all.filter(r=>spOk(r)&&isSp(r,"day")&&r.best<=(catsOf(r.p).includes("feste")?20:25)),all.filter(r=>spOk(r)&&isSp(r,"until")&&r.best<=20),p1,p1.slice(),all.filter(r=>known(r)),all];
+  for(const pool of pools) for(const r of pool){if(top.length>=3)break;if(top.includes(r))continue;const key=r.p.ll.join();if(seen.has(key))continue;if(r.p.c==="spiel"&&sp>=1)continue;if(r.p.c==="cafe"&&(!cafeOk||(cf>=1&&!cafeOnly)))continue;if(/bibliothek/i.test(r.p.n)&&r.p.c==="ort"&&r.best>15)continue;const pc=catsOf(r.p)[0];if((pool===pools[0]||pool===pools[2])&&(catCount[pc]||0)>=2)continue;if(pc==="feste"&&(catCount.feste||0)>=1)continue;top.push(r);seen.add(key);catCount[pc]=(catCount[pc]||0)+1;if(r.p.c==="spiel")sp++;if(r.p.c==="cafe")cf++;}
+  TOP=top;
+  const total=all.length;
+  const dateTxt=`${DN[dObj.getDay()]}, ${dObj.getDate()}. ${MN[dObj.getMonth()]}`;
+  $("#summary").textContent=total?`Meine Top 3 für ${dateTxt}`:`Für ${dateTxt} hab ich leider nichts Passendes gefunden.`;
+  $("#sub").textContent=(total?`${total} ${total===1?"Idee":"Ideen"} gefunden · ${fh(S.von)}–${fh(S.bis)} Uhr ab ${S.bezirk}`:"Probier ein anderes Zeitfenster, mehr Anfahrt oder nimm das Auto dazu.");
+  {const es=$("#evstate");if(es){if(typeof EVSTATE==="undefined"||EVSTATE==="lädt")es.textContent="🔄 Termine werden geladen …";else if(EVSTATE==="fehler")es.textContent="⚠️ Termine gerade nicht verfügbar – feste Orte werden trotzdem angezeigt";else{const m=EVSTATE.match(/(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?/);es.textContent=m?`🔄 Termine zuletzt aktualisiert: ${+m[3]}.${+m[2]}.${m[4]?`, ${m[4]}:${m[5]} Uhr`:""}`:"";}}}
+  let html="";
+  if(top.length) html+=`<div class="top3wrap"><div class="list top3" id="top3">${top.map((r,i)=>card(r,i+1)).join("")}</div><button class="k-shareall" type="button" data-act="shareall">📤 Top ${top.length} teilen</button></div>`;
+  if(!total){
+    const sug=[];
+    if(S.reach!=="auto") sug.push(`<button class="sug" data-sug="reach">Etwas weiter fahren</button>`);
+    if(S.tz!=="tag") sug.push(`<button class="sug" data-sug="tag">Ganzen Tag anschauen</button>`);
+    if(S.io!=="alle"||S.cats.length||S.free) sug.push(`<button class="sug" data-sug="filter">Filter zurücksetzen</button>`);
+    sug.push(`<button class="sug" data-sug="next">Nächsten Tag anschauen</button>`);
+    html+=`<div class="empty"><div class="eb">🙈</div><p>Hier ist gerade nichts dabei. Mit einem Tipp findest du mehr:</p><div class="sugs">${sug.join("")}</div></div>`;
+  }
+  const rest=k=>res[k].filter(r=>!top.includes(r));
+  const sec=(title,arr,key)=>arr.length?`<details class="alt fold" data-k="${key}"${OPEN[key]?" open":""}><summary><span class="ft">${title}</span><span class="fc">${arr.length}</span><span class="fa">▾</span></summary><div class="list" style="margin-top:12px">${arr.map(r=>card(r)).join("")}</div></details>`:"";
+  html+=sec("✨ Weitere Termine",rest("ev"),"ev")+sec("🏠 Weitere Orte",rest("ort"),"ort")+sec("🛝 Spielplätze",rest("spiel"),"spiel")+sec("☕ Cafés mit Spielecke",rest("cafe"),"cafe");
+  {const nb=[];if(S.io!=="in")nb.push(`<button class="sug" data-sug="regen">🌧️ Bei Regen</button>`);if(!S.free)nb.push(`<button class="sug" data-sug="frei">💶 Kostenlos</button>`);if(!(S.io==="out"&&S.cats.length===1&&S.cats[0]==="toben"))nb.push(`<button class="sug" data-sug="toben">🤸 Draußen toben</button>`);
+   if(total&&nb.length) html+=`<div class="nope"><p>Nichts Passendes dabei?</p><div class="sugs">${nb.join("")}</div></div>`;}
+  if(far && !S.showFar) html+=`<button class="more" id="farbtn">${far===1?"1 weitere Idee liegt":far+" weitere Ideen liegen"} weiter weg – zeigen</button>`;
+  else if(S.showFar) html+=`<button class="more" id="farbtn">Nur Ideen bis ${S.max} Min. zeigen</button>`;
+  $("#results").innerHTML=html;
+  document.querySelectorAll("details.fold").forEach(d=>d.addEventListener("toggle",()=>{OPEN[d.dataset.k]=d.open;}));
+  const fb=$("#farbtn"); if(fb) fb.onclick=()=>{S.showFar=!S.showFar;render();};
+  document.querySelectorAll("[data-sug]").forEach(b=>b.onclick=()=>{const k=b.dataset.sug;
+    if(k==="reach"){const o=Object.keys(REACH);S.reach=o[Math.min(o.length-1,o.indexOf(S.reach)+1)];}
+    if(k==="regen")S.io="in"; if(k==="frei")S.free=true; if(k==="toben"){S.io="out";S.cats=["toben"];}
+    if(k==="tag")S.tz="tag"; if(k==="filter"){S.io="alle";S.cats=[];S.free=false;}
+    if(k==="next"){const d=fromIso(S.datum);d.setDate(d.getDate()+1);const lim=new Date();lim.setHours(0,0,0,0);lim.setDate(lim.getDate()+6);if(d<=lim)S.datum=iso(d);if(!isToday()&&S.tz==="jetzt")S.tz="tag";}
+    syncCtl();render();if(k==="regen"||k==="frei"||k==="toben"){const sm=$("#summary");if(sm)sm.scrollIntoView({behavior:"smooth",block:"start"});}});
+
+}
+const TICKET=/Theater|FITZ|Puppentheater|Adventstürchen|Tannenbaum|Kasper|Weihnachtssingen|Zauber|Musical|Planetarium|Traumpfade|leuchtet|OH LENI|KinderWunder|Junges Schloss|Schokoladenschiff|Ssst/;
+const NOPRAM=/Naturkundemuseum am Löwentor/;
+function practOf(p){
+  if(NOPRAM.test(p.n)) return "🚼 Kinderwagen nicht in der Ausstellung";
+  if(p.px) return p.px;
+  if(TICKET.test(p.n)&&!/kostenlos/.test(p.cost||"")) return "🎟️ Tickets vorab kaufen";
+  const m=S.datum?Number(S.datum.slice(5,7)):new Date().getMonth()+1;
+  if(p.t==="out"&&p.c!=="ev"&&catsOf(p).includes("natur")&&(m>=10||m<=3)) return "🥾 Matschhose an";
+  return "";
+}
+function specOf(p){
+  if(p.c!=="ev") return null;
+  const dd=x=>{const o=fromIso(x);return `${o.getDate()}.${o.getMonth()+1}.`;};
+  if(p.x){const o=fromIso(S.datum);return {k:"day",t:`✨ Nur am ${DN[o.getDay()].slice(0,2)}, ${dd(S.datum)}`};}
+  if(p.d){const len=(fromIso(p.d[1])-fromIso(p.d[0]))/864e5;
+    if(len<=4) return {k:"day",t:`✨ Nur bis ${DN[fromIso(p.d[1]).getDay()].slice(0,2)}, ${dd(p.d[1])}`};
+    const left=Math.round((fromIso(p.d[1])-fromIso(S.datum))/864e5);return {k:"until",t:left<=7?`⏳ Nur noch ${left+1} ${left?"Tage":"Tag"}`:`⏳ Nur bis ${dd(p.d[1])}`};}
+  return null;
+}
+const ARTIFACT_LINK="https://claude.ai/artifact/FW1tXu5RBW3L9pmMRb7pmG";
+function emoOf(p){
+  if(p.c==="cafe") return "☕";
+  const t=(chipsOf(p).join(" ")+" "+p.n).toLowerCase();
+  const M=[[/stockbrot|lagerfeuer|feuerschale/,"🔥"],[/latern/,"🏮"],[/feuerwehr/,"🚒"],[/pony|reiten|ziege|tier|bauernhof|jugendfarm|streichel|schaf|hühner/,"🐐"],[/puppen|figurentheater|theater|märchen/,"🎭"],[/konzert|musik|singen|orchester|trommel/,"🎵"],[/bilderbuch|vorlesen|bibliothek|bücher/,"📚"],[/advent|weihnacht|nikolaus|kranz|christbaum/,"🎄"],[/bastel|malen|werkstatt|kreativ|filzen/,"✂️"],[/turnen|klettern|toben|hüpf|trampolin|bewegung/,"🤸"],[/wasser|schwimm|plansch/,"💦"],[/eisenbahn|züglein|bahn fahren|straßenbahn/,"🚂"],[/karussell|rummel|fasching|fasnet|fest\b/,"🎠"],[/sand|rutsche|schaukel|spielplatz/,"🛝"],[/museum|ausstellung|entdecken|forschen/,"🔎"]];
+  for(const [re,e] of M) if(re.test(t)) return e;
+  return p.c==="ev"?"🎉":p.t==="in"?"🏠":"🌳";
+}
+function durTxt(min){min=Math.max(5,Math.round(min/5)*5);if(min<60)return min+" Min.";const hh=Math.floor(min/60),mm=min%60;return mm?`${hh} Std. ${mm} Min.`:`${hh} Std.`;}
+function infoOf(r){
+  const {p,h,t,allowed,best}=r;
+  const ICON={fuss:"🚶",rad:"🚲",oepnv:"🚋",auto:"🚗"};
+  const chips=chipsOf(p);
+  const hl=p.hl||(chips.length?chips.slice(0,2).join(" & "):p.n);
+  const bm=allowed.find(m=>t[m]===best);
+  const goShort=bm?`${ICON[bm]} ${best} Min.`:"–";
+  const known=Array.isArray(h);
+  const exact=known?(p.o==="day"?"tagsüber":`${fh(h[0])}–${fh(h[1])} Uhr`):"Zeiten vorher prüfen";
+  const now=new Date(), rds=r.ds||S.datum, today=rds===iso(now);
+  let ts=exact, tc=known?"":"wac";
+  if(known&&today&&p.o!=="day"){
+    const n=now.getHours()+now.getMinutes()/60, arrive=n+best/60;
+    if(n>=h[1]){ts="Heute schon vorbei";tc="noc";}
+    else if(n<h[0]){const m=(h[0]-n)*60;ts=m<=180?`Startet in ${durTxt(m)}`:`Ab ${fh(h[0])} Uhr`;tc="okc";}
+    else if((h[1]-arrive)*60<30){ts=`Endet bald (${fh(h[1])} Uhr)`;tc="wac";}
+    else{ts=`Läuft noch ${durTxt((h[1]-n)*60)}`;tc="okc";}
+  }
+  if(r.ds&&!today&&p.c==="ev"){const o=fromIso(r.ds);ts=`${DK[o.getDay()]}, ${o.getDate()}.${o.getMonth()+1}. · ${known?exact:"Zeit prüfen"}`;}
+  const c=p.cost||"", free=/kostenlos/.test(c);
+  return {p,chips,hl,bm,goShort,known,exact,today,ts,tc,c,free,ICON};
+}
+/* Teilen: fertige Nachricht zum Einfügen in WhatsApp/iMessage; Link = Quelle des Termins (p.u, sonst aus der Quellenangabe abgeleitet) */
+function srcLink(p){
+  if(p.u&&/^https:\/\//.test(p.u)) return p.u;
+  const q=String(p.q||"");
+  let m=q.match(/@([A-Za-z0-9_][A-Za-z0-9._]*[A-Za-z0-9_])/); if(m) return "https://www.instagram.com/"+m[1]+"/";
+  m=q.match(/\b((?:[a-z0-9-]+\.)+(?:de|com|org|net|tv|eu)(?:\/[^\s,;)]*)?)/i); if(m) return "https://"+m[1];
+  return "";
+}
+function dayWord(ds){
+  const o=fromIso(ds||S.datum), t=new Date(); t.setHours(0,0,0,0);
+  const diff=Math.round((o-t)/864e5);
+  return diff===0?"heute":diff===1?"morgen":`${DN[o.getDay()]}, ${o.getDate()}.${o.getMonth()+1}.`;
+}
+function shareLines(r){
+  const i=infoOf(r), p=i.p, link=srcLink(p);
+  const cost=i.free?"kostenlos":(i.c||"");
+  const L=[`${emoOf(p)} ${i.hl}`,`${p.n} · ${p.b}`,`🕒 ${i.exact} · ${i.goShort} ab ${S.bezirk}${cost?" · "+cost:""}`];
+  if(i.chips.length) L.push(`🧒 ${i.chips.slice(0,4).join(", ")}`);
+  if(link) L.push(`👉 ${link}`);
+  return L;
+}
+function shareOf(r){
+  const d=dayWord(r.ds);
+  return `Idee für ${d}:\n`+shareLines(r).join("\n")+`\n\nWer kommt mit? 😊`;
+}
+function shareTop(){
+  const d=dayWord();
+  return `${TOP.length===1?"Eine Idee":TOP.length+" Ideen"} für ${d} 👇\n\n`+TOP.map((r,k)=>{const L=shareLines(r);L[0]=`${k+1}. ${L[0]}`;return L.join("\n");}).join("\n\n")+`\n\nWelche nehmen wir? 😊`;
+}
+/* Café in der Nähe: nächstes Café mit Spielecke, das am gewählten Tag offen hat, bis ca. 10 Min. zu Fuß */
+function cafeNear(r){
+  const p=r.p; if(p.c==="cafe") return null;
+  const ds=r.ds||S.datum; let b=null;
+  for(const q of DATA){ if(q.c!=="cafe"||!hoursOn(q,ds)||!S.kids.some(a=>fitsAge(q,a))) continue;
+    const d=km(p.ll,q.ll); if(d>0.42) continue;
+    const same=d<0.05||!!(q.hk&&(p.n+" "+p.b).includes(q.hk)); const m=same?0:Math.max(1,Math.round(3+d*17)); if(!b||m<b.m) b={q,m,same}; }
+  return b;
+}
+function cafeTxt(c){return c.same?"im selben Haus":`ca. ${c.m} Min. zu Fuß`;}
+function card(r,rank){
+  const {p,t,allowed,best}=r;
+  const i=infoOf(r), id=CARDS.push(r)-1;
+  const MODE={fuss:"walking",rad:"bicycling",oepnv:"transit",auto:"driving"};
+  const full=!!rank;
+  const cat=p.c==="ev"?"ev":p.t;
+  const gem=!!MARK.gem[p.n], war=!!MARK.war[p.n];
+  const costShort=i.free?"kostenlos":(i.c||"vorher prüfen");
+  const costRest=i.free?i.c.replace(/kostenlos,?\s*/,"").replace(/^\((.*)\)$/,"$1"):"";
+  const goAll=allowed.map(m=>`<span class="${t[m]===best?"best":""}">${i.ICON[m]} ${t[m]} Min.</span>`).join("");
+  const fits=S.kids.map(a=>fitsAge(p,a)), nFit=fits.filter(Boolean).length, ageOk=nFit===S.kids.length;
+  const ageShort=S.kids.length===1?(ageOk?`✓ ${fage(S.kids[0])} J. passt`:(S.kids[0]<p.a[0]?`✗ erst ab ${String(p.a[0]).replace(".",",")} J.`:"✗ eher zu klein")):(ageOk?"✓ passt für alle":`${nFit} von ${S.kids.length} passen`);
+  const ages=S.kids.map(a=>fitsAge(p,a)?`<span class="age ok">✓ ${fage(a)} J. passt</span>`:`<span class="age no">✗ ${fage(a)} J. (${a<p.a[0]?"erst ab "+p.a[0]:"eher zu klein"})</span>`).join("");
+  const sp=specOf(p), emo=emoOf(p), cn=cafeNear(r);
+  const srcP=`<p class="k-src">📄 Quelle: ${srcHtml(p)||"–"}</p>`;
+  const warnP=(p.v||p.c!=="ev")?"":`<span class="k-warn">ℹ️ Noch nicht bestätigt, vorher prüfen</span>`;
+  const isNew=NEWS.has(p.n);
+  const hints=[practOf(p),p.note,p.auto?"Nur mit Auto sinnvoll":"",costRest].filter(Boolean);
+  const badges=[sp?`<span class="kb">${sp.t}</span>`:`<span class="kb">${p.t==="in"?"🏠 Drinnen":"🌳 Draußen"} · geht immer</span>`,war?`<span class="kb kb-war">✓ Wart ihr schon</span>`:"",isNew?`<span class="kb kb-new">Neu</span>`:"",i.free?`<span class="kb kb-new">Kostenlos</span>`:""].join("");
+  const markBtn=on=>`${on?"★ Gemerkt":"☆ Merken"}`;
+  const route=`https://www.google.com/maps/dir/?api=1&destination=${p.ll[0]},${p.ll[1]}&travelmode=${MODE[i.bm]||"transit"}`;
+  const body=`<div class="k-body">
+    <div class="k-facts"><div><small>Uhrzeit</small><b>${i.exact}</b></div><div><small>Preis</small><b class="${i.free?"okc":""}">${costShort}</b></div><div><small>Alter</small><b class="${ageOk?"okc":"noc"}">${ageShort}</b></div></div>
+    <div class="k-row"><div class="k-lab">🧒 Für die Kids</div><div class="k-chips">${i.chips.map(x=>`<span>${x}</span>`).join("")}</div>${S.kids.length>1?`<div class="k-ages">${ages}</div>`:""}</div>
+    ${p.e?`<div class="k-row"><div class="k-lab">☕ Für euch</div><div class="k-txt">${p.e}</div></div>`:""}
+    ${cn?`<div class="k-row"><div class="k-lab">☕ Danach ins Café</div><div class="k-txt"><b>${cn.q.n}</b> · ${cafeTxt(cn)}<br>${cn.q.hl}</div></div>`:""}
+    ${hints.length?`<div class="k-row"><div class="k-lab">💡 Gut zu wissen</div><ul class="k-know">${hints.map(x=>`<li>${x}</li>`).join("")}</ul></div>`:""}
+    ${allowed.length>1?`<div class="k-row"><div class="k-lab">🧭 Alle Wege</div><div class="k-go">${goAll}</div></div>`:""}
+    <div class="k-foot">
+      ${full?"":`<button class="k-btn pri" type="button" data-act="share">📤 Teilen</button><button class="k-btn" type="button" data-act="mark" data-lbl="1" aria-pressed="${gem}">${markBtn(gem)}</button>`}
+      ${full?"":`<a class="k-btn" href="${route}" target="_blank" rel="noopener">📍 Route</a>`}
+      <button class="k-btn${full?" wide":""}" type="button" data-act="war" aria-pressed="${war}">${war?"✓ Wart ihr schon":"Waren wir schon"}</button>
+    </div>
+    ${full?"":warnP+srcP}
+  </div>`;
+  if(full) return `<article class="card k4 full ${cat}${gem?" gem":""}" data-id="${id}">
+    <div class="k-hero">
+      <div class="k-title"><div><h3><span class="rank">${rank}</span>${i.hl}</h3><div class="k-sub">${p.n} · ${p.b}</div><div class="k-when"><span class="${i.tc}">🕒 ${i.ts}</span> · ${i.goShort}</div></div><span class="k-emo" aria-hidden="true">${emo}</span></div>
+      <div class="k-top"><div class="k-badges">${badges}</div><button class="k-mark" type="button" data-act="mark" data-lbl="1" aria-pressed="${gem}">${markBtn(gem)}</button></div>
+    </div>
+    <div class="k-main">
+      <div class="k-act k-act3"><button class="k-btn pri" type="button" data-act="share">📤 Teilen</button><a class="k-btn" href="${route}" target="_blank" rel="noopener">📍 Route</a><button class="k-btn" type="button" data-act="toggle" aria-expanded="false">Details <i>▾</i></button></div>
+      ${warnP}${srcP}
+    </div>
+    ${body}
+  </article>`;
+  return `<article class="card k4 row ${cat}${gem?" gem":""}" data-id="${id}">
+    <button class="k-rowbtn" type="button" data-act="toggle" aria-expanded="false"><span class="k-ric" aria-hidden="true">${emo}</span><span class="k-rt"><b>${i.hl}${isNew?`<span class="k-rnew">Neu</span>`:""}</b><span>${p.n}</span><span class="k-rs">${sp?"✨ ":""}${war?"✓ ":""}${i.ts} · ${i.goShort}</span></span><span class="k-star" aria-label="gemerkt">★</span><span class="k-chev" aria-hidden="true">▾</span></button>
+    ${body}
+  </article>`;
+}
+function toast(msg){let t=$("#toast");if(!t){t=document.createElement("div");t.id="toast";t.setAttribute("role","status");document.body.appendChild(t);}t.textContent=msg;t.classList.add("on");clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove("on"),2600);}
+async function shareText(txt){
+  try{await navigator.clipboard.writeText(txt);toast("Nachricht kopiert – in WhatsApp oder iMessage einfügen");return;}catch(e){}
+  let b=$("#copybox");if(b)b.remove();
+  b=document.createElement("div");b.id="copybox";b.innerHTML=`<b>Nachricht zum Kopieren</b><textarea readonly></textarea><button class="k-btn pri" type="button" data-c="1">Kopieren</button><button class="k-btn" type="button">Schließen</button>`;
+  document.body.appendChild(b);const ta=b.querySelector("textarea");ta.value=txt;ta.focus();ta.select();
+  const [c,x]=b.querySelectorAll("button");
+  c.onclick=()=>{ta.focus();ta.select();let ok=false;try{ok=document.execCommand("copy");}catch(e){}toast(ok?"Nachricht kopiert":"Bitte Text markieren und kopieren");if(ok)b.remove();};
+  x.onclick=()=>b.remove();
+}
+function cardClick(e){
+  const b=e.target.closest("[data-act]"); if(!b) return;
+  const act=b.dataset.act;
+  if(act==="shareall"){shareText(shareTop());return;}
+  const art=b.closest(".k4"); if(!art) return;
+  const r=CARDS[+art.dataset.id]; if(!r) return; const n=r.p.n;
+  if(act==="toggle"){const o=art.classList.toggle("open");art.querySelectorAll('[data-act="toggle"]').forEach(x=>x.setAttribute("aria-expanded",o));}
+  else if(act==="src"){const sEl=art.querySelector(".k-src");sEl.hidden=!sEl.hidden;b.setAttribute("aria-expanded",!sEl.hidden);}
+  else if(act==="share"){shareText(shareOf(r));}
+  else if(act==="mark"){const on=!MARK.gem[n];if(on)MARK.gem[n]=1;else delete MARK.gem[n];saveMark();art.classList.toggle("gem",on);
+    art.querySelectorAll('[data-act="mark"]').forEach(x=>{x.setAttribute("aria-pressed",on);x.textContent=x.dataset.lbl?(on?"★ Gemerkt":"☆ Merken"):(on?"★":"☆");});
+    updMarkN();toast(on?joyOf(r):"Nicht mehr gemerkt");if(on)burst(b);}
+  else if(act==="war"){const on=!MARK.war[n];if(on)MARK.war[n]=1;else delete MARK.war[n];saveMark();b.setAttribute("aria-pressed",on);b.textContent=on?"✓ Wart ihr schon":"Waren wir schon";
+    toast(on?"Als besucht markiert – rutscht künftig nach hinten":"Markierung entfernt");}
+}
+$("#results").addEventListener("click",cardClick);
+$("#fres").addEventListener("click",cardClick);
+
+/* Suchen und Merkliste: durchsucht alle Termine der nächsten 30 Tage und alle festen Orte, unabhängig von Tag-, Zeit- und Ortsfilter */
+const norm=x=>String(x||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/ß/g,"ss");
+function rOf(p){
+  const base=new Date();base.setHours(0,0,0,0);let ds=null,h=null;
+  for(let i=0;i<30;i++){const d=new Date(base);d.setDate(base.getDate()+i);const k=iso(d);const x=hoursOn(p,k);if(x){ds=k;h=x;break;}}
+  if(!ds){ if(p.c==="ev") return null; ds=iso(base); h=true; }
+  const t=times(p); let allowed=["fuss","rad","oepnv","auto"].filter(m=>S.modes[m]&&t[m]!==undefined);
+  if(!allowed.length) allowed=["fuss","rad","oepnv","auto"].filter(m=>t[m]!==undefined);
+  const best=Math.min(...allowed.map(m=>t[m]));
+  return {p,h,t,allowed,best,ds};
+}
+function hay(p){return norm([p.n,p.hl,p.b,(p.chips||[]).join(" "),(p.k||[]).join(" "),p.q,p.e].join(" "));}
+var FMODE="suchen";
+function renderFind(){
+  const el=$("#fres");
+  const sec=(t,html)=>`<div class="f-h">${t}</div>${html}`;
+  $("#findbar").hidden=FMODE!=="suchen";
+  const q=FMODE==="suchen"?norm($("#q").value).trim():"";
+  if(FMODE==="gemerkt"){
+    const ms=DATA.filter(p=>MARK.gem[p.n]).map(rOf).filter(Boolean).sort((a,b)=>a.ds<b.ds?-1:a.ds>b.ds?1:a.best-b.best);
+    el.innerHTML=ms.length?sec(`⭐ Eure gemerkten Ideen (${ms.length})`,ms.map(r=>card(r,0)).join("")):
+      `<div class="f-h">⭐ Eure gemerkten Ideen</div><div class="f-empty"><b>Noch nichts gemerkt.</b><br>Tippe bei einer Idee auf „☆ Merken“, dann findest du sie hier wieder, sortiert nach dem nächsten Termin.</div>`;
+    return;
+  }
+  if(!q){
+    const ex=["Feuerbach","Puppentheater","Stockbrot","Weihnachtsmarkt","Tiere","Indoor"];
+    el.innerHTML=`<div class="f-empty">Such nach einem Ort, einem Termin oder einem Stadtteil. Gefunden werden alle Termine der nächsten Wochen und alle festen Orte, egal welcher Tag unter „Entdecken“ gewählt ist.</div><div class="f-ex">${ex.map(x=>`<button type="button" class="chip" data-ex="${x}">${x}</button>`).join("")}</div>`;
+    el.querySelectorAll("[data-ex]").forEach(b=>b.onclick=()=>{$("#q").value=b.dataset.ex;renderFind();});
+    return;
+  }
+  const words=q.split(/\s+/).filter(Boolean);
+  const hits=DATA.filter(p=>{const hs=hay(p);return words.every(w=>hs.includes(w));}).map(rOf).filter(Boolean);
+  const nm=r=>words.every(w=>norm(r.p.n+" "+(r.p.hl||"")).includes(w))?0:1;
+  hits.sort((a,b)=>nm(a)-nm(b)||(a.p.c==="ev"?0:1)-(b.p.c==="ev"?0:1)||(a.ds<b.ds?-1:a.ds>b.ds?1:0)||a.best-b.best);
+  el.innerHTML=hits.length?sec(`${hits.length} Treffer`,hits.slice(0,30).map(r=>card(r,0)).join("")+(hits.length>30?`<div class="f-empty">Die ersten 30 von ${hits.length}. Gib ein weiteres Wort ein, um einzugrenzen.</div>`:"")):
+    `<div class="f-empty"><b>Nichts gefunden.</b><br>Das Tool kennt die Termine der nächsten Wochen und feste Orte in und um Stuttgart. Neue Termine kommen täglich dazu.</div>`;
+}
+function updMarkN(){const n=Object.keys(MARK.gem).filter(k=>DATA.some(p=>p.n===k)).length;const c=$("#markn");c.textContent=n;c.hidden=n<1;}
+function setTab(t,fromPop){
+  if(!fromPop){try{const inSub=history.state&&history.state.kasTab;
+    if(t==="ideen"){if(inSub){history.back();return;}}
+    else{const st={kasTab:t};if(inSub)history.replaceState(st,"");else history.pushState(st,"");}}catch(e){}}
+  document.querySelectorAll("#tabbar [data-tab]").forEach(b=>{if(b.dataset.tab===t)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current");});
+  if(t==="ideen"){$("#find").hidden=true;document.body.classList.remove("finding");render();window.scrollTo({top:0});return;}
+  FMODE=t;$("#find").hidden=false;document.body.classList.add("finding");renderFind();window.scrollTo({top:0});
+  if(t==="suchen")setTimeout(()=>$("#q").focus(),50);
+}
+document.querySelectorAll("#tabbar [data-tab]").forEach(b=>b.onclick=()=>setTab(b.dataset.tab));
+/* Zurück-Geste/-Taste des Handys führt aus Suchen und Gemerkt zurück zu Entdecken */
+window.addEventListener("popstate",e=>setTab((e.state&&e.state.kasTab)||"ideen",true));
+try{if(history.state&&history.state.kasTab)history.replaceState(null,"");}catch(e){}
+$("#q").addEventListener("input",()=>{clearTimeout(renderFind.t);renderFind.t=setTimeout(renderFind,120);});
+$("#q").addEventListener("keydown",e=>{if(e.key==="Escape")setTab("ideen");});
+
+/* Bedienung */
+function chipBtns(el,items,isOn,onTap){
+  if(!el) return;
+  el.innerHTML=items.map(([k,l])=>`<button class="chip" data-k="${k}" aria-pressed="${isOn(k)}">${l}</button>`).join("");
+  el.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{onTap(b.dataset.k);b.classList.remove("pop");void b.offsetWidth;b.classList.add("pop");syncCtl();render();});
+}
+const AGES=[[0.5,"unter 1"],[1,"1"],[1.5,"1,5"],[2,"2"],[2.5,"2,5"],[3,"3"],[3.5,"3,5"],[4,"4"],[5,"5"],[6,"6"],[7,"7"],[8,"8"],[9,"9"],[10,"10"]];
+S.kids=S.kids.map(a=>AGES.reduce((b,x)=>Math.abs(x[0]-a)<Math.abs(b-a)?x[0]:b,AGES[0][0])).slice(0,4);
+function syncCtl(){
+  chipBtns($("#tz"),[...(isToday()?[["jetzt","<span class=\"ce\">⚡</span><span class=\"cl\">Jetzt</span>"]]:[]),["vormittag","<span class=\"ce\">🌅</span><span class=\"cl\">Vormittag</span>"],["nachmittag","<span class=\"ce\">☀️</span><span class=\"cl\">Nachmittag</span>"],["abend","<span class=\"ce\">🌙</span><span class=\"cl\">Abend</span>"],["tag","<span class=\"ce\">📅</span><span class=\"cl\">Ganzer Tag</span>"]],k=>k===S.tz,k=>S.tz=k);
+  {const k=$("#ages");
+   k.innerHTML=S.kids.map((a,i)=>`<span class="kid"><span class="selwrap"><select data-i="${i}" aria-label="Alter Kind ${i+1}">${AGES.map(x=>`<option value="${x[0]}"${x[0]===a?" selected":""}>${x[1]} ${x[0]<=1?"Jahr":"Jahre"}</option>`).join("")}</select></span>${S.kids.length>1?`<button class="kx" data-rm="${i}" aria-label="Kind ${i+1} entfernen">×</button>`:""}</span>`).join("")+(S.kids.length<4?`<button class="kadd" id="kadd">+ weiteres Kind</button>`:"");
+   k.querySelectorAll("select").forEach(sel=>sel.onchange=()=>{S.kids[+sel.dataset.i]=parseFloat(sel.value);render();});
+   k.querySelectorAll("[data-rm]").forEach(b=>b.onclick=()=>{S.kids.splice(+b.dataset.rm,1);syncCtl();render();});
+   const ad=$("#kadd"); if(ad) ad.onclick=()=>{S.kids.push(4);syncCtl();render();};}
+  chipBtns($("#reach"),Object.entries(REACH).map(([k,v])=>[k,v[0]]),k=>k===S.reach,k=>S.reach=k);
+  chipBtns($("#io"),[["alle","<span class=\"ce\">🌈</span><span class=\"cl\">Egal</span>"],["in","<span class=\"ce\">🏠</span><span class=\"cl\">Drinnen</span>"],["out","<span class=\"ce\">🌳</span><span class=\"cl\">Draußen</span>"]],k=>k===S.io,k=>S.io=k);
+  chipBtns($("#cats"),[...Object.entries(CATBTN),["frei","💶 Kostenlos"]],k=>k==="frei"?!!S.free:S.cats.includes(k),k=>{if(k==="frei")S.free=!S.free;else S.cats=S.cats.includes(k)?S.cats.filter(x=>x!==k):[...S.cats,k];});
+  $("#bezirk").value=S.bezirk;
+}
+const bz=$("#bezirk"); Object.keys(BEZIRKE).forEach(b=>bz.add(new Option(b,b))); bz.onchange=()=>{S.bezirk=bz.value;render();};
+if(!Array.isArray(S.cats))S.cats=[];
+function renderDays(){
+  const el=$("#datum"); if(!el)return;
+  const base=new Date();base.setHours(0,0,0,0);let html="";
+  for(let i=0;i<7;i++){const d=new Date(base);d.setDate(base.getDate()+i);const ds=iso(d);
+    const sp=DATA.some(p=>p.c==="ev"&&hoursOn(p,ds)&&(p.x||(p.d&&(fromIso(p.d[1])-fromIso(p.d[0]))/864e5<=4))&&S.kids.some(a=>fitsAge(p,a)));
+    const lab=(i===0?"Heute, ":i===1?"Morgen, ":"")+`${DN[d.getDay()]}, ${d.getDate()}. ${MN[d.getMonth()]}`+(sp?"  ✨":"");
+    html+=`<option value="${ds}"${ds===S.datum?" selected":""}>${lab}</option>`;}
+  el.innerHTML=html;
+}
+$("#datum").onchange=e=>{S.datum=e.target.value;if(isToday())S.tz="jetzt";else if(S.tz==="jetzt")S.tz="tag";syncCtl();render();};
+function renderSum(){
+  const GRP=a=>a<1?"Krabbelkind":a<4?"Kita-Kind":a<7?"Kindergartenkind":"Schulkind";const kids=S.kids.map(a=>`${GRP(a)} (${fage(a)} J.)`).join(" & ");
+  const on=document.body.classList.contains("asking");
+  const first=!(HAD_STATE||S.done);
+  const p=$("#prof");
+  p.innerHTML=`<span class="pi" aria-hidden="true">⚙️</span><span class="pt"><b>${first?"Kurz einrichten":"Eure Einstellungen"}</b><span>ab ${S.bezirk} · ${kids}</span><em>${first?"Startort und Alter der Kids: einmal einstellen, bleibt gespeichert":"Einmal eingestellt, bleibt gespeichert."}</em></span><span class="pb">${on?"Zuklappen":(first?"Einrichten":"Anpassen")} <i aria-hidden="true">▾</i></span>`;
+  p.setAttribute("aria-expanded",on);
+}
+function setAsking(on){document.body.classList.toggle("asking",on);renderSum();}
+$("#prof").onclick=()=>{const on=!document.body.classList.contains("asking");setAsking(on);if(on)$("#ask").scrollIntoView({behavior:"smooth",block:"nearest"});};
+$("#gobtn").onclick=()=>{S.done=true;save();document.body.classList.remove("newbie");setAsking(false);$("#qf").scrollIntoView({behavior:"smooth",block:"start"});};
+syncCtl();
+document.body.classList.toggle("newbie",!HAD_STATE&&!S.done);setAsking(false);
+function greet(){
+  const n=new Date(),h=n.getHours(),d=n.getDay();
+  const t=h>=18?"Guten Abend! 🌙 Schon eine Idee für morgen?"
+    :d===5&&h>=11?"Wochenende in Sicht! 🎉 Worauf haben die Kids Lust?"
+    :(d===6||d===0)?(h<11?"Guten Morgen! ☀️ Was erleben wir heute?":"Schönes Wochenende! ☀️ Wohin geht’s heute?")
+    :h<11?"Guten Morgen! ☕ Was machen wir heute mit den Kids?":"Hallo! 👋 Lust auf einen kleinen Ausflug?";
+  $("#greet").textContent=t;
+}
+greet();
+
+/* Neu seit letztem Besuch: pro Gerät, Termin gilt 3 Tage als neu */
+var NEWS=new Set();
+function markNews(){
+  let m=null;try{m=JSON.parse(localStorage.getItem("kas-seen")||"null");}catch(e){}
+  const first=!m; m=m||{}; const now=Date.now();
+  DATA.forEach(p=>{if(p.c!=="ev")return; if(!(p.n in m)) m[p.n]=first?0:now; if(m[p.n]&&now-m[p.n]<3*864e5) NEWS.add(p.n);});
+  try{localStorage.setItem("kas-seen",JSON.stringify(m));}catch(e){}
+}
+/* Wochenend-Banner: besondere Termine am nächsten Wochenende */
+function wkDays(){
+  const n=new Date(),t=new Date();t.setHours(0,0,0,0);const out=[];
+  for(let i=0;i<7;i++){const d=new Date(t);d.setDate(t.getDate()+i);const w=d.getDay();
+    if(w===5||w===6||w===0){if(i===0&&w===0&&n.getHours()>=15)continue;out.push(iso(d));if(w===0)break;}
+    else if(out.length)break;}
+  return out;
+}
+function renderWkb(){
+  const el=$("#wkb"); if(!el) return;
+  if(EVSTATE==="lädt"){el.innerHTML="";return;}
+  const days=wkDays(); const seen=new Set(); const hits=[];
+  for(const ds of days) for(const p of DATA){
+    if(p.c!=="ev"||seen.has(p.n)||!hoursOn(p,ds)||!S.kids.some(a=>fitsAge(p,a))) continue;
+    const short=p.x||(p.d&&(fromIso(p.d[1])-fromIso(p.d[0]))/864e5<=4); if(!short) continue;
+    seen.add(p.n); hits.push({p,ds});
+  }
+  if(!hits.length){el.innerHTML="";return;}
+  const ref=S.bezirk&&BEZIRKE[S.bezirk]?BEZIRKE[S.bezirk]:null;
+  if(ref) hits.sort((a,b)=>km(ref,a.p.ll)-km(ref,b.p.ll));
+  const nNew=hits.filter(h=>NEWS.has(h.p.n)).length;
+  const names=hits.slice(0,2).map(h=>h.p.hl||h.p.n);
+  const more=hits.length>2?` und ${hits.length-2} weitere`:"";
+  const isNow=days.includes(iso(new Date()));
+  el.innerHTML=`<button class="wkb" type="button" id="wkbtn"><span class="wi" aria-hidden="true">✨</span><span class="wt"><b>${isNow?"Dieses":"Nächstes"} Wochenende besonders</b><span class="ws">${names.join(", ")}${more}${nNew?` · <span class="wn">${nNew} neu</span>`:""}</span></span><span class="wa" aria-hidden="true">›</span></button>`;
+  $("#wkbtn").onclick=()=>{
+    const cnt=ds=>hits.filter(h=>h.ds===ds).length;
+    const best=days.filter(ds=>cnt(ds)).sort((a,b)=>cnt(b)-cnt(a))[0]||days[0];
+    S.datum=best; S.tz=isToday()?"jetzt":"tag"; if(isToday()&&new Date().getHours()<9)S.tz="tag";
+    syncCtl(); render(); const t=$("#summary"); if(t) t.scrollIntoView({behavior:"smooth",block:"start"});
+  };
+}
+/* Vorfreude beim Merken */
+function joyOf(r){
+  const p=r.p, hl=p.hl||p.n;
+  if(p.c==="ev"){const ds=r.ds||S.datum;const t=new Date();t.setHours(0,0,0,0);const diff=Math.round((fromIso(ds)-t)/864e5);
+    if(diff===0) return `★ Gemerkt! Heute ist es so weit: ${hl} 🎉`;
+    if(diff===1) return `★ Gemerkt! Morgen geht’s los: ${hl} 🎉`;
+    if(diff>1) return `★ Gemerkt! Noch ${diff} Tage bis: ${hl} 🎉`;}
+  return `★ Gemerkt! Viel Spaß: ${hl} 🎉`;
+}
+function burst(b){
+  const r=b.getBoundingClientRect(), E=["⭐","✨","🎉","💛","⭐","✨"];
+  E.forEach((e,k)=>{const s=document.createElement("span");s.className="burst";s.textContent=e;
+    s.style.left=(r.left+r.width/2-10)+"px";s.style.top=(r.top-4)+"px";
+    const a=(-150+k*60)*Math.PI/180; s.style.setProperty("--dx",Math.round(Math.cos(a)*50)+"px"); s.style.setProperty("--dy",Math.round(Math.sin(a)*40-30)+"px");
+    document.body.appendChild(s); setTimeout(()=>s.remove(),950);});
+}
+var EVSTATE="lädt";
+/* Daten laden: erst feste Orte, dann Termine. Beide Dateien liegen im Ordner daten/ */
+const holen=f=>fetch("daten/"+f,{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(f);return r.json();});
+holen("orte.json").then(j=>{for(const p of (j.orte||[])) DATA.push(p);}).catch(()=>{}).then(()=>{
+  render();
+  return holen("termine.json").then(j=>{
+    for(const e of (j.events||[])) DATA.push(e);
+    EVSTATE=j.updated||"";markNews();render();
+  });
+}).catch(()=>{EVSTATE="fehler";render();});
+</script>
+</body>
+</html>
+
+</body></html>
