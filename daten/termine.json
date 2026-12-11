@@ -114,10 +114,11 @@
    "hl": "Krabbeln und Klettern",
    "qid": [
     "haus-der-familie",
-    "haus-der-familie-instagram"
+    "haus-der-familie-instagram",
+    "rausmacherin-instagram"
    ],
    "u_versucht": "2026-12-11",
-   "best": "2026-12-01"
+   "best": "2026-12-11"
   },
   {
    "c": "ev",
@@ -224,7 +225,9 @@
    ],
    "hl": "Lichterwald mit Mitmach-Stationen",
    "u": "https://www.eins-und-alles.de/aktuelles/details/eins-alles-leuchtet-2026",
-   "qid": [],
+   "qid": [
+    "rausmacherin-instagram"
+   ],
    "best": "2026-12-11"
   },
   {
@@ -1054,8 +1057,10 @@
    "q": "bethelkirche.de",
    "hl": "Klettern, rutschen, toben",
    "u": "https://www.bethelkirche.de/ueber-uns/gruppen/fuer-kinder/winterspielplatz",
-   "qid": [],
-   "best": "2026-12-07"
+   "qid": [
+    "rausmacherin-instagram"
+   ],
+   "best": "2026-12-11"
   },
   {
    "c": "ev",
@@ -1111,7 +1116,8 @@
    "note": "Pause in KW 47 (16.–22.11.) und über Weihnachten; geschlossen in KW 47 (16.–22.11.) sowie KW 52/53",
    "u": "https://www.markus-haigst.de/familie-kinder-jugend/winterspielplatz-fuer-kinder-0-3-in-begleitung.html",
    "qid": [
-    "ev-kirchengemeinde-markus-haigst"
+    "ev-kirchengemeinde-markus-haigst",
+    "rausmacherin-instagram"
    ],
    "best": "2026-12-11"
   },
@@ -2212,9 +2218,10 @@
    "qid": [
     "jes-junges-ensemble-stuttgart",
     "lift-kinderkalender",
-    "raus-mit-uns-de"
+    "raus-mit-uns-de",
+    "raus-mit-uns-wochen-sammelpost-instagram"
    ],
-   "best": "2026-12-10"
+   "best": "2026-12-11"
   },
   {
    "c": "ev",
@@ -4207,7 +4214,7 @@
    "c": "ev",
    "v": true,
    "neu": "2026-11-26",
-   "best": "2026-11-26",
+   "best": "2026-12-11",
    "n": "Dezember-Programm auf dem Abenteuerspielplatz Feuerbach",
    "b": "Feuerbach (Abenteuerspielplatz)",
    "ll": [
@@ -8631,11 +8638,18 @@
       11,
       18
      ]
+    },
+    {
+     "d": "2026-12-19",
+     "h": [
+      11,
+      18
+     ]
     }
    ],
    "hl": "Salzteig-Anhänger basteln",
    "cost": "Eintritt Indoor-Spielplatz",
-   "note": "ob die Werkstatt im Eintritt enthalten ist, nicht angegeben",
+   "note": "ob die Werkstatt im Eintritt enthalten ist, nicht angegeben; 19.12. laut Instagram ebenfalls Geschenke basteln (11–18 Uhr), Bastelthema evtl. anders",
    "k": [
     "Weihnachtliche Bastelwerkstatt im Indoor-Spielplatz: Salzteig-Anhänger für den Baum oder als Geschenk"
    ],
@@ -8648,7 +8662,8 @@
    "v": true,
    "q": "stuttgart.de Veranstaltungskalender",
    "qid": [
-    "stuttgart-de-veranstaltungskalender"
+    "stuttgart-de-veranstaltungskalender",
+    "der-spielplatz-instagram"
    ],
    "neu": "2026-12-11",
    "best": "2026-12-11",
@@ -8691,7 +8706,8 @@
    "v": true,
    "q": "stuttgart.de Veranstaltungskalender",
    "qid": [
-    "stuttgart-de-veranstaltungskalender"
+    "stuttgart-de-veranstaltungskalender",
+    "der-spielplatz-instagram"
    ],
    "neu": "2026-12-11",
    "best": "2026-12-11",
@@ -8781,6 +8797,51 @@
    "neu": "2026-12-11",
    "u": "https://www.eventfinder.de/veranstaltung/3156379/dschungelbuch-in-stuttgart-am-2026-12-22-um-16-00-uhr/",
    "px": "🎟️ Tickets vorab kaufen"
+  },
+  {
+   "c": "ev",
+   "n": "Weihnachtsfeier auf der Jugendfarm Stammheim",
+   "b": "Stammheim (Jugendfarm, Im Egerten 3)",
+   "ll": [
+    48.852,
+    9.157
+   ],
+   "t": "out",
+   "a": [
+    5,
+    12
+   ],
+   "x": [
+    {
+     "d": "2026-12-19",
+     "h": [
+      14,
+      16
+     ]
+    }
+   ],
+   "hl": "Weihnachtsspiele auf der Farm",
+   "cost": "kostenlos",
+   "note": "für Kinder, die auf die Jugendfarm kommen; vorher in die Liste im Farmhaus eintragen",
+   "k": [
+    "Weihnachtsfeier für alle Jugi-Kinder mit Spielen, Punsch und kleiner Überraschung"
+   ],
+   "chips": [
+    "Spielen",
+    "Tiere",
+    "Punsch",
+    "Überraschung"
+   ],
+   "e": "Offene Jugendfarm, Anmeldung über die Liste vor Ort.",
+   "v": true,
+   "q": "Instagram @jugistammheim",
+   "qid": [
+    "jugendfarm-stammheim-instagram"
+   ],
+   "neu": "2026-12-11",
+   "best": "2026-12-11",
+   "u": "https://www.instagram.com/p/DgxMfgiiJTI/",
+   "px": "📝 Vorher in die Liste im Farmhaus eintragen"
   }
  ],
  "radar": [
