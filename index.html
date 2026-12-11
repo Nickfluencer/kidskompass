@@ -1058,6 +1058,29 @@ holen("orte.json").then(j=>{for(const p of (j.orte||[])) DATA.push(p);}).catch((
   });
 }).catch(()=>{EVSTATE="fehler";render();});
 </script>
+<script>
+/* Nutzungsstatistik mit GoatCounter (ohne Cookies, ohne personenbezogene Daten).
+   Gezählt werden Seitenaufrufe und Klicks auf Teilen, Route, Merken, Details,
+   die Leiste unten, die Tipps „Nichts Passendes dabei?“ und der gewählte Tag. */
+{
+  const zaehle=(name,titel)=>{try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:name,title:titel||name,event:true});}catch(e){}};
+  const AKT={share:["klick-teilen","Teilen"],shareall:["klick-top3-teilen","Top 3 teilen"],mark:["klick-merken","Merken"],war:["klick-waren-wir-schon","Waren wir schon"],toggle:["klick-details","Details"],src:["klick-quelle","Quelle"]};
+  document.addEventListener("click",e=>{
+    const b=e.target.closest("[data-act],a.k-btn,[data-tab],[data-sug]"); if(!b) return;
+    if(b.dataset.act){
+      const a=AKT[b.dataset.act]; if(!a) return;
+      if((b.dataset.act==="mark"||b.dataset.act==="war")&&b.getAttribute("aria-pressed")!=="true") return; /* nur Setzen zählen, nicht Entfernen */
+      if(b.dataset.act==="toggle"&&b.getAttribute("aria-expanded")!=="true") return; /* nur Aufklappen zählen */
+      zaehle(a[0],a[1]);
+    } else if(b.matches("a.k-btn")&&/maps/.test(b.getAttribute("href")||"")) zaehle("klick-route","Route");
+    else if(b.dataset.tab) zaehle("leiste-"+b.dataset.tab,"Leiste: "+b.textContent.trim());
+    else if(b.dataset.sug) zaehle("tipp-"+b.dataset.sug,"Tipp: "+b.textContent.trim());
+  });
+  const d=document.getElementById("datum");
+  if(d) d.addEventListener("change",()=>{const i=d.selectedIndex;zaehle("tag-"+(i===0?"heute":i===1?"morgen":"plus"+i),"Wann: "+(d.options[i]?d.options[i].textContent.trim():i));});
+}
+</script>
+<script data-goatcounter="https://kidskompass.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
 
