@@ -440,7 +440,33 @@ body{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
 body.finding #wkb{display:none!important}
 body.finding #qf,body.finding #evstate,body.finding #summary,body.finding #sub,body.finding .reshead,body.finding #results,body.finding .intro,body.finding #greet{display:none!important}
 
-.nope{margin:18px 0 6px;text-align:center}.nope p{font-weight:800;margin:0 0 10px;color:var(--ink)}.nope .sug{height:40px;padding:0 14px;font-size:.9rem}</style>
+.nope{margin:18px 0 6px;text-align:center}.nope p{font-weight:800;margin:0 0 10px;color:var(--ink)}.nope .sug{height:40px;padding:0 14px;font-size:.9rem}
+/* v10: Top-3-Karte mit Bild-Spalte (Variante D1, entschieden 16.12.2026) */
+.card.k4.k5{display:grid!important;grid-template-columns:72px minmax(0,1fr);padding:0;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--sh-card)}
+.k5-side{align-self:stretch;background:var(--kb);display:flex;flex-direction:column;align-items:center;gap:10px;padding:16px 0}
+.k5-rank{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--kd);color:#fff;font-size:.72rem;font-weight:800}
+.k5-emo{font-size:2.1rem;line-height:1}
+.k5-main{min-width:0;padding:14px 14px 12px;display:flex;flex-direction:column;gap:10px}
+.k5-head{display:flex;align-items:flex-start;gap:8px}
+.k5-tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.k4.k5 h3{font-size:1.16rem;line-height:1.2;color:var(--ink)}
+.k5-ort{display:flex;min-width:0;font-size:.84rem;font-weight:700;color:var(--muted)}
+.k5-wo{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.k5-bz{flex:none;white-space:nowrap}
+.k5-when{display:flex;flex-wrap:wrap;column-gap:12px;font-size:.88rem;font-weight:800;color:var(--ink)}
+.k5-when span{white-space:nowrap}
+.k5-mark{flex:none;width:44px;height:44px;margin:-8px -8px 0 0;border:0;border-radius:50%;background:none;color:var(--kf);font-size:1.3rem;line-height:1;cursor:pointer}
+.k5 .k-badges:empty{display:none}
+.k5 .kb{background:var(--tile);color:var(--ink)}
+.k5 .kb-day{background:var(--peach-soft);color:#7a3610}
+.k5 .kb-until{background:#fff0c2;color:#5c4300}
+.k5 .k-warn{margin:0;align-self:flex-start}
+.k5-act{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px;margin:0}
+.k5-act .k-btn{padding:0 4px;font-size:.85rem}
+.k4.k5 .k-body{padding:0}
+.k5 .k-body>.k-row:first-child{margin-top:2px}
+.k5 .k-foot{grid-template-columns:1fr}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -727,7 +753,8 @@ function practOf(p){
 function specOf(p){
   if(p.c!=="ev") return null;
   const dd=x=>{const o=fromIso(x);return `${o.getDate()}.${o.getMonth()+1}.`;};
-  if(p.x){const o=fromIso(S.datum);return {k:"day",t:`✨ Nur am ${DN[o.getDay()].slice(0,2)}, ${dd(S.datum)}`};}
+  if(p.x){const o=fromIso(S.datum),t0=new Date();t0.setHours(0,0,0,0);const df=Math.round((o-t0)/864e5);
+    return {k:"day",t:df===0?"✨ Nur heute":df===1?"✨ Nur morgen":`✨ Nur am ${DN[o.getDay()].slice(0,2)}`};}
   if(p.d){const len=(fromIso(p.d[1])-fromIso(p.d[0]))/864e5;
     if(len<=4) return {k:"day",t:`✨ Nur bis ${DN[fromIso(p.d[1]).getDay()].slice(0,2)}, ${dd(p.d[1])}`};
     const left=Math.round((fromIso(p.d[1])-fromIso(S.datum))/864e5);return {k:"until",t:left<=7?`⏳ Nur noch ${left+1} ${left?"Tage":"Tag"}`:`⏳ Nur bis ${dd(p.d[1])}`};}
@@ -762,7 +789,8 @@ function infoOf(r){
   }
   if(r.ds&&!today&&p.c==="ev"){const o=fromIso(r.ds);ts=`${DK[o.getDay()]}, ${o.getDate()}.${o.getMonth()+1}. · ${known?exact:"Zeit prüfen"}`;}
   const c=p.cost||"", free=/kostenlos/.test(c);
-  return {p,chips,hl,bm,goShort,known,exact,today,ts,tc,c,free,ICON};
+  const wh=(r.ds&&!today&&p.c==="ev")?ts:exact;
+  return {p,chips,hl,bm,goShort,known,exact,today,ts,tc,wh,c,free,ICON};
 }
 /* Teilen: fertige Nachricht zum Einfügen in WhatsApp/iMessage; Link = Quelle des Termins (p.u, sonst aus der Quellenangabe abgeleitet) */
 function srcLink(p){
@@ -820,13 +848,14 @@ function card(r,rank){
   const srcP=`<p class="k-src">📄 Quelle: ${srcHtml(p)||"–"}</p>`;
   const warnP=(p.v||p.c!=="ev")?"":`<span class="k-warn">ℹ️ Noch nicht bestätigt, vorher prüfen</span>`;
   const isNew=NEWS.has(p.n);
-  const hints=[practOf(p),p.note,p.auto?"Nur mit Auto sinnvoll":"",costRest].filter(Boolean);
-  const badges=[sp?`<span class="kb">${sp.t}</span>`:`<span class="kb">${p.t==="in"?"🏠 Drinnen":"🌳 Draußen"} · geht immer</span>`,war?`<span class="kb kb-war">✓ Wart ihr schon</span>`:"",isNew?`<span class="kb kb-new">Neu</span>`:"",i.free?`<span class="kb kb-new">Kostenlos</span>`:""].join("");
+  const costHint=i.free?costRest:`Preis: ${i.c||"vorher prüfen"}`;
+  const ageHint=ageOk?"":S.kids.filter(a=>!fitsAge(p,a)).map(a=>a<p.a[0]?`Für ${fage(a)} J. noch zu früh (ab ${String(p.a[0]).replace(".",",")} J.)`:`Für ${fage(a)} J. eher zu klein`).join(" · ");
+  const hints=[costHint,ageHint,practOf(p),p.note,p.auto?"Nur mit Auto sinnvoll":""].filter(Boolean);
+  const badges=[sp?`<span class="kb kb-${sp.k}">${sp.t}</span>`:`<span class="kb">${p.t==="in"?"🏠 Drinnen":"🌳 Draußen"} · geht immer</span>`,war?`<span class="kb kb-war">✓ Wart ihr schon</span>`:"",isNew?`<span class="kb kb-new">Neu</span>`:"",i.free?`<span class="kb kb-new">Kostenlos</span>`:""].join("");
   const markBtn=on=>`${on?"★ Gemerkt":"☆ Merken"}`;
   const route=`https://www.google.com/maps/dir/?api=1&destination=${p.ll[0]},${p.ll[1]}&travelmode=${MODE[i.bm]||"transit"}`;
   const body=`<div class="k-body">
-    <div class="k-facts"><div><small>Uhrzeit</small><b>${i.exact}</b></div><div><small>Preis</small><b class="${i.free?"okc":""}">${costShort}</b></div><div><small>Alter</small><b class="${ageOk?"okc":"noc"}">${ageShort}</b></div></div>
-    <div class="k-row"><div class="k-lab">🧒 Für die Kids</div><div class="k-chips">${i.chips.map(x=>`<span>${x}</span>`).join("")}</div>${S.kids.length>1?`<div class="k-ages">${ages}</div>`:""}</div>
+    <div class="k-row"><div class="k-lab">🧒 Für die Kids</div><div class="k-chips">${i.chips.map(x=>`<span>${x}</span>`).join("")}</div></div>
     ${p.e?`<div class="k-row"><div class="k-lab">☕ Für euch</div><div class="k-txt">${p.e}</div></div>`:""}
     ${cn?`<div class="k-row"><div class="k-lab">☕ Danach ins Café</div><div class="k-txt"><b>${cn.q.n}</b> · ${cafeTxt(cn)}<br>${cn.q.hl}</div></div>`:""}
     ${hints.length?`<div class="k-row"><div class="k-lab">💡 Gut zu wissen</div><ul class="k-know">${hints.map(x=>`<li>${x}</li>`).join("")}</ul></div>`:""}
@@ -836,21 +865,22 @@ function card(r,rank){
       ${full?"":`<a class="k-btn" href="${route}" target="_blank" rel="noopener">📍 Route</a>`}
       <button class="k-btn${full?" wide":""}" type="button" data-act="war" aria-pressed="${war}">${war?"✓ Wart ihr schon":"Waren wir schon"}</button>
     </div>
-    ${full?"":warnP+srcP}
+    ${full?srcP:warnP+srcP}
   </div>`;
-  if(full) return `<article class="card k4 full ${cat}${gem?" gem":""}" data-id="${id}">
-    <div class="k-hero">
-      <div class="k-title"><div><h3><span class="rank">${rank}</span>${i.hl}</h3><div class="k-sub">${p.n} · ${p.b}</div><div class="k-when"><span class="${i.tc}">🕒 ${i.ts}</span> · ${i.goShort}</div></div><span class="k-emo" aria-hidden="true">${emo}</span></div>
-      <div class="k-top"><div class="k-badges">${badges}</div><button class="k-mark" type="button" data-act="mark" data-lbl="1" aria-pressed="${gem}">${markBtn(gem)}</button></div>
+  const bz=String(p.b||"").split(" (")[0], wo=p.wo||p.n;
+  const ortP=`<div class="k5-ort"><span class="k5-wo">${wo}</span>${bz&&bz!==wo?`<span class="k5-bz">&nbsp;· ${bz}</span>`:""}</div>`;
+  if(full) return `<article class="card k4 full k5 ${cat}${gem?" gem":""}" data-id="${id}">
+    <div class="k5-side"><span class="k5-rank">${rank}</span><span class="k5-emo" aria-hidden="true">${emo}</span></div>
+    <div class="k5-main">
+      <div class="k5-head"><div class="k5-tx"><h3>${i.hl}</h3>${ortP}<div class="k5-when"><span>🕒 ${i.wh}</span><span>${i.goShort}</span></div></div><button class="k5-mark" type="button" data-act="mark" aria-pressed="${gem}" aria-label="Merken">${gem?"★":"☆"}</button></div>
+      <div class="k-badges">${badges}</div>
+      ${warnP}
+      <div class="k-act k5-act"><button class="k-btn pri" type="button" data-act="share">📤 Teilen</button><a class="k-btn" href="${route}" target="_blank" rel="noopener">📍 Route</a><button class="k-btn" type="button" data-act="toggle" aria-expanded="false">Details <i>▾</i></button></div>
+      ${body}
     </div>
-    <div class="k-main">
-      <div class="k-act k-act3"><button class="k-btn pri" type="button" data-act="share">📤 Teilen</button><a class="k-btn" href="${route}" target="_blank" rel="noopener">📍 Route</a><button class="k-btn" type="button" data-act="toggle" aria-expanded="false">Details <i>▾</i></button></div>
-      ${warnP}${srcP}
-    </div>
-    ${body}
   </article>`;
   return `<article class="card k4 row ${cat}${gem?" gem":""}" data-id="${id}">
-    <button class="k-rowbtn" type="button" data-act="toggle" aria-expanded="false"><span class="k-ric" aria-hidden="true">${emo}</span><span class="k-rt"><b>${i.hl}${isNew?`<span class="k-rnew">Neu</span>`:""}</b><span>${p.n}</span><span class="k-rs">${sp?"✨ ":""}${war?"✓ ":""}${i.ts} · ${i.goShort}</span></span><span class="k-star" aria-label="gemerkt">★</span><span class="k-chev" aria-hidden="true">▾</span></button>
+    <button class="k-rowbtn" type="button" data-act="toggle" aria-expanded="false"><span class="k-ric" aria-hidden="true">${emo}</span><span class="k-rt"><b>${i.hl}${isNew?`<span class="k-rnew">Neu</span>`:""}</b><span>${p.n}</span><span class="k-rs">${sp?"✨ ":""}${war?"✓ ":""}${i.wh} · ${i.goShort}</span></span><span class="k-star" aria-label="gemerkt">★</span><span class="k-chev" aria-hidden="true">▾</span></button>
     ${body}
   </article>`;
 }
