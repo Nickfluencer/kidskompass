@@ -466,6 +466,14 @@ body.finding #qf,body.finding #evstate,body.finding #summary,body.finding #sub,b
 .k4.k5 .k-body{padding:0}
 .k5 .k-body>.k-row:first-child{margin-top:2px}
 .k5 .k-foot{grid-template-columns:1fr}
+
+/* v11: Spalte und Labels in Hellblau wie der Eingabebereich (Variante E1, entschieden 16.12.2026) */
+.k5-side{background:var(--cockpit)}
+.k5-rank{background:#1d4a73}
+.k5-mark{color:var(--sky-strong)}
+.k5 .kb,.k5 .kb-day,.k5 .kb-until{background:var(--cockpit);color:#1d4a73}
+.k4.row .k-ric{background:var(--cockpit)}
+.k-star{color:var(--sky-strong)}
 </style>
 </head>
 <body>
@@ -713,6 +721,7 @@ function render(){
   $("#sub").textContent=(total?`${total} ${total===1?"Idee":"Ideen"} gefunden · ${fh(S.von)}–${fh(S.bis)} Uhr ab ${S.bezirk}`:"Probier ein anderes Zeitfenster, mehr Anfahrt oder nimm das Auto dazu.");
   {const es=$("#evstate");if(es){if(typeof EVSTATE==="undefined"||EVSTATE==="lädt")es.textContent="🔄 Termine werden geladen …";else if(EVSTATE==="fehler")es.textContent="⚠️ Termine gerade nicht verfügbar – feste Orte werden trotzdem angezeigt";else{const m=EVSTATE.match(/(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2}))?/);es.textContent=m?`🔄 Termine zuletzt aktualisiert: ${+m[3]}.${+m[2]}.${m[4]?`, ${m[4]}:${m[5]} Uhr`:""}`:"";}}}
   let html="";
+  const EU=new Set(); top.forEach(r=>{r.emo=emoPick(r.p,EU,true);});
   if(top.length) html+=`<div class="top3wrap"><div class="list top3" id="top3">${top.map((r,i)=>card(r,i+1)).join("")}</div><button class="k-shareall" type="button" data-act="shareall">📤 Top ${top.length} teilen</button></div>`;
   if(!total){
     const sug=[];
@@ -723,7 +732,7 @@ function render(){
     html+=`<div class="empty"><div class="eb">🙈</div><p>Hier ist gerade nichts dabei. Mit einem Tipp findest du mehr:</p><div class="sugs">${sug.join("")}</div></div>`;
   }
   const rest=k=>res[k].filter(r=>!top.includes(r));
-  const sec=(title,arr,key)=>arr.length?`<details class="alt fold" data-k="${key}"${OPEN[key]?" open":""}><summary><span class="ft">${title}</span><span class="fc">${arr.length}</span><span class="fa">▾</span></summary><div class="list" style="margin-top:12px">${arr.map(r=>card(r)).join("")}</div></details>`:"";
+  const sec=(title,arr,key)=>arr.length?`<details class="alt fold" data-k="${key}"${OPEN[key]?" open":""}><summary><span class="ft">${title}</span><span class="fc">${arr.length}</span><span class="fa">▾</span></summary><div class="list" style="margin-top:12px">${(()=>{const U=new Set(EU);arr.forEach(r=>{r.emo=emoPick(r.p,U,false);});return arr.map(r=>card(r)).join("");})()}</div></details>`:"";
   html+=sec("✨ Weitere Termine",rest("ev"),"ev")+sec("🏠 Weitere Orte",rest("ort"),"ort")+sec("🛝 Spielplätze",rest("spiel"),"spiel")+sec("☕ Cafés mit Spielecke",rest("cafe"),"cafe");
   {const nb=[];if(S.io!=="in")nb.push(`<button class="sug" data-sug="regen">🌧️ Bei Regen</button>`);if(!S.free)nb.push(`<button class="sug" data-sug="frei">💶 Kostenlos</button>`);if(!(S.io==="out"&&S.cats.length===1&&S.cats[0]==="toben"))nb.push(`<button class="sug" data-sug="toben">🤸 Draußen toben</button>`);
    if(total&&nb.length) html+=`<div class="nope"><p>Nichts Passendes dabei?</p><div class="sugs">${nb.join("")}</div></div>`;}
@@ -761,12 +770,71 @@ function specOf(p){
   return null;
 }
 const ARTIFACT_LINK="https://claude.ai/artifact/FW1tXu5RBW3L9pmMRb7pmG";
-function emoOf(p){
-  if(p.c==="cafe") return "☕";
-  const t=(chipsOf(p).join(" ")+" "+p.n).toLowerCase();
-  const M=[[/stockbrot|lagerfeuer|feuerschale/,"🔥"],[/latern/,"🏮"],[/feuerwehr/,"🚒"],[/pony|reiten|ziege|tier|bauernhof|jugendfarm|streichel|schaf|hühner/,"🐐"],[/puppen|figurentheater|theater|märchen/,"🎭"],[/konzert|musik|singen|orchester|trommel/,"🎵"],[/bilderbuch|vorlesen|bibliothek|bücher/,"📚"],[/advent|weihnacht|nikolaus|kranz|christbaum/,"🎄"],[/bastel|malen|werkstatt|kreativ|filzen/,"✂️"],[/turnen|klettern|toben|hüpf|trampolin|bewegung/,"🤸"],[/wasser|schwimm|plansch/,"💦"],[/eisenbahn|züglein|bahn fahren|straßenbahn/,"🚂"],[/karussell|rummel|fasching|fasnet|fest\b/,"🎠"],[/sand|rutsche|schaukel|spielplatz/,"🛝"],[/museum|ausstellung|entdecken|forschen/,"🔎"]];
-  for(const [re,e] of M) if(re.test(t)) return e;
-  return p.c==="ev"?"🎉":p.t==="in"?"🏠":"🌳";
+/* Bild je Karte (16.12.2026): zuerst nach dem, was die Kids tun (Überschrift hl), dann nach Stichworten, dann nach dem Namen.
+   Weihnachtliche Bilder nur, wenn sonst nichts passt. In den Top 3 kein Bild doppelt, in den Listen möglichst selten. */
+const EMO_RULES=[
+ [/nikolaus|weihnachtsmann|santa/,["🎅"]],
+ [/feuerwehr|blaulicht/,["🚒"]],
+ [/latern/,["🏮"]],
+ [/stockbrot|lagerfeuer|feuerschale|fackel|sonnwendfeuer/,["🔥"]],
+ [/plätzchen|keks|lebkuchen|weihnachtsbäck/,["🍪","🧁"]],
+ [/waffel/,["🧇"]],
+ [/pizza/,["🍕"]],
+ [/karussell|rummel/,["🎠"]],
+ [/straßenbahn|tram\b/,["🚋"]],
+ [/\bzug\b|eisenbahn|züglein|bahn fahren|lokomotiv|santa express/,["🚂","🚃"]],
+ [/wunschzettel|brief/,["✉️","📝"]],
+ [/krippe|engel|christgeburt|hirten/,["👼","⭐"]],
+ [/rakete|astronaut/,["🚀"]],
+ [/planet|stern|kuppel|mond/,["🔭","🪐","🌙"]],
+ [/eisbahn|schlittschuh|eislauf|rollschuh|auf eis/,["⛸️"]],
+ [/zauber|magie|magic/,["🪄","🎩"]],
+ [/zirkus|circus|varieté|akrobat|jonglier/,["🎪","🤹"]],
+ [/ballett|tanz|disco/,["💃","🩰"]],
+ [/film|kino/,["🎬","🍿"]],
+ [/konzert|musik|singen|lieder|orchester|trommel|klavier|oper\b|klang|hörspiel|instrument/,["🎵","🎶","🎻","🥁"]],
+ [/puppen|marionett|figurentheater|theater|musical|bühne/,["🎭","🎪","🎟️"]],
+ [/märchen/,["🧚","📖"]],
+ [/vorlesen|bilderbuch|lesen|bücher|bibliothek|bücherei|geschichte|lauschen|kamishibai/,["📚","📖","🦉"]],
+ [/lego|bauklotz/,["🧱"]],
+ [/knobeln|rätsel|holzspiel|brettspiel|spiele\b|suchspiel/,["🧩","🎲"]],
+ [/bastel|malen|werkstatt|kreativ|filzen|gestalten|salzteig|anhänger|batik|bienenwachs/,["✂️","🎨","🖍️"]],
+ [/schmink/,["🎨","🦋"]],
+ [/licht|leucht|kerze/,["💡","🕯️","✨"]],
+ [/schnee|winterwunder|winterwald/,["⛄","❄️"]],
+ [/pony|reiten|esel/,["🐴"]],
+ [/saurier|dino/,["🦕"]],
+ [/ziege|schaf|bauernhof|jugendfarm|streichel|hühner|hasen|tiere|tier\b|koi|fische/,["🐐","🐑","🐓","🐟"]],
+ [/museum|ausstellung|entdecken|forschen|führung/,["🔎","🏛️"]],
+ [/wald|natur|wanderung|spaziergang/,["🌲","🦔","🌳"]],
+ [/kletter/,["🧗"]],
+ [/seilbahn/,["🚡"]],
+ [/schiff|piraten/,["⛵"]],
+ [/wasser|schwimm|plansch|matsch/,["💦","🏊"]],
+ [/turnen|toben|hüpf|trampolin|bewegung|bällebad|softplay/,["🤸","🎈"]],
+ [/lauf\b|rennen|schülerlauf/,["🏃"]],
+ [/maultasche|koch|brunch|frühstück/,["🍲","🥞"]],
+ [/fasching|fasnet|kostüm|verkleiden|umzug/,["🤡","🎉"]],
+ [/sand|rutsche|schaukel|spielplatz/,["🛝","🏖️"]],
+ [/markt/,["🛍️"]]
+];
+const EMO_SEASON=[/advent|weihnacht|christbaum|kranz/,["🎄","🎁","⛄","🌟","🦌"]];
+function emoCands(p){
+  const r=[],add=a=>a.forEach(e=>{if(!r.includes(e))r.push(e);});
+  if(p.c==="cafe") add(["☕"]);
+  const srcs=[p.hl||"",chipsOf(p).join(" "),p.n||""].map(x=>String(x).toLowerCase());
+  for(const t of srcs) for(const [re,a] of EMO_RULES) if(re.test(t)) add(a);
+  if(srcs.some(t=>EMO_SEASON[0].test(t))) add(EMO_SEASON[1]);
+  if(p.c==="cafe") add(["🧁","🍰"]);
+  const f=p.c==="ev"?["🎉","🎈","⭐"]:p.t==="in"?["🏠"]:["🌳"];
+  return {r,f};
+}
+function emoOf(p){const c=emoCands(p);return c.r[0]||c.f[0];}
+/* strict (Top 3): nie doppelt, notfalls ein allgemeines Bild; sonst (Listen): nur unter passenden Bildern ausweichen */
+function emoPick(p,used,strict){
+  const c=emoCands(p), free=x=>!used.has(x);
+  const e=strict?([...c.r,...c.f].find(free)||c.r[0]||c.f[0]):(c.r.find(free)||c.r[0]||c.f.find(free)||c.f[0]);
+  used.add(e); return e;
 }
 function durTxt(min){min=Math.max(5,Math.round(min/5)*5);if(min<60)return min+" Min.";const hh=Math.floor(min/60),mm=min%60;return mm?`${hh} Std. ${mm} Min.`:`${hh} Std.`;}
 function infoOf(r){
@@ -808,7 +876,7 @@ function dayWord(ds){
 function shareLines(r){
   const i=infoOf(r), p=i.p, link=srcLink(p);
   const cost=i.free?"kostenlos":(i.c||"");
-  const L=[`${emoOf(p)} ${i.hl}`,`${p.n} · ${p.b}`,`🕒 ${i.exact} · ${i.goShort} ab ${S.bezirk}${cost?" · "+cost:""}`];
+  const L=[`${r.emo||emoOf(p)} ${i.hl}`,`${p.n} · ${p.b}`,`🕒 ${i.exact} · ${i.goShort} ab ${S.bezirk}${cost?" · "+cost:""}`];
   if(i.chips.length) L.push(`🧒 ${i.chips.slice(0,4).join(", ")}`);
   if(link) L.push(`👉 ${link}`);
   return L;
@@ -844,7 +912,7 @@ function card(r,rank){
   const fits=S.kids.map(a=>fitsAge(p,a)), nFit=fits.filter(Boolean).length, ageOk=nFit===S.kids.length;
   const ageShort=S.kids.length===1?(ageOk?`✓ ${fage(S.kids[0])} J. passt`:(S.kids[0]<p.a[0]?`✗ erst ab ${String(p.a[0]).replace(".",",")} J.`:"✗ eher zu klein")):(ageOk?"✓ passt für alle":`${nFit} von ${S.kids.length} passen`);
   const ages=S.kids.map(a=>fitsAge(p,a)?`<span class="age ok">✓ ${fage(a)} J. passt</span>`:`<span class="age no">✗ ${fage(a)} J. (${a<p.a[0]?"erst ab "+p.a[0]:"eher zu klein"})</span>`).join("");
-  const sp=specOf(p), emo=emoOf(p), cn=cafeNear(r);
+  const sp=specOf(p), emo=r.emo||emoOf(p), cn=cafeNear(r);
   const srcP=`<p class="k-src">📄 Quelle: ${srcHtml(p)||"–"}</p>`;
   const warnP=(p.v||p.c!=="ev")?"":`<span class="k-warn">ℹ️ Noch nicht bestätigt, vorher prüfen</span>`;
   const isNew=NEWS.has(p.n);
