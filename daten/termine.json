@@ -7,6 +7,7 @@
    "c": "ev",
    "n": "Kinder-Märchenland auf dem Weihnachtsmarkt",
    "b": "Mitte (Schlossplatz)",
+   "wo": "Schlossplatz",
    "ll": [
     48.7784,
     9.18
@@ -78,6 +79,7 @@
    "c": "ev",
    "n": "Winterspielplatz im Haus der Familie",
    "b": "Bad Cannstatt",
+   "wo": "Haus der Familie",
    "ll": [
     48.802,
     9.217
@@ -124,6 +126,7 @@
    "c": "ev",
    "n": "Weihnachts-Erlebnisdorf bei Pflanzen-Kölle",
    "b": "Zuffenhausen",
+   "wo": "Pflanzen-Kölle",
    "ll": [
     48.83,
     9.154
@@ -182,6 +185,7 @@
    "c": "ev",
    "n": "EINS+ALLES leuchtet in Welzheim",
    "b": "Welzheim",
+   "wo": "EINS+ALLES",
    "ll": [
     48.88,
     9.62
@@ -234,6 +238,7 @@
    "c": "ev",
    "n": "Feluna's Welt mit Santa Express",
    "b": "Steinheim a. d. Murr",
+   "wo": "Wellarium",
    "ll": [
     48.966,
     9.28
@@ -304,6 +309,7 @@
    "c": "ev",
    "n": "Cannstatter Sternenmarkt",
    "b": "Bad Cannstatt",
+   "wo": "Altstadt",
    "ll": [
     48.805,
     9.214
@@ -376,6 +382,7 @@
    "c": "ev",
    "n": "LEGO Winter City im StadtPalais",
    "b": "Mitte",
+   "wo": "StadtPalais",
    "ll": [
     48.779,
     9.185
@@ -438,6 +445,7 @@
    "c": "ev",
    "n": "Kinderfasching im Stuttgarter Rathaus",
    "b": "Mitte",
+   "wo": "Rathaus",
    "ll": [
     48.7755,
     9.179
@@ -517,6 +525,7 @@
    "c": "ev",
    "n": "Kinderfasnet in der Cannstatter Altstadt",
    "b": "Bad Cannstatt",
+   "wo": "Altstadt",
    "ll": [
     48.805,
     9.214
@@ -557,6 +566,7 @@
    "c": "ev",
    "n": "Das Schokoladenschiff im FITZ",
    "b": "Mitte (Eberhardstraße)",
+   "wo": "FITZ",
    "ll": [
     48.7745,
     9.1745
@@ -636,6 +646,7 @@
    "c": "ev",
    "n": "Das neue Adventstürchen",
    "b": "Nord (Killesberg)",
+   "wo": "Theater in der Badewanne",
    "ll": [
     48.802,
     9.1715
@@ -681,6 +692,7 @@
    "c": "ev",
    "n": "Die Weihnachtsbäckerei – Das Musical",
    "b": "Möhringen (Stage Palladium Theater)",
+   "wo": "Stage Palladium",
    "ll": [
     48.724,
     9.157
@@ -736,6 +748,7 @@
    "c": "ev",
    "n": "Christmas Garden in der Wilhelma",
    "b": "Bad Cannstatt (Wilhelma)",
+   "wo": "Wilhelma",
    "ll": [
     48.8045,
     9.2055
@@ -817,6 +830,7 @@
    "c": "ev",
    "n": "Winterspielplatz in der Bethelkirche",
    "b": "West (Forststraße)",
+   "wo": "Bethelkirche",
    "ll": [
     48.7745,
     9.1545
@@ -880,6 +894,7 @@
    "c": "ev",
    "n": "Winterspielplatz im Paul-Fischer-Haus",
    "b": "Süd (Zellerstraße)",
+   "wo": "Paul-Fischer-Haus",
    "ll": [
     48.7605,
     9.1685
@@ -939,6 +954,7 @@
    "c": "ev",
    "n": "Der kleine Drache Kokosnuss reist um die Welt – Live-Hörspiel",
    "b": "Mitte (Liederhalle)",
+   "wo": "Liederhalle",
    "ll": [
     48.7795,
     9.1715
@@ -982,6 +998,7 @@
    "c": "ev",
    "n": "Mobifant Nord Lagerfeuer: Spielplatz Langeäcker-Wiesert",
    "b": "Stammheim",
+   "wo": "Spielplatz Langeäcker",
    "ll": [
     48.853,
     9.158
@@ -1026,6 +1043,7 @@
    "c": "ev",
    "n": "Familienkonzert mit Kuni Käpsele an der Uni Stuttgart",
    "b": "Mitte (Uni Campus Stadtmitte)",
+   "wo": "Uni Stuttgart",
    "ll": [
     48.7815,
     9.1745
@@ -1067,6 +1085,7 @@
    "c": "ev",
    "n": "Es klopft bei Wanja in der Nacht – Eine Wintergeschichte",
    "b": "Mitte (Olgaeck)",
+   "wo": "Theater am Olgaeck",
    "ll": [
     48.7735,
     9.1865
@@ -1112,6 +1131,7 @@
    "c": "ev",
    "n": "Weihnachten bei Pettersson und Findus – Puppentheater",
    "b": "Mitte (Theater am Olgaeck)",
+   "wo": "Theater am Olgaeck",
    "ll": [
     48.7725,
     9.1835
@@ -1157,6 +1177,7 @@
    "c": "ev",
    "n": "Henri und Henriette feiern Weihnachten – Bilderbuchshow",
    "b": "Feuerbach (Stadtteilbibliothek)",
+   "wo": "Stadtteilbibliothek",
    "ll": [
     48.8139,
     9.159
@@ -1200,6 +1221,7 @@
    "c": "ev",
    "n": "Dornröschen im Theater Tredeschin",
    "b": "Ost (Theater Tredeschin, Haußmannstraße)",
+   "wo": "Theater Tredeschin",
    "ll": [
     48.7838,
     9.2008
@@ -1250,6 +1272,7 @@
    "c": "ev",
    "n": "Meister Eder und sein Pumuckl",
    "b": "Mitte (Komödie im Marquardt)",
+   "wo": "Komödie im Marquardt",
    "ll": [
     48.7797,
     9.1787
@@ -1302,6 +1325,7 @@
    "c": "ev",
    "n": "Nils Holgersson im JES",
    "b": "Mitte (Eberhardstraße)",
+   "wo": "JES",
    "ll": [
     48.7747,
     9.176
@@ -1369,6 +1393,7 @@
    "c": "ev",
    "n": "Oh, wie schön ist Panama – Marionettentheater",
    "b": "Mitte (Theater am Olgaeck)",
+   "wo": "Theater am Olgaeck",
    "ll": [
     48.7718,
     9.1838
@@ -1412,6 +1437,7 @@
    "c": "ev",
    "n": "Nellys Puppentheater im Palais Grävenitz Ludwigsburg",
    "b": "Umland (Ludwigsburg)",
+   "wo": "Palais Grävenitz Ludwigsburg",
    "ll": [
     48.8963,
     9.1918
@@ -1470,6 +1496,7 @@
    "c": "ev",
    "n": "Zottelkralle im Kindertheater Kruschteltunnel",
    "b": "Mitte (Hohenheimer Straße)",
+   "wo": "Kruschteltunnel",
    "ll": [
     48.7681,
     9.1857
@@ -1512,6 +1539,7 @@
    "c": "ev",
    "n": "Lahme Ente, blindes Huhn im Theaterhaus",
    "b": "Feuerbach (Theaterhaus)",
+   "wo": "Theaterhaus",
    "ll": [
     48.8197,
     9.1631
@@ -1555,6 +1583,7 @@
    "c": "ev",
    "n": "Kurz vor … Weihnachten! – Erzählte Geschichten im Linden-Museum",
    "b": "Nord (Hegelplatz)",
+   "wo": "Linden-Museum",
    "ll": [
     48.7826,
     9.1694
@@ -1597,6 +1626,7 @@
    "c": "ev",
    "n": "Bastelschätze im Kindermuseum Junges Schloss",
    "b": "Mitte (Schillerplatz)",
+   "wo": "Junges Schloss",
    "ll": [
     48.7771,
     9.179
@@ -1646,6 +1676,7 @@
    "c": "ev",
    "n": "Lego-Treff im StadtPalais",
    "b": "Mitte (StadtPalais)",
+   "wo": "StadtPalais",
    "ll": [
     48.7782,
     9.1833
@@ -1689,6 +1720,7 @@
    "c": "ev",
    "n": "Märchenhafter Waldspaziergang am Haus des Waldes",
    "b": "Degerloch",
+   "wo": "Haus des Waldes",
    "ll": [
     48.7365,
     9.168
@@ -1733,6 +1765,7 @@
    "c": "ev",
    "n": "Hellwach im dunklen Wald – Nachtwanderung",
    "b": "Degerloch",
+   "wo": "Haus des Waldes",
    "ll": [
     48.7365,
     9.168
@@ -1776,6 +1809,7 @@
    "c": "ev",
    "n": "Guten Morgen, Schnee – Szenisches Konzert",
    "b": "Nord (Staatsoper JOiN, Löwentorstraße 68)",
+   "wo": "Staatsoper JOiN",
    "ll": [
     48.8115,
     9.196
@@ -1821,6 +1855,7 @@
    "c": "ev",
    "n": "Schatzgeschichten im Kindermuseum Junges Schloss",
    "b": "Mitte (Altes Schloss)",
+   "wo": "Junges Schloss",
    "ll": [
     48.7768,
     9.1793
@@ -1864,6 +1899,7 @@
    "c": "ev",
    "n": "Fellbacher Weihnachtsmarkt mit Märchenwald",
    "b": "Fellbach (Kirchplatz/Rathaus-Innenhof)",
+   "wo": "Kirchplatz",
    "ll": [
     48.8093,
     9.276
@@ -1935,6 +1971,7 @@
    "c": "ev",
    "n": "Der Stern von Bethlehem im Planetarium",
    "b": "Mitte (Carl-Zeiss-Planetarium)",
+   "wo": "Planetarium",
    "ll": [
     48.784,
     9.188
@@ -2010,6 +2047,7 @@
    "c": "ev",
    "n": "Nussknacker und Mausekönig – Weihnachtsmärchen mit den Stuttgarter Philharmonikern",
    "b": "Mitte (Gustav-Siegle-Haus)",
+   "wo": "Gustav-Siegle-Haus",
    "ll": [
     48.7735,
     9.18
@@ -2063,6 +2101,7 @@
    "c": "ev",
    "n": "Wintertraum-Rollschuhbahn auf dem Schlossplatz",
    "b": "Mitte (Schlossplatz)",
+   "wo": "Schlossplatz",
    "ll": [
     48.7784,
     9.18
@@ -2133,6 +2172,7 @@
    "c": "ev",
    "n": "Schneeflöckchen – Wintergeschichten im Theater in der Badewanne",
    "b": "Nord (Killesberg)",
+   "wo": "Theater in der Badewanne",
    "ll": [
     48.8045,
     9.17
@@ -2185,6 +2225,7 @@
    "c": "ev",
    "n": "Zimt und Zauber – Kindervarieté im Friedrichsbau",
    "b": "Feuerbach (Friedrichsbau Varieté, Siemensstr. 15)",
+   "wo": "Friedrichsbau Varieté",
    "ll": [
     48.8165,
     9.164
@@ -2243,6 +2284,7 @@
    "c": "ev",
    "n": "Musik zwischen Büchern: Wie der Schnee zu seiner Farbe kam",
    "b": "Münster (Stadtteilbibliothek)",
+   "wo": "Stadtteilbibliothek",
    "ll": [
     48.8225,
     9.2155
@@ -2286,6 +2328,7 @@
    "c": "ev",
    "n": "Cannstatt singt – Weihnachtssingen in der MHP Arena",
    "b": "Bad Cannstatt (MHP Arena)",
+   "wo": "MHP Arena",
    "ll": [
     48.7924,
     9.232
@@ -2327,6 +2370,7 @@
    "c": "ev",
    "n": "Hänsel und Gretel in der Staatsoper",
    "b": "Mitte (Opernhaus)",
+   "wo": "Opernhaus",
    "ll": [
     48.781,
     9.185
@@ -2417,6 +2461,7 @@
    "c": "ev",
    "n": "Kinderprogramm im Dezember im Mäulentreff",
    "b": "Untertürkheim (Mäulenstraße 5)",
+   "wo": "Mäulentreff",
    "ll": [
     48.7795,
     9.252
@@ -2459,6 +2504,7 @@
    "c": "ev",
    "n": "Fackellauf zum Jahresende auf der Etzelfarm",
    "b": "Süd (Etzelfarm, Heslach)",
+   "wo": "Etzelfarm",
    "ll": [
     48.7565,
     9.1545
@@ -2504,6 +2550,7 @@
    "c": "ev",
    "n": "Winterlichter im Lapidarium",
    "b": "Süd (Städtisches Lapidarium, Mörikestraße)",
+   "wo": "Lapidarium",
    "ll": [
     48.7652,
     9.17
@@ -2560,6 +2607,7 @@
    "c": "ev",
    "n": "Oberuferer Paradeis- und Christgeburtspiel",
    "b": "Ost (Waldorfschule Uhlandshöhe, Haußmannstraße)",
+   "wo": "Waldorfschule Uhlandshöhe",
    "ll": [
     48.7795,
     9.195
@@ -2605,6 +2653,7 @@
    "c": "ev",
    "n": "Winterzauber Stuggi – Weihnachtsdorf an der Zuckerfabrik",
    "b": "Bad Cannstatt (Hallschlag)",
+   "wo": "Zuckerfabrik",
    "ll": [
     48.812,
     9.214
@@ -2667,6 +2716,7 @@
    "c": "ev",
    "n": "Hütten-Weihnachtsmarkt auf dem Abi Neu-Stein-Hofen",
    "b": "Mühlhausen (Abenteuerspielplatz Neu-Stein-Hofen)",
+   "wo": "Abi Neu-Stein-Hofen",
    "ll": [
     48.83,
     9.24
@@ -2708,6 +2758,7 @@
    "c": "ev",
    "n": "Sonnwendfeuer auf der Jugendfarm Möhringen-Vaihingen",
    "b": "Möhringen (Jugendfarm, Balinger Str. 111)",
+   "wo": "Jugendfarm",
    "ll": [
     48.7245,
     9.129
@@ -2752,6 +2803,7 @@
    "c": "ev",
    "n": "Vorlesen in der Adventszeit im EKiZ West",
    "b": "West (EKiZ, Ludwigstraße)",
+   "wo": "EKiZ West",
    "ll": [
     48.7737,
     9.1585
@@ -2806,6 +2858,7 @@
    "v": true,
    "n": "Weltweihnachtscircus 2026/2027",
    "b": "Bad Cannstatt (Cannstatter Wasen)",
+   "wo": "Cannstatter Wasen",
    "ll": [
     48.793,
     9.219
@@ -2845,6 +2898,7 @@
    "v": true,
    "n": "Die kleine Hexe – Szenisches Konzert in der Staatsoper",
    "b": "Mitte (Opernhaus)",
+   "wo": "Opernhaus",
    "ll": [
     48.781,
     9.1857
@@ -2897,6 +2951,7 @@
    "v": true,
    "n": "Armstrong – Mausreise zum Mond im Planetarium",
    "b": "Mitte (Carl-Zeiss-Planetarium)",
+   "wo": "Planetarium",
    "ll": [
     48.7836,
     9.1857
@@ -2955,6 +3010,7 @@
    "v": true,
    "n": "Esslinger Mittelalter- und Weihnachtsmarkt mit Märchenzelt",
    "b": "Umland (Esslingen, Altstadt)",
+   "wo": "Altstadt Esslingen",
    "ll": [
     48.7424,
     9.3075
@@ -3027,6 +3083,7 @@
    "v": true,
    "n": "Ludwigsburger Barock-Weihnachtsmarkt mit Kindershows",
    "b": "Umland (Ludwigsburg, Marktplatz)",
+   "wo": "Marktplatz Ludwigsburg",
    "ll": [
     48.8949,
     9.1917
@@ -3099,6 +3156,7 @@
    "v": true,
    "n": "Der sternäugige Schäfer im Theater am Faden",
    "b": "Süd (Heslach)",
+   "wo": "Theater am Faden",
    "ll": [
     48.7605,
     9.163
@@ -3156,6 +3214,7 @@
    "v": true,
    "n": "Gemeinsam fantastisch! – Familienführung im Linden-Museum",
    "b": "Nord (Linden-Museum, Hegelplatz)",
+   "wo": "Linden-Museum",
    "ll": [
     48.7836,
     9.1706
@@ -3207,6 +3266,7 @@
    "c": "ev",
    "n": "Leseohren aufgeklappt in der Stadtteilbibliothek Stammheim",
    "b": "Stammheim (Stadtteilbibliothek, Kornwestheimer Straße 7)",
+   "wo": "Stadtteilbibliothek",
    "ll": [
     48.851,
     9.1525
@@ -3250,6 +3310,7 @@
    "c": "ev",
    "n": "Weihnachtssuchspiel im Naturkundemuseum",
    "b": "Nord (Museum am Löwentor / Schloss Rosenstein)",
+   "wo": "Naturkundemuseum",
    "ll": [
     48.8153,
     9.1911
@@ -3314,6 +3375,7 @@
    "c": "ev",
    "n": "WinterWunderWald im Wildparadies Tripsdrill",
    "b": "Umland (Cleebronn, Wildparadies Tripsdrill)",
+   "wo": "Wildparadies Tripsdrill",
    "ll": [
     49.0386,
     9.0547
@@ -3355,6 +3417,7 @@
    "c": "ev",
    "n": "Garten der Träume im Freibad Nürtingen",
    "b": "Umland (Nürtingen, Freibad Badstraße)",
+   "wo": "Freibad Nürtingen",
    "ll": [
     48.6303,
     9.332
@@ -3400,6 +3463,7 @@
    "c": "ev",
    "n": "Leseohren aufgeklappt in der Stadtteilbibliothek Weilimdorf",
    "b": "Weilimdorf (Stadtteilbibliothek, Löwen-Markt 1)",
+   "wo": "Stadtteilbibliothek",
    "ll": [
     48.8128,
     9.1085
@@ -3443,6 +3507,7 @@
    "c": "ev",
    "n": "Es klopft bei Wanja in der Nacht im FITZ",
    "b": "Mitte (FITZ, Eberhardstraße 61A)",
+   "wo": "FITZ",
    "ll": [
     48.7737,
     9.1758
@@ -3522,6 +3587,7 @@
    "c": "ev",
    "n": "Baby Dronte – Lesekiste on Stage in Esslingen",
    "b": "Umland (Esslingen, Studio am Blarerplatz)",
+   "wo": "Studio am Blarerplatz",
    "ll": [
     48.7413,
     9.3071
@@ -3565,6 +3631,7 @@
    "c": "ev",
    "n": "Zauberflöte für Familien in der Liederhalle",
    "b": "Mitte (Liederhalle, Berliner Platz 1-3)",
+   "wo": "Liederhalle",
    "ll": [
     48.7787,
     9.17
@@ -3609,6 +3676,7 @@
    "c": "ev",
    "n": "Das Spongebob Musical der Jungen Akademie",
    "b": "Vaihingen (Junge Akademie, Kupferstr. 36)",
+   "wo": "Junge Akademie",
    "ll": [
     48.727,
     9.105
@@ -3709,6 +3777,7 @@
    "c": "ev",
    "n": "Einmal zum Nordpol und zurück – Wunschzettel und Gondelfahrt im Milaneo",
    "b": "Nord (Milaneo, Mailänder Platz 7)",
+   "wo": "Milaneo",
    "ll": [
     48.7905,
     9.1835
@@ -3773,6 +3842,7 @@
   {
    "c": "ev",
    "b": "Mitte (Carl-Zeiss-Planetarium)",
+   "wo": "Planetarium",
    "ll": [
     48.784,
     9.1866
@@ -3819,6 +3889,7 @@
   {
    "c": "ev",
    "b": "Mitte (Carl-Zeiss-Planetarium)",
+   "wo": "Planetarium",
    "ll": [
     48.784,
     9.1866
@@ -3864,6 +3935,7 @@
   {
    "c": "ev",
    "b": "Mitte (Carl-Zeiss-Planetarium)",
+   "wo": "Planetarium",
    "ll": [
     48.784,
     9.1866
@@ -3923,6 +3995,7 @@
    "c": "ev",
    "n": "Leseohren aufgeklappt: una storia solo per te!",
    "b": "Untertürkheim (Stadtteilbibliothek)",
+   "wo": "Stadtteilbibliothek",
    "ll": [
     48.7795,
     9.256
@@ -3967,6 +4040,7 @@
    "c": "ev",
    "n": "Kreativwerkstatt im Treffpunkt Pfaffenäcker",
    "b": "Weilimdorf (Kaiserslauterer Straße 14)",
+   "wo": "Treffpunkt Pfaffenäcker",
    "ll": [
     48.814,
     9.113
@@ -4013,6 +4087,7 @@
    "c": "ev",
    "n": "Das kleine 1 x 1 der Sterne und Planeten im Planetarium",
    "b": "Mitte (Carl-Zeiss-Planetarium)",
+   "wo": "Planetarium",
    "ll": [
     48.7838,
     9.1868
@@ -4055,6 +4130,7 @@
    "c": "ev",
    "n": "Weihnachtswichtel in der Kinderbücherei Ludwigsburg",
    "b": "Umland (Ludwigsburg, Kulturzentrum)",
+   "wo": "Kinderbücherei Ludwigsburg",
    "ll": [
     48.895,
     9.193
@@ -4093,6 +4169,7 @@
    "c": "ev",
    "n": "Kindertheater auf dem Fellbacher Weihnachtsmarkt",
    "b": "Umland (Fellbach, Galerie der Stadt im Rathaus-Innenhof)",
+   "wo": "Rathaus-Innenhof Fellbach",
    "ll": [
     48.8098,
     9.277
@@ -4136,6 +4213,7 @@
    "c": "ev",
    "n": "Musik und Geschichten im Advent: Die kleine Hexe mit Kinderchor",
    "b": "Zuffenhausen (Stadtteilbibliothek, Burgunderstraße 32)",
+   "wo": "Stadtteilbibliothek",
    "ll": [
     48.83,
     9.17
@@ -4180,6 +4258,7 @@
    "c": "ev",
    "n": "Hört ihr Engel helle Lieder – Weihnachtsgeschichte mit Musik",
    "b": "Möhringen (Martinskirche, Oberdorfplatz 1)",
+   "wo": "Martinskirche",
    "ll": [
     48.7245,
     9.148
@@ -4222,6 +4301,7 @@
    "c": "ev",
    "n": "Ganz bald ist Weihnachten – Bilderbuchshow in Weilimdorf",
    "b": "Weilimdorf (Stadtteilbibliothek, Löwen-Markt 1)",
+   "wo": "Stadtteilbibliothek",
    "ll": [
     48.8165,
     9.108
@@ -4264,6 +4344,7 @@
    "c": "ev",
    "n": "Der kleine Prinz im Dreigroschentheater",
    "b": "Süd (Dreigroschentheater, Kolbstraße 4C)",
+   "wo": "Dreigroschentheater",
    "ll": [
     48.766,
     9.168
@@ -4308,6 +4389,7 @@
    "c": "ev",
    "n": "Die kleine Raupe bei Nellys Puppentheater",
    "b": "Mitte (Theater am Olgaeck, Charlottenstraße 44)",
+   "wo": "Theater am Olgaeck",
    "ll": [
     48.7702,
     9.1868
@@ -4352,6 +4434,7 @@
    "c": "ev",
    "n": "Familiensonntage im Winterdorf Wouahou",
    "b": "Süd (Marienplatz)",
+   "wo": "Marienplatz",
    "ll": [
     48.7642,
     9.1695
@@ -4397,6 +4480,7 @@
    "c": "ev",
    "n": "Kinder-Zaubershow und Puppentheater im Winterdorf Wouahou",
    "b": "Süd (Marienplatz)",
+   "wo": "Marienplatz",
    "ll": [
     48.7642,
     9.1695
@@ -4442,6 +4526,7 @@
    "best": "2026-12-03",
    "n": "Weihnachtswunderland Asperg",
    "b": "Umland (Asperg, Jagststraße 5)",
+   "wo": "Asperg",
    "ll": [
     48.904,
     9.14
@@ -4509,6 +4594,7 @@
    "c": "ev",
    "n": "König Drosselbart im Theater Tredeschin",
    "b": "Ost (Theater Tredeschin, Haußmannstraße)",
+   "wo": "Theater Tredeschin",
    "ll": [
     48.7838,
     9.2008
@@ -4568,6 +4654,7 @@
    "c": "ev",
    "n": "Neujahr in Japan – Familienführung im Linden-Museum",
    "b": "Mitte (Linden-Museum, Hegelplatz)",
+   "wo": "Linden-Museum",
    "ll": [
     48.7802,
     9.1695
@@ -4611,6 +4698,7 @@
    "c": "ev",
    "n": "Taschenlampenführung für Familien im Museum am Löwentor",
    "b": "Nord (Museum am Löwentor)",
+   "wo": "Museum am Löwentor",
    "ll": [
     48.8153,
     9.1911
@@ -4655,6 +4743,7 @@
    "c": "ev",
    "n": "Weihnachtswerkstatt in der Stadtteilbücherei Mühlhausen",
    "b": "Mühlhausen (Stadtteilbibliothek, Adalbert-Stifter-Straße 101)",
+   "wo": "Stadtteilbücherei",
    "ll": [
     48.8385,
     9.2215
@@ -4693,6 +4782,7 @@
    "c": "ev",
    "n": "Eintritt auf eigene Gefahr – Familienstück im JES",
    "b": "Mitte (JES im Tagblatt-Turm, Eberhardstraße 61A)",
+   "wo": "JES",
    "ll": [
     48.7737,
     9.1751
@@ -4736,6 +4826,7 @@
    "c": "ev",
    "n": "kinderMITMACHkonzert der Saloniker in Waiblingen",
    "b": "Umland (Waiblingen, Bürgerzentrum, An der Talaue 4)",
+   "wo": "Bürgerzentrum Waiblingen",
    "ll": [
     48.8306,
     9.316
@@ -4779,6 +4870,7 @@
    "c": "ev",
    "n": "Ferienführungen für Familien im Naturkundemuseum",
    "b": "Nord (Museum am Löwentor bzw. Schloss Rosenstein)",
+   "wo": "Naturkundemuseum",
    "ll": [
     48.8045,
     9.199
@@ -4858,6 +4950,7 @@
    "c": "ev",
    "n": "Stuttgarter Kinderfilmtage 2027",
    "b": "Mitte (Kino Gloria und Treffpunkt Rotebühlplatz)",
+   "wo": "Kino Gloria",
    "ll": [
     48.7748,
     9.1717
@@ -4895,6 +4988,7 @@
    "v": true,
    "n": "Plätzchen backen für Kinder im Gaisenhaus",
    "b": "Ost (Gaisburg, Gaisenhaus, Hornbergstraße 99)",
+   "wo": "Gaisenhaus",
    "ll": [
     48.7836,
     9.2108
@@ -4939,6 +5033,7 @@
    "v": true,
    "n": "Dezember-Programm auf der Jugendfarm Botnang",
    "b": "Botnang (Jugendfarm, Am Buberlesbach 20/I)",
+   "wo": "Jugendfarm",
    "ll": [
     48.7747,
     9.1138
@@ -4997,6 +5092,7 @@
    "v": true,
    "n": "Dezember-Programm auf der Kinder- und Jugendfarm Zuffenhausen",
    "b": "Zuffenhausen (Jugendfarm, Hirschsprungallee 15, Schlotwiese)",
+   "wo": "Jugendfarm",
    "ll": [
     48.8335,
     9.169
@@ -5048,6 +5144,7 @@
    "v": true,
    "n": "Familienzeit „Spuren der Fantasie“ in der Staatsgalerie",
    "b": "Mitte (Staatsgalerie, Konrad-Adenauer-Str. 30-32)",
+   "wo": "Staatsgalerie",
    "ll": [
     48.78,
     9.187
@@ -5090,6 +5187,7 @@
    "c": "ev",
    "n": "Schülerlauf beim Stuttgarter Silvesterlauf",
    "b": "Weilimdorf (Lindenbachhalle / Fasanengarten)",
+   "wo": "Lindenbachhalle",
    "ll": [
     48.8085,
     9.105
@@ -5134,6 +5232,7 @@
    "c": "ev",
    "n": "Weihnachtslieder des Jugendorchesters in der Stuttgarter Straße",
    "b": "Feuerbach (Stuttgarter Straße ab Nr. 118)",
+   "wo": "Stuttgarter Straße",
    "ll": [
     48.813,
     9.166
@@ -5177,6 +5276,7 @@
    "c": "ev",
    "n": "Wie der Rabe den Menschen die Sonne brachte – Ferienprogramm im Linden-Museum",
    "b": "Nord (Linden-Museum, Hegelplatz 1)",
+   "wo": "Linden-Museum",
    "ll": [
     48.7806,
     9.1689
@@ -5221,6 +5321,7 @@
    "c": "ev",
    "n": "Drei Haselnüsse für Aschenbrödel – Das Musical in der Liederhalle",
    "b": "Mitte (Liederhalle, Hegelsaal, Berliner Platz 1-3)",
+   "wo": "Liederhalle",
    "ll": [
     48.7787,
     9.1712
@@ -5263,6 +5364,7 @@
    "neu": "2026-12-08",
    "best": "2026-12-08",
    "b": "Ost (Gaisburg, Gaisenhaus, Hornbergstraße 99)",
+   "wo": "Gaisenhaus",
    "ll": [
     48.7836,
     9.2108
@@ -5305,6 +5407,7 @@
    "neu": "2026-12-08",
    "best": "2026-12-16",
    "b": "Ost (Gaisburg, Gaisenhaus, Hornbergstraße 99)",
+   "wo": "Gaisenhaus",
    "ll": [
     48.7836,
     9.2108
@@ -5346,6 +5449,7 @@
    "c": "ev",
    "n": "Eisbahn „Gerlingen auf Eis“ auf dem Rathausplatz",
    "b": "Umland (Gerlingen, Rathausplatz)",
+   "wo": "Rathausplatz Gerlingen",
    "ll": [
     48.799,
     9.0636
@@ -5416,6 +5520,7 @@
    "c": "ev",
    "n": "Weihnachtsgeschichte für Kinder ab 4 in der Stadtbücherei Gerlingen",
    "b": "Umland (Gerlingen, Stadtbücherei, Schulstraße 13)",
+   "wo": "Stadtbücherei Gerlingen",
    "ll": [
     48.7984,
     9.0652
@@ -5456,6 +5561,7 @@
    "c": "ev",
    "n": "Leseohren aufgeklappt in der Stadtteilbibliothek Feuerbach",
    "b": "Feuerbach (Stadtteilbibliothek, Sankt-Pöltener-Straße 29)",
+   "wo": "Stadtteilbibliothek",
    "ll": [
     48.8127,
     9.1662
@@ -5499,6 +5605,7 @@
    "c": "ev",
    "n": "Der Löwe lacht – Weihnachts-Liederzirkus im Theaterhaus",
    "b": "Feuerbach (Theaterhaus, Siemensstraße 11, Halle T2)",
+   "wo": "Theaterhaus",
    "ll": [
     48.8197,
     9.1631
@@ -5543,6 +5650,7 @@
    "c": "ev",
    "n": "Straßenbahn-Ausstellung „Weil im Dorf 1926“ im Alten Rathaus Weilimdorf",
    "b": "Weilimdorf (Altes Rathaus, Ditzinger Straße 5)",
+   "wo": "Altes Rathaus",
    "ll": [
     48.8148,
     9.1083
@@ -5670,6 +5778,7 @@
    "c": "ev",
    "n": "Eine Reise durch die Welt der Magie – Kinderzaubershow im Theater Tredeschin",
    "b": "Ost (Theater Tredeschin, Haußmannstraße 134c)",
+   "wo": "Theater Tredeschin",
    "ll": [
     48.7838,
     9.2008
@@ -5720,6 +5829,7 @@
    "c": "ev",
    "n": "Jim Knopf und Lukas der Lokomotivführer im Theater Tredeschin",
    "b": "Ost (Theater Tredeschin, Haußmannstraße 134c)",
+   "wo": "Theater Tredeschin",
    "ll": [
     48.7838,
     9.2008
@@ -5774,6 +5884,7 @@
    "c": "ev",
    "n": "Wertep – Altes Weihnachtsspiel im Theater am Faden",
    "b": "Süd (Theater am Faden, Heslach)",
+   "wo": "Theater am Faden",
    "ll": [
     48.7605,
     9.163
@@ -5862,6 +5973,7 @@
    "c": "ev",
    "n": "Vom kleinen Maulwurf, der wissen wollte, wer ihm auf den Kopf gemacht hat – Nellys Puppentheater",
    "b": "Mitte (Theater am Olgaeck, Charlottenstraße 44)",
+   "wo": "Theater am Olgaeck",
    "ll": [
     48.7712,
     9.1868
@@ -5905,6 +6017,7 @@
    "c": "ev",
    "n": "Der Hobbit im FITZ",
    "b": "Mitte (FITZ, Eberhardstraße 61A)",
+   "wo": "FITZ",
    "ll": [
     48.7745,
     9.1745
@@ -5963,6 +6076,7 @@
    "c": "ev",
    "n": "Weihnachtliche Spielplatz-Werkstatt: Salzteig-Anhänger",
    "b": "Mitte (Der Spielplatz, Schulstraße 11)",
+   "wo": "Der Spielplatz",
    "ll": [
     48.7755,
     9.1772
@@ -6009,6 +6123,7 @@
    "c": "ev",
    "n": "Weihnachtsbäckerei für Kinder im Spielplatz",
    "b": "Mitte (Der Spielplatz, Schulstraße 11)",
+   "wo": "Der Spielplatz",
    "ll": [
     48.7755,
     9.1772
@@ -6054,6 +6169,7 @@
    "c": "ev",
    "n": "Weihnachtsoratorium für Kinder in der Markuskirche",
    "b": "Süd (Ev. Markuskirche, Filderstraße 22)",
+   "wo": "Markuskirche",
    "ll": [
     48.7638,
     9.1708
@@ -6096,6 +6212,7 @@
    "c": "ev",
    "n": "Dschungelbuch – das Musical im Theaterhaus",
    "b": "Feuerbach (Theaterhaus, Siemensstraße 11)",
+   "wo": "Theaterhaus",
    "ll": [
     48.8183,
     9.166
@@ -6138,6 +6255,7 @@
    "c": "ev",
    "n": "Weihnachtsfeier auf der Jugendfarm Stammheim",
    "b": "Stammheim (Jugendfarm, Im Egerten 3)",
+   "wo": "Jugendfarm",
    "ll": [
     48.852,
     9.157
@@ -6183,6 +6301,7 @@
    "c": "ev",
    "n": "Herr der Diebe – Familienstück im Schauspielhaus",
    "b": "Mitte (Schauspielhaus, Oberer Schloßgarten 6)",
+   "wo": "Schauspielhaus",
    "ll": [
     48.7807,
     9.1856
@@ -6247,6 +6366,7 @@
    "c": "ev",
    "n": "STROTMANNS Familientag – Zaubershow für Familien",
    "b": "Bad Cannstatt (Strotmanns Magic Lounge, Naststraße 41)",
+   "wo": "Strotmanns Magic Lounge",
    "ll": [
     48.8131,
     9.2153
@@ -6319,6 +6439,7 @@
    "c": "ev",
    "n": "Der Nussknacker – Grand Classic Ballet im Apollo Theater",
    "b": "Möhringen (Stage Apollo Theater, Plieninger Straße 102)",
+   "wo": "Stage Apollo Theater",
    "ll": [
     48.7262,
     9.1601
@@ -6368,6 +6489,7 @@
    "c": "ev",
    "n": "Wurzelwunder & Zauberklang – Klang-Märchen im Satyagraha-Zentrum Feuerbach",
    "b": "Feuerbach (Satyagraha-Zentrum, Scharfenschlossstraße 5)",
+   "wo": "Satyagraha-Zentrum",
    "ll": [
     48.8128,
     9.1625
@@ -6411,6 +6533,7 @@
    "c": "ev",
    "n": "Sonntagsführungen für Familien im Naturkundemuseum",
    "b": "Nord (Museum am Löwentor bzw. Schloss Rosenstein)",
+   "wo": "Naturkundemuseum",
    "ll": [
     48.8106,
     9.1916
@@ -6461,6 +6584,7 @@
    "c": "ev",
    "n": "kinderMITMACHkonzert der Saloniker in Esslingen",
    "b": "Umland (Esslingen, DasNeueBlarer)",
+   "wo": "DasNeueBlarer Esslingen",
    "ll": [
     48.7425,
     9.3085
@@ -6503,6 +6627,7 @@
    "c": "ev",
    "n": "Winteröffnung mit Indoorspielplatz und Weihnachtsbrunch im SFZ Giebel",
    "b": "Weilimdorf (Giebel, Mittenfeldstraße 61)",
+   "wo": "SFZ Giebel",
    "ll": [
     48.8205,
     9.1
@@ -6633,6 +6758,7 @@
    "c": "ev",
    "n": "Adventsfreitag im Café des Stadtteil- und Familienzentrums Feuerbach",
    "b": "Feuerbach (SFZ, Sankt-Pöltener-Straße 29)",
+   "wo": "Familienzentrum",
    "ll": [
     48.8135,
     9.1605
@@ -6676,6 +6802,7 @@
    "c": "ev",
    "n": "Drei Haselnüsse für Aschenbrödel – Originalfilm mit Live-Orchester",
    "b": "Mitte (Liederhalle, Beethovensaal, Berliner Platz 1-3)",
+   "wo": "Liederhalle",
    "ll": [
     48.779,
     9.171
@@ -6721,6 +6848,7 @@
    "c": "ev",
    "n": "Baba Jaga ist dagegen! – russisches Weihnachtsmärchen im Theater Atelier",
    "b": "Ost (Theater Atelier, Stöckachstraße 55)",
+   "wo": "Theater Atelier",
    "ll": [
     48.788,
     9.199
@@ -6763,6 +6891,7 @@
    "c": "ev",
    "n": "Weihnachtliches Ständchen im Bürgerhaus-Hof",
    "b": "Botnang (Bürgerhaus, Griegstr. 18)",
+   "wo": "Bürgerhaus",
    "ll": [
     48.7787,
     9.1186
@@ -6806,6 +6935,7 @@
    "c": "ev",
    "n": "Feuerwehr-Christbaumfestle in Zazenhausen",
    "b": "Zuffenhausen (Zazenhausen, Ortsmitte, Blankensteinstraße 90 / Einfahrt Spitalhofstraße)",
+   "wo": "Zazenhausen",
    "ll": [
     48.853,
     9.192
@@ -6851,6 +6981,7 @@
    "c": "ev",
    "n": "Krippenfeier mit schwäbischem Krippenspiel in St. Josef Feuerbach",
    "b": "Feuerbach (Kath. Kirche St. Josef, Oswald-Hesse-Straße 76)",
+   "wo": "St. Josef",
    "ll": [
     48.8135,
     9.161
@@ -6896,6 +7027,7 @@
    "c": "ev",
    "n": "Krippenfeier mit Krippenspiel in Salvator Giebel",
    "b": "Weilimdorf (Giebel, Kath. Kirche Salvator, Giebelstraße 15)",
+   "wo": "Salvator Giebel",
    "ll": [
     48.8215,
     9.0985
@@ -6941,6 +7073,7 @@
    "c": "ev",
    "n": "Krippenfeier mit Krippenspiel in St. Theresia Weilimdorf",
    "b": "Weilimdorf (Kath. Kirche St. Theresia, Pirmasenser Straße 8)",
+   "wo": "St. Theresia",
    "ll": [
     48.813,
     9.109
@@ -6986,6 +7119,7 @@
    "c": "ev",
    "n": "Krippenfeier in der Kirche Zur Heiligen Dreifaltigkeit Rot",
    "b": "Zuffenhausen (Rot, Kath. Kirche Zur Hl. Dreifaltigkeit, Haldenrainstraße 129)",
+   "wo": "Hl. Dreifaltigkeit Rot",
    "ll": [
     48.846,
     9.18
@@ -7031,6 +7165,7 @@
    "c": "ev",
    "n": "Weihnachtswerkstatt für Kinder im Gemeindehaus Erlöser",
    "b": "Nord (Gemeindehaus Erlöser, Birkenwaldstr. 26)",
+   "wo": "Gemeindehaus Erlöser",
    "ll": [
     48.7905,
     9.1715
@@ -7083,6 +7218,7 @@
    "c": "ev",
    "n": "Parkweihnacht am Killesberg",
    "b": "Nord (Killesbergpark, Treffpunkt bei Elizis Jahrmarkt)",
+   "wo": "Killesbergpark",
    "ll": [
     48.8035,
     9.17
@@ -7127,6 +7263,7 @@
    "c": "ev",
    "n": "Bilderbuchkino „Die vier Lichter des Hirten Simon“ im Paul-Gerhardt-Zentrum",
    "b": "West (Paul-Gerhardt-Zentrum, Rosenbergstr. 192)",
+   "wo": "Paul-Gerhardt-Zentrum",
    "ll": [
     48.7822,
     9.16
@@ -7172,6 +7309,7 @@
    "c": "ev",
    "n": "Familiengottesdienst mit Krippenspiel in der Paul-Gerhardt-Kirche",
    "b": "West (Paul-Gerhardt-Kirche, Rosenbergstraße)",
+   "wo": "Paul-Gerhardt-Kirche",
    "ll": [
     48.7824,
     9.1597
@@ -7217,6 +7355,7 @@
    "c": "ev",
    "n": "Familiengottesdienst mit Krippenspiel in der Pauluskirche",
    "b": "West (Pauluskirche)",
+   "wo": "Pauluskirche",
    "ll": [
     48.775,
     9.156
@@ -7261,6 +7400,7 @@
    "c": "ev",
    "n": "Krippenfeier mit Kinder-Krippenspiel in St. Elisabeth",
    "b": "West (Kirche St. Elisabeth, Elisabethenstraße)",
+   "wo": "St. Elisabeth",
    "ll": [
     48.7745,
     9.1515
@@ -7306,6 +7446,7 @@
    "c": "ev",
    "n": "Krippenspiel im Freien an der Kirche Maximilian Kolbe",
    "b": "Vaihingen (Kath. Kirche Maximilian Kolbe, Holderbuschweg 29)",
+   "wo": "Maximilian Kolbe",
    "ll": [
     48.7305,
     9.1085
@@ -7350,6 +7491,7 @@
    "c": "ev",
    "n": "Tabaluga und Lilli – Musical im Bürgerzentrum Waiblingen",
    "b": "Umland (Waiblingen, Bürgerzentrum, An der Talaue 4)",
+   "wo": "Bürgerzentrum Waiblingen",
    "ll": [
     48.8318,
     9.3155
@@ -7393,6 +7535,7 @@
    "c": "ev",
    "n": "Der kleine Erdvogel – Bewegungstheater im Das K Kornwestheim",
    "b": "Umland (Kornwestheim, Das K, Stuttgarter Str. 65)",
+   "wo": "Das K Kornwestheim",
    "ll": [
     48.8605,
     9.1838
@@ -7436,6 +7579,7 @@
    "c": "ev",
    "n": "Findus zieht um – Puppentheater in der Filharmonie Filderstadt",
    "b": "Umland (Filderstadt-Bernhausen, Filharmonie, Tübinger Str. 40)",
+   "wo": "Filharmonie Filderstadt",
    "ll": [
     48.6845,
     9.2265
@@ -7479,6 +7623,7 @@
    "c": "ev",
    "n": "Familienkrippenfeier in St. Ottilia Münster",
    "b": "Münster (Kath. Kirche St. Ottilia, Elbestraße 39)",
+   "wo": "St. Ottilia",
    "ll": [
     48.8172,
     9.2158
@@ -7521,6 +7666,7 @@
    "c": "ev",
    "n": "Krippenfeier in St. Franziskus Obertürkheim",
    "b": "Obertürkheim (Kath. Kirche St. Franziskus, Mirabellenstraße 43)",
+   "wo": "St. Franziskus",
    "ll": [
     48.7598,
     9.2725
@@ -7563,6 +7709,7 @@
    "c": "ev",
    "n": "Krippenfeier in St. Markus Hedelfingen",
    "b": "Hedelfingen (Kath. Kirche St. Markus, Otto-Hirsch-Brücken 18)",
+   "wo": "St. Markus",
    "ll": [
     48.7655,
     9.2575
@@ -7605,6 +7752,7 @@
    "c": "ev",
    "n": "Ökumenischer Familiengottesdienst mit Krippenspiel am Burgholzhof",
    "b": "Bad Cannstatt (Burgholzhof, Kath. Kirche St. Rupert, Koblenzer Straße 11)",
+   "wo": "St. Rupert",
    "ll": [
     48.8135,
     9.1985
@@ -7647,6 +7795,7 @@
    "c": "ev",
    "n": "Kleinkind- und Kinder-Krippenfeier in der Liebfrauenkirche",
    "b": "Bad Cannstatt (Kath. Liebfrauenkirche, Wildunger Straße 55)",
+   "wo": "Liebfrauenkirche",
    "ll": [
     48.8028,
     9.2232
@@ -7697,6 +7846,7 @@
    "c": "ev",
    "n": "Krippenfeier für Kinder in Herz Jesu Gaisburg",
    "b": "Ost (Gaisburg, Kath. Kirche Herz Jesu, Schurwaldstraße 1)",
+   "wo": "Herz Jesu",
    "ll": [
     48.7808,
     9.2148
@@ -7739,6 +7889,7 @@
    "c": "ev",
    "n": "Krippenspiel in St. Konrad",
    "b": "Mitte (Kath. Kirche St. Konrad, Stafflenbergstraße 50)",
+   "wo": "St. Konrad",
    "ll": [
     48.7765,
     9.191
@@ -7781,6 +7932,7 @@
    "c": "ev",
    "n": "Gemeinsame Krippenfeier St. Augustinus und St. Bonifatius",
    "b": "Mühlhausen (Neugereut, Kath. Kirche St. Augustinus, Flamingoweg 22)",
+   "wo": "St. Augustinus",
    "ll": [
     48.8285,
     9.244
@@ -7823,6 +7975,7 @@
    "c": "ev",
    "n": "Krippenfeier in St. Georg",
    "b": "Nord (Kath. Kirche St. Georg, Heilbronner Straße 133)",
+   "wo": "St. Georg",
    "ll": [
     48.802,
     9.183
@@ -7865,6 +8018,7 @@
    "c": "ev",
    "n": "Eucharistiefeier mit Krippenspiel im Dom St. Eberhard",
    "b": "Mitte (Domkirche St. Eberhard, Königstraße 7A)",
+   "wo": "Dom St. Eberhard",
    "ll": [
     48.7745,
     9.1775
@@ -7907,6 +8061,7 @@
    "c": "ev",
    "n": "Krippenspiel in Christus König Vaihingen",
    "b": "Vaihingen (Kath. Kirche Christus König, Fanny-Leicht-Straße 29)",
+   "wo": "Christus König",
    "ll": [
     48.73,
     9.1075
@@ -7949,6 +8104,7 @@
    "c": "ev",
    "n": "Krippenspiel in Heilige Familie Dürrlewang",
    "b": "Vaihingen (Dürrlewang, Kath. Kirche Zur Heiligen Familie, Dürrlewangstraße 36)",
+   "wo": "Heilige Familie",
    "ll": [
     48.7155,
     9.118
@@ -7991,6 +8147,7 @@
    "c": "ev",
    "n": "Hüpfburgentage im Café Ratz",
    "b": "Untertürkheim (Kinder- und Jugendhaus Café Ratz, Margaretenstraße 67)",
+   "wo": "Café Ratz",
    "ll": [
     48.7838,
     9.2537
@@ -8048,6 +8205,7 @@
    "c": "ev",
    "n": "Familiengottesdienst mit den Sternsingern in St. Ottilia Münster",
    "b": "Münster (Kath. Kirche St. Ottilia, Elbestraße 39)",
+   "wo": "St. Ottilia",
    "ll": [
     48.8214,
     9.2155
@@ -8090,6 +8248,7 @@
    "c": "ev",
    "n": "Waldweihnacht des Club St. Theresia",
    "b": "Weilimdorf (Treffpunkt vor dem Gemeindesaal St. Theresia, Pirmasenser Straße 8)",
+   "wo": "St. Theresia",
    "ll": [
     48.8155,
     9.1095
@@ -8133,6 +8292,7 @@
    "c": "ev",
    "n": "Sternsinger-Aktion in Salvator Giebel – mitmachen",
    "b": "Weilimdorf (Giebel, Gemeindehaus Salvator, Giebelstraße 15)",
+   "wo": "Salvator Giebel",
    "ll": [
     48.8213,
     9.1
@@ -8197,6 +8357,7 @@
    "c": "ev",
    "n": "Bilderbuchsamstag Weihnachts-Special in der Stadtbibliothek Ludwigsburg",
    "b": "Umland (Ludwigsburg, Stadtbibliothek im Kulturzentrum, Wilhelmstraße)",
+   "wo": "Stadtbibliothek Ludwigsburg",
    "ll": [
     48.8946,
     9.1937
@@ -8240,6 +8401,7 @@
    "c": "ev",
    "n": "Kinder-Bastelaktion des Stadtmuseums auf dem Fellbacher Weihnachtsmarkt",
    "b": "Umland (Fellbach, Galerie der Stadt im Rathaus-Innenhof)",
+   "wo": "Rathaus-Innenhof Fellbach",
    "ll": [
     48.8093,
     9.276
@@ -8282,6 +8444,7 @@
    "c": "ev",
    "n": "Zweisprachiges Vorlesen in der Bücherei Echterdingen",
    "b": "Umland (Leinfelden-Echterdingen, Bücherei Zehntscheuer, Maiergasse 8)",
+   "wo": "Bücherei Echterdingen",
    "ll": [
     48.6872,
     9.1683
@@ -8324,6 +8487,7 @@
    "c": "ev",
    "n": "Bilderbuchkino „Hase Hibiskus und das Weihnachtstier“ in der Stadtbücherei Leonberg",
    "b": "Umland (Leonberg, Stadtbücherei)",
+   "wo": "Stadtbücherei Leonberg",
    "ll": [
     48.798,
     9.012
@@ -8366,6 +8530,7 @@
    "c": "ev",
    "n": "Nikolausfeier im Stadtteil- und Familienzentrum TRiO 9a",
    "b": "Ost (Raitelsberg, SFZ TRiO 9a, Abelsbergstraße 9A)",
+   "wo": "TRiO 9a",
    "ll": [
     48.7866,
     9.2046
@@ -8407,6 +8572,7 @@
    "c": "ev",
    "n": "Krippenspiel in Maria Königin des Friedens Büsnau",
    "b": "Vaihingen (Büsnau, Kath. Kirche Maria Königin des Friedens, Büsnauer Straße 260)",
+   "wo": "Maria Königin Büsnau",
    "ll": [
     48.7487,
     9.0978
@@ -8450,6 +8616,7 @@
    "c": "ev",
    "n": "Eucharistiefeier mit Krippenspiel in St. Johannes Maria Vianney",
    "b": "Mühlhausen (Freiberg, Kath. Kirche St. Johannes Maria Vianney, Steinbuttstraße 47)",
+   "wo": "St. Johannes Maria Vianney",
    "ll": [
     48.8497,
     9.2163
@@ -8493,6 +8660,7 @@
    "c": "ev",
    "n": "Krippenfeier in St. Johannes Untertürkheim",
    "b": "Untertürkheim (Kath. Kirche St. Johannes, Kappelbergstraße 28)",
+   "wo": "St. Johannes",
    "ll": [
     48.7807,
     9.253
@@ -8536,6 +8704,7 @@
    "c": "ev",
    "n": "Internationale Geschichteninsel in der Stadtbibliothek Ludwigsburg",
    "b": "Umland (Ludwigsburg, Stadtbibliothek, Wilhelmstraße 9/1)",
+   "wo": "Stadtbibliothek Ludwigsburg",
    "ll": [
     48.8945,
     9.1925
@@ -8600,6 +8769,7 @@
    "c": "ev",
    "n": "Bilderbuchsamstag – Vorlesezeit für alle in der Stadtbibliothek Ludwigsburg",
    "b": "Umland (Ludwigsburg, Stadtbibliothek, Wilhelmstraße 9/1)",
+   "wo": "Stadtbibliothek Ludwigsburg",
    "ll": [
     48.8945,
     9.1925
@@ -8642,6 +8812,7 @@
    "c": "ev",
    "n": "Kamishibai „Der kleine Weihnachtsmann“ in der Bücherei Leinfelden",
    "b": "Umland (Leinfelden-Echterdingen, Bücherei Leinfelden, Neuer Markt 1)",
+   "wo": "Bücherei Leinfelden",
    "ll": [
     48.6935,
     9.14
@@ -8685,6 +8856,7 @@
    "c": "ev",
    "n": "Mobifant Neckar Lagerfeuer: SFZ „Die Heidelbeere“",
    "b": "Obertürkheim (Stadtteil- und Familienzentrum „Die Heidelbeere“, Heidelbeerstraße 5)",
+   "wo": "Die Heidelbeere",
    "ll": [
     48.7643,
     9.2689
@@ -8729,6 +8901,7 @@
    "c": "ev",
    "n": "Mobifant Neckar Lagerfeuer: Kindertreff Münster",
    "b": "Münster (vor dem Kindertreff, Moselstraße 25)",
+   "wo": "Kindertreff",
    "ll": [
     48.8219,
     9.2218
@@ -8773,6 +8946,7 @@
    "c": "ev",
    "n": "Mobifant Neckar Lagerfeuer: Toblerspielplatz",
    "b": "Ost (Toblerspielplatz, Strombergstraße 6)",
+   "wo": "Toblerspielplatz",
    "ll": [
     48.786,
     9.205
@@ -8817,6 +8991,7 @@
    "c": "ev",
    "n": "Mobifant Neckar Lagerfeuer: Spielplatz August-Lämmle-Weg",
    "b": "Bad Cannstatt (Spielplatz August-Lämmle-Weg 20)",
+   "wo": "Spielplatz August-Lämmle-Weg",
    "ll": [
     48.8184,
     9.2326
@@ -8861,6 +9036,7 @@
    "c": "ev",
    "n": "Mobifant Neckar Lagerfeuer: Spielplatz Alter Friedhof",
    "b": "Untertürkheim (Spielplatz Alter Friedhof, Großglocknerstraße 53)",
+   "wo": "Spielplatz Alter Friedhof",
    "ll": [
     48.7784,
     9.2515
@@ -8905,6 +9081,7 @@
    "c": "ev",
    "n": "Mobifant Neckar Lagerfeuer: Spielplatz Wagenburgplatz",
    "b": "Ost (Spielplatz Wagenburgplatz 9)",
+   "wo": "Spielplatz Wagenburgplatz",
    "ll": [
     48.7796,
     9.1972
@@ -8949,6 +9126,7 @@
    "c": "ev",
    "n": "Mobifant Neckar Lagerfeuer: Spielplatz Grüneisenanlage",
    "b": "Ost (Spielplatz Grüneisenanlage, Grüneisenstraße 10A)",
+   "wo": "Spielplatz Grüneisenanlage",
    "ll": [
     48.7735,
     9.196
@@ -8993,6 +9171,7 @@
    "c": "ev",
    "n": "Mobifant Neckar Lagerfeuer: Spielplatz Falchstraße",
    "b": "Bad Cannstatt (Spielplatz Falchstraße 15)",
+   "wo": "Spielplatz Falchstraße",
    "ll": [
     48.8264,
     9.2372
@@ -9037,6 +9216,7 @@
    "c": "ev",
    "n": "Mobifant Nord Lagerfeuer: Spielplatz Schelmenäcker",
    "b": "Feuerbach (Spielplatz Schelmenäcker, bei Leobener Straße 95)",
+   "wo": "Spielplatz Schelmenäcker",
    "ll": [
     48.8165,
     9.1566
@@ -9081,6 +9261,7 @@
    "c": "ev",
    "n": "Mobifant Nord Lagerfeuer: Kinder- und Jugendhaus Nord",
    "b": "Nord (vor dem Kinder- und Jugendhaus Nord, Mittnachtstraße 20)",
+   "wo": "Jugendhaus Nord",
    "ll": [
     48.7971,
     9.1936
@@ -9125,6 +9306,7 @@
    "c": "ev",
    "n": "Mobifant Nord Lagerfeuer: Hans-Scharoun-Platz",
    "b": "Zuffenhausen (Rot, Hans-Scharoun-Platz)",
+   "wo": "Hans-Scharoun-Platz",
    "ll": [
     48.8313,
     9.1871
@@ -9169,6 +9351,7 @@
    "c": "ev",
    "n": "Mobifant Nord Lagerfeuer: Spielplatz Marabustraße",
    "b": "Mühlhausen (Neugereut, Spielplatz Marabustraße bei Pelikanstraße 53 D)",
+   "wo": "Spielplatz Marabustraße",
    "ll": [
     48.8327,
     9.2333
@@ -9213,6 +9396,7 @@
    "c": "ev",
    "n": "Mobifant Nord Lagerfeuer: Spielplatz Hohensteinplatz",
    "b": "Zuffenhausen (Spielplatz Hohensteinplatz, bei Hohensteinstraße 25)",
+   "wo": "Spielplatz Hohensteinplatz",
    "ll": [
     48.8276,
     9.1715
@@ -9257,6 +9441,7 @@
    "c": "ev",
    "n": "Mobifant Nord Lagerfeuer: Spielplatz Landauerstraße",
    "b": "Weilimdorf (Spielplatz Landauerstraße, bei Landauer Straße 77)",
+   "wo": "Spielplatz Landauerstraße",
    "ll": [
     48.8101,
     9.1168
@@ -9301,6 +9486,7 @@
    "c": "ev",
    "n": "Mobifant Nord Lagerfeuer: Spielanlage Kauffmannstraße",
    "b": "Botnang (Spielanlage Kauffmannstraße)",
+   "wo": "Spielanlage Kauffmannstraße",
    "ll": [
     48.7785,
     9.1214
@@ -9345,6 +9531,7 @@
    "c": "ev",
    "n": "Familienfasching mit Mobifant Nord im Kinder- und Jugendhaus Stammheim",
    "b": "Stammheim (Kinder- und Jugendhaus, Marco-Polo-Weg 2A)",
+   "wo": "Jugendhaus",
    "ll": [
     48.8429,
     9.159
@@ -9389,6 +9576,7 @@
    "c": "ev",
    "n": "Maultaschen kochen auf dem Aktivspielplatz Raitelsberg",
    "b": "Ost (Aktivspielplatz Raitelsberg, Poststraße 78–94)",
+   "wo": "Aktivspielplatz Raitelsberg",
    "ll": [
     48.7935,
     9.2135
@@ -9432,6 +9620,7 @@
    "c": "ev",
    "n": "Bienenwachstücher gestalten auf dem Aktivspielplatz Raitelsberg",
    "b": "Ost (Aktivspielplatz Raitelsberg, Poststraße 78–94)",
+   "wo": "Aktivspielplatz Raitelsberg",
    "ll": [
     48.7935,
     9.2135
@@ -9648,6 +9837,7 @@
    "c": "ev",
    "n": "Name",
    "b": "Stadtbezirk (Ort)",
+   "wo": "kurzer Ort: Einrichtung oder Platz, 1–3 Wörter, ohne Bezirk und ohne Hausnummer; im Umland mit Ortsnamen (z. B. „Gaisenhaus“, „Theater am Olgaeck“, „Stadtbibliothek Ludwigsburg“). Seite zeigt „wo · Bezirk“; fehlt wo, steht dort der Name. Bei neuen Terminen setzen, wenn der Ort feststeht",
    "ll": "[lat,lon]",
    "t": "in|out",
    "a": "[minAlter,maxAlter]",
