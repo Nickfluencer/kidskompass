@@ -6621,10 +6621,11 @@
    "v": true,
    "q": "sfz-giebel.de",
    "qid": [
-    "sfz-giebel"
+    "sfz-giebel",
+    "sfz-giebel-instagram-2"
    ],
    "neu": "2026-12-12",
-   "best": "2026-12-15",
+   "best": "2026-12-16",
    "u": "https://www.sfz-giebel.de/index.php/programm",
    "px": "☕ Café 9:30–14 Uhr, nur werktags"
   },
@@ -8679,6 +8680,797 @@
    "u": "https://www.leinfelden-echterdingen.de/site/Leinfelden-Echterdingen-Internet-2026/node/25571381/zmdetail_523256620013/KamishibaiDerkleineWeihnachtsmannvonAnuStohnerundHenrikeWilson.html?nodeID=523256620013",
    "neu": "2026-12-16",
    "best": "2026-12-16"
+  },
+  {
+   "c": "ev",
+   "n": "Mobifant Neckar Lagerfeuer: SFZ „Die Heidelbeere“",
+   "b": "Obertürkheim (Stadtteil- und Familienzentrum „Die Heidelbeere“, Heidelbeerstraße 5)",
+   "ll": [
+    48.7643,
+    9.2689
+   ],
+   "t": "out",
+   "a": [
+    3,
+    12
+   ],
+   "x": [
+    {
+     "d": "2027-01-12",
+     "h": [
+      15,
+      18
+     ]
+    }
+   ],
+   "hl": "Stockbrot am Lagerfeuer",
+   "cost": "kostenlos (Spende für Lebensmittel willkommen)",
+   "k": [
+    "Spielmobil Mobifant an der Feuerschale: gemeinsam Feuer machen, Punsch und Popcorn, ab ca. 16:15 Uhr Stockbrot, Lieder und Rätsel, zum Schluss Wunderkerzen"
+   ],
+   "chips": [
+    "Stockbrot",
+    "Lagerfeuer",
+    "Punsch",
+    "Spielmobil"
+   ],
+   "e": "Draußen am Feuer, warmer Punsch; inklusiv und ohne Anmeldung.",
+   "v": true,
+   "q": "Instagram @mobifant_neckar_badcannstatt (Fahrplan Januar)",
+   "qid": [
+    "mobifant-neckar-bad-cannstatt-fahrplan-instagram"
+   ],
+   "neu": "2026-12-16",
+   "best": "2026-12-16",
+   "u": "https://www.instagram.com/p/Dgr0fpml8X5/",
+   "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
+  },
+  {
+   "c": "ev",
+   "n": "Mobifant Neckar Lagerfeuer: Kindertreff Münster",
+   "b": "Münster (vor dem Kindertreff, Moselstraße 25)",
+   "ll": [
+    48.8219,
+    9.2218
+   ],
+   "t": "out",
+   "a": [
+    3,
+    12
+   ],
+   "x": [
+    {
+     "d": "2027-01-13",
+     "h": [
+      15,
+      18
+     ]
+    }
+   ],
+   "hl": "Stockbrot am Lagerfeuer",
+   "cost": "kostenlos (Spende für Lebensmittel willkommen)",
+   "k": [
+    "Spielmobil Mobifant an der Feuerschale: gemeinsam Feuer machen, Punsch und Popcorn, ab ca. 16:15 Uhr Stockbrot, Lieder und Rätsel, zum Schluss Wunderkerzen"
+   ],
+   "chips": [
+    "Stockbrot",
+    "Lagerfeuer",
+    "Punsch",
+    "Spielmobil"
+   ],
+   "e": "Draußen am Feuer, warmer Punsch; inklusiv und ohne Anmeldung.",
+   "v": true,
+   "q": "Instagram @mobifant_neckar_badcannstatt (Fahrplan Januar)",
+   "qid": [
+    "mobifant-neckar-bad-cannstatt-fahrplan-instagram"
+   ],
+   "neu": "2026-12-16",
+   "best": "2026-12-16",
+   "u": "https://www.instagram.com/p/Dgr0fpml8X5/",
+   "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
+  },
+  {
+   "c": "ev",
+   "n": "Mobifant Neckar Lagerfeuer: Toblerspielplatz",
+   "b": "Ost (Toblerspielplatz, Strombergstraße 6)",
+   "ll": [
+    48.786,
+    9.205
+   ],
+   "t": "out",
+   "a": [
+    3,
+    12
+   ],
+   "x": [
+    {
+     "d": "2027-01-15",
+     "h": [
+      15,
+      18
+     ]
+    }
+   ],
+   "hl": "Stockbrot am Lagerfeuer",
+   "cost": "kostenlos (Spende für Lebensmittel willkommen)",
+   "k": [
+    "Spielmobil Mobifant an der Feuerschale: gemeinsam Feuer machen, Punsch und Popcorn, ab ca. 16:15 Uhr Stockbrot, Lieder und Rätsel, zum Schluss Wunderkerzen"
+   ],
+   "chips": [
+    "Stockbrot",
+    "Lagerfeuer",
+    "Punsch",
+    "Spielmobil"
+   ],
+   "e": "Draußen am Feuer, warmer Punsch; inklusiv und ohne Anmeldung.",
+   "v": true,
+   "q": "Instagram @mobifant_neckar_badcannstatt (Fahrplan Januar)",
+   "qid": [
+    "mobifant-neckar-bad-cannstatt-fahrplan-instagram"
+   ],
+   "neu": "2026-12-16",
+   "best": "2026-12-16",
+   "u": "https://www.instagram.com/p/Dgr0fpml8X5/",
+   "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
+  },
+  {
+   "c": "ev",
+   "n": "Mobifant Neckar Lagerfeuer: Spielplatz August-Lämmle-Weg",
+   "b": "Bad Cannstatt (Spielplatz August-Lämmle-Weg 20)",
+   "ll": [
+    48.8184,
+    9.2326
+   ],
+   "t": "out",
+   "a": [
+    3,
+    12
+   ],
+   "x": [
+    {
+     "d": "2027-01-18",
+     "h": [
+      15,
+      18
+     ]
+    }
+   ],
+   "hl": "Stockbrot am Lagerfeuer",
+   "cost": "kostenlos (Spende für Lebensmittel willkommen)",
+   "k": [
+    "Spielmobil Mobifant an der Feuerschale: gemeinsam Feuer machen, Punsch und Popcorn, ab ca. 16:15 Uhr Stockbrot, Lieder und Rätsel, zum Schluss Wunderkerzen"
+   ],
+   "chips": [
+    "Stockbrot",
+    "Lagerfeuer",
+    "Punsch",
+    "Spielmobil"
+   ],
+   "e": "Draußen am Feuer, warmer Punsch; inklusiv und ohne Anmeldung.",
+   "v": true,
+   "q": "Instagram @mobifant_neckar_badcannstatt (Fahrplan Januar)",
+   "qid": [
+    "mobifant-neckar-bad-cannstatt-fahrplan-instagram"
+   ],
+   "neu": "2026-12-16",
+   "best": "2026-12-16",
+   "u": "https://www.instagram.com/p/Dgr0fpml8X5/",
+   "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
+  },
+  {
+   "c": "ev",
+   "n": "Mobifant Neckar Lagerfeuer: Spielplatz Alter Friedhof",
+   "b": "Untertürkheim (Spielplatz Alter Friedhof, Großglocknerstraße 53)",
+   "ll": [
+    48.7784,
+    9.2515
+   ],
+   "t": "out",
+   "a": [
+    3,
+    12
+   ],
+   "x": [
+    {
+     "d": "2027-01-20",
+     "h": [
+      15,
+      18
+     ]
+    }
+   ],
+   "hl": "Stockbrot am Lagerfeuer",
+   "cost": "kostenlos (Spende für Lebensmittel willkommen)",
+   "k": [
+    "Spielmobil Mobifant an der Feuerschale: gemeinsam Feuer machen, Punsch und Popcorn, ab ca. 16:15 Uhr Stockbrot, Lieder und Rätsel, zum Schluss Wunderkerzen"
+   ],
+   "chips": [
+    "Stockbrot",
+    "Lagerfeuer",
+    "Punsch",
+    "Spielmobil"
+   ],
+   "e": "Draußen am Feuer, warmer Punsch; inklusiv und ohne Anmeldung.",
+   "v": true,
+   "q": "Instagram @mobifant_neckar_badcannstatt (Fahrplan Januar)",
+   "qid": [
+    "mobifant-neckar-bad-cannstatt-fahrplan-instagram"
+   ],
+   "neu": "2026-12-16",
+   "best": "2026-12-16",
+   "u": "https://www.instagram.com/p/Dgr0fpml8X5/",
+   "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
+  },
+  {
+   "c": "ev",
+   "n": "Mobifant Neckar Lagerfeuer: Spielplatz Wagenburgplatz",
+   "b": "Ost (Spielplatz Wagenburgplatz 9)",
+   "ll": [
+    48.7796,
+    9.1972
+   ],
+   "t": "out",
+   "a": [
+    3,
+    12
+   ],
+   "x": [
+    {
+     "d": "2027-01-22",
+     "h": [
+      15,
+      18
+     ]
+    }
+   ],
+   "hl": "Stockbrot am Lagerfeuer",
+   "cost": "kostenlos (Spende für Lebensmittel willkommen)",
+   "k": [
+    "Spielmobil Mobifant an der Feuerschale: gemeinsam Feuer machen, Punsch und Popcorn, ab ca. 16:15 Uhr Stockbrot, Lieder und Rätsel, zum Schluss Wunderkerzen"
+   ],
+   "chips": [
+    "Stockbrot",
+    "Lagerfeuer",
+    "Punsch",
+    "Spielmobil"
+   ],
+   "e": "Draußen am Feuer, warmer Punsch; inklusiv und ohne Anmeldung.",
+   "v": true,
+   "q": "Instagram @mobifant_neckar_badcannstatt (Fahrplan Januar)",
+   "qid": [
+    "mobifant-neckar-bad-cannstatt-fahrplan-instagram"
+   ],
+   "neu": "2026-12-16",
+   "best": "2026-12-16",
+   "u": "https://www.instagram.com/p/Dgr0fpml8X5/",
+   "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
+  },
+  {
+   "c": "ev",
+   "n": "Mobifant Neckar Lagerfeuer: Spielplatz Grüneisenanlage",
+   "b": "Ost (Spielplatz Grüneisenanlage, Grüneisenstraße 10A)",
+   "ll": [
+    48.7735,
+    9.196
+   ],
+   "t": "out",
+   "a": [
+    3,
+    12
+   ],
+   "x": [
+    {
+     "d": "2027-01-25",
+     "h": [
+      15,
+      18
+     ]
+    }
+   ],
+   "hl": "Stockbrot am Lagerfeuer",
+   "cost": "kostenlos (Spende für Lebensmittel willkommen)",
+   "k": [
+    "Spielmobil Mobifant an der Feuerschale: gemeinsam Feuer machen, Punsch und Popcorn, ab ca. 16:15 Uhr Stockbrot, Lieder und Rätsel, zum Schluss Wunderkerzen"
+   ],
+   "chips": [
+    "Stockbrot",
+    "Lagerfeuer",
+    "Punsch",
+    "Spielmobil"
+   ],
+   "e": "Draußen am Feuer, warmer Punsch; inklusiv und ohne Anmeldung.",
+   "v": true,
+   "q": "Instagram @mobifant_neckar_badcannstatt (Fahrplan Januar)",
+   "qid": [
+    "mobifant-neckar-bad-cannstatt-fahrplan-instagram"
+   ],
+   "neu": "2026-12-16",
+   "best": "2026-12-16",
+   "u": "https://www.instagram.com/p/Dgr0fpml8X5/",
+   "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
+  },
+  {
+   "c": "ev",
+   "n": "Mobifant Neckar Lagerfeuer: Spielplatz Falchstraße",
+   "b": "Bad Cannstatt (Spielplatz Falchstraße 15)",
+   "ll": [
+    48.8264,
+    9.2372
+   ],
+   "t": "out",
+   "a": [
+    3,
+    12
+   ],
+   "x": [
+    {
+     "d": "2027-01-26",
+     "h": [
+      15,
+      18
+     ]
+    }
+   ],
+   "hl": "Stockbrot am Lagerfeuer",
+   "cost": "kostenlos (Spende für Lebensmittel willkommen)",
+   "k": [
+    "Spielmobil Mobifant an der Feuerschale: gemeinsam Feuer machen, Punsch und Popcorn, ab ca. 16:15 Uhr Stockbrot, Lieder und Rätsel, zum Schluss Wunderkerzen"
+   ],
+   "chips": [
+    "Stockbrot",
+    "Lagerfeuer",
+    "Punsch",
+    "Spielmobil"
+   ],
+   "e": "Draußen am Feuer, warmer Punsch; inklusiv und ohne Anmeldung.",
+   "v": true,
+   "q": "Instagram @mobifant_neckar_badcannstatt (Fahrplan Januar)",
+   "qid": [
+    "mobifant-neckar-bad-cannstatt-fahrplan-instagram"
+   ],
+   "neu": "2026-12-16",
+   "best": "2026-12-16",
+   "u": "https://www.instagram.com/p/Dgr0fpml8X5/",
+   "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
+  },
+  {
+   "c": "ev",
+   "n": "Mobifant Nord Lagerfeuer: Spielplatz Schelmenäcker",
+   "b": "Feuerbach (Spielplatz Schelmenäcker, bei Leobener Straße 95)",
+   "ll": [
+    48.8165,
+    9.1566
+   ],
+   "t": "out",
+   "a": [
+    3,
+    12
+   ],
+   "x": [
+    {
+     "d": "2027-01-12",
+     "h": [
+      14.5,
+      17.5
+     ]
+    }
+   ],
+   "hl": "Stockbrot am Lagerfeuer",
+   "cost": "kostenlos (Spielmobil-Angebot)",
+   "k": [
+    "Spielmobil Mobifant Nord an der Feuerschale: Lagerfeuer, Stockbrot und warmer Punsch"
+   ],
+   "chips": [
+    "Stockbrot",
+    "Lagerfeuer",
+    "Punsch",
+    "Spielmobil"
+   ],
+   "e": "Draußen am Feuer, warmer Punsch.",
+   "v": true,
+   "q": "Instagram @mobifant_nord (Fahrplan Januar)",
+   "qid": [
+    "mobifant-nord-fahrplan-instagram"
+   ],
+   "neu": "2026-12-16",
+   "best": "2026-12-16",
+   "u": "https://www.instagram.com/p/DgrwLdEiI0b/",
+   "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
+  },
+  {
+   "c": "ev",
+   "n": "Mobifant Nord Lagerfeuer: Kinder- und Jugendhaus Nord",
+   "b": "Nord (vor dem Kinder- und Jugendhaus Nord, Mittnachtstraße 20)",
+   "ll": [
+    48.7971,
+    9.1936
+   ],
+   "t": "out",
+   "a": [
+    3,
+    12
+   ],
+   "x": [
+    {
+     "d": "2027-01-13",
+     "h": [
+      14.5,
+      17.5
+     ]
+    }
+   ],
+   "hl": "Stockbrot am Lagerfeuer",
+   "cost": "kostenlos (Spielmobil-Angebot)",
+   "k": [
+    "Spielmobil Mobifant Nord an der Feuerschale: Lagerfeuer, Stockbrot und warmer Punsch"
+   ],
+   "chips": [
+    "Stockbrot",
+    "Lagerfeuer",
+    "Punsch",
+    "Spielmobil"
+   ],
+   "e": "Draußen am Feuer, warmer Punsch.",
+   "v": true,
+   "q": "Instagram @mobifant_nord (Fahrplan Januar)",
+   "qid": [
+    "mobifant-nord-fahrplan-instagram"
+   ],
+   "neu": "2026-12-16",
+   "best": "2026-12-16",
+   "u": "https://www.instagram.com/p/DgrwLdEiI0b/",
+   "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
+  },
+  {
+   "c": "ev",
+   "n": "Mobifant Nord Lagerfeuer: Hans-Scharoun-Platz",
+   "b": "Zuffenhausen (Rot, Hans-Scharoun-Platz)",
+   "ll": [
+    48.8313,
+    9.1871
+   ],
+   "t": "out",
+   "a": [
+    3,
+    12
+   ],
+   "x": [
+    {
+     "d": "2027-01-14",
+     "h": [
+      14.5,
+      17.5
+     ]
+    }
+   ],
+   "hl": "Stockbrot am Lagerfeuer",
+   "cost": "kostenlos (Spielmobil-Angebot)",
+   "k": [
+    "Spielmobil Mobifant Nord an der Feuerschale: Lagerfeuer, Stockbrot und warmer Punsch"
+   ],
+   "chips": [
+    "Stockbrot",
+    "Lagerfeuer",
+    "Punsch",
+    "Spielmobil"
+   ],
+   "e": "Draußen am Feuer, warmer Punsch.",
+   "v": true,
+   "q": "Instagram @mobifant_nord (Fahrplan Januar)",
+   "qid": [
+    "mobifant-nord-fahrplan-instagram"
+   ],
+   "neu": "2026-12-16",
+   "best": "2026-12-16",
+   "u": "https://www.instagram.com/p/DgrwLdEiI0b/",
+   "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
+  },
+  {
+   "c": "ev",
+   "n": "Mobifant Nord Lagerfeuer: Spielplatz Marabustraße",
+   "b": "Mühlhausen (Neugereut, Spielplatz Marabustraße bei Pelikanstraße 53 D)",
+   "ll": [
+    48.8327,
+    9.2333
+   ],
+   "t": "out",
+   "a": [
+    3,
+    12
+   ],
+   "x": [
+    {
+     "d": "2027-01-19",
+     "h": [
+      13,
+      16.5
+     ]
+    }
+   ],
+   "hl": "Stockbrot am Lagerfeuer",
+   "cost": "kostenlos (Spielmobil-Angebot)",
+   "k": [
+    "Spielmobil Mobifant Nord an der Feuerschale: Lagerfeuer, Stockbrot und warmer Punsch"
+   ],
+   "chips": [
+    "Stockbrot",
+    "Lagerfeuer",
+    "Punsch",
+    "Spielmobil"
+   ],
+   "e": "Draußen am Feuer, warmer Punsch.",
+   "v": true,
+   "q": "Instagram @mobifant_nord (Fahrplan Januar)",
+   "qid": [
+    "mobifant-nord-fahrplan-instagram"
+   ],
+   "neu": "2026-12-16",
+   "best": "2026-12-16",
+   "u": "https://www.instagram.com/p/DgrwLdEiI0b/",
+   "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
+  },
+  {
+   "c": "ev",
+   "n": "Mobifant Nord Lagerfeuer: Spielplatz Hohensteinplatz",
+   "b": "Zuffenhausen (Spielplatz Hohensteinplatz, bei Hohensteinstraße 25)",
+   "ll": [
+    48.8276,
+    9.1715
+   ],
+   "t": "out",
+   "a": [
+    3,
+    12
+   ],
+   "x": [
+    {
+     "d": "2027-01-20",
+     "h": [
+      14.5,
+      17.5
+     ]
+    }
+   ],
+   "hl": "Stockbrot am Lagerfeuer",
+   "cost": "kostenlos (Spielmobil-Angebot)",
+   "k": [
+    "Spielmobil Mobifant Nord an der Feuerschale: Lagerfeuer, Stockbrot und warmer Punsch"
+   ],
+   "chips": [
+    "Stockbrot",
+    "Lagerfeuer",
+    "Punsch",
+    "Spielmobil"
+   ],
+   "e": "Draußen am Feuer, warmer Punsch.",
+   "v": true,
+   "q": "Instagram @mobifant_nord (Fahrplan Januar)",
+   "qid": [
+    "mobifant-nord-fahrplan-instagram"
+   ],
+   "neu": "2026-12-16",
+   "best": "2026-12-16",
+   "u": "https://www.instagram.com/p/DgrwLdEiI0b/",
+   "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
+  },
+  {
+   "c": "ev",
+   "n": "Mobifant Nord Lagerfeuer: Spielplatz Landauerstraße",
+   "b": "Weilimdorf (Spielplatz Landauerstraße, bei Landauer Straße 77)",
+   "ll": [
+    48.8101,
+    9.1168
+   ],
+   "t": "out",
+   "a": [
+    3,
+    12
+   ],
+   "x": [
+    {
+     "d": "2027-01-21",
+     "h": [
+      14.5,
+      17.5
+     ]
+    }
+   ],
+   "hl": "Stockbrot am Lagerfeuer",
+   "cost": "kostenlos (Spielmobil-Angebot)",
+   "k": [
+    "Spielmobil Mobifant Nord an der Feuerschale: Lagerfeuer, Stockbrot und warmer Punsch"
+   ],
+   "chips": [
+    "Stockbrot",
+    "Lagerfeuer",
+    "Punsch",
+    "Spielmobil"
+   ],
+   "e": "Draußen am Feuer, warmer Punsch.",
+   "v": true,
+   "q": "Instagram @mobifant_nord (Fahrplan Januar)",
+   "qid": [
+    "mobifant-nord-fahrplan-instagram"
+   ],
+   "neu": "2026-12-16",
+   "best": "2026-12-16",
+   "u": "https://www.instagram.com/p/DgrwLdEiI0b/",
+   "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
+  },
+  {
+   "c": "ev",
+   "n": "Mobifant Nord Lagerfeuer: Spielanlage Kauffmannstraße",
+   "b": "Botnang (Spielanlage Kauffmannstraße)",
+   "ll": [
+    48.7785,
+    9.1214
+   ],
+   "t": "out",
+   "a": [
+    3,
+    12
+   ],
+   "x": [
+    {
+     "d": "2027-01-26",
+     "h": [
+      14.5,
+      17.5
+     ]
+    }
+   ],
+   "hl": "Stockbrot am Lagerfeuer",
+   "cost": "kostenlos (Spielmobil-Angebot)",
+   "k": [
+    "Spielmobil Mobifant Nord an der Feuerschale: Lagerfeuer, Stockbrot und warmer Punsch"
+   ],
+   "chips": [
+    "Stockbrot",
+    "Lagerfeuer",
+    "Punsch",
+    "Spielmobil"
+   ],
+   "e": "Draußen am Feuer, warmer Punsch.",
+   "v": true,
+   "q": "Instagram @mobifant_nord (Fahrplan Januar)",
+   "qid": [
+    "mobifant-nord-fahrplan-instagram"
+   ],
+   "neu": "2026-12-16",
+   "best": "2026-12-16",
+   "u": "https://www.instagram.com/p/DgrwLdEiI0b/",
+   "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
+  },
+  {
+   "c": "ev",
+   "n": "Familienfasching mit Mobifant Nord im Kinder- und Jugendhaus Stammheim",
+   "b": "Stammheim (Kinder- und Jugendhaus, Marco-Polo-Weg 2A)",
+   "ll": [
+    48.8429,
+    9.159
+   ],
+   "t": "in",
+   "a": [
+    0,
+    12
+   ],
+   "x": [
+    {
+     "d": "2027-01-24",
+     "h": [
+      14,
+      17.5
+     ]
+    }
+   ],
+   "hl": "verkleidet Fasching feiern",
+   "cost": "keine Angabe",
+   "note": "Programm im Fahrplan nicht näher beschrieben",
+   "k": [
+    "Familienfasching mit dem Spielmobil Mobifant Nord im Kinder- und Jugendhaus Stammheim, Sonntagnachmittag"
+   ],
+   "chips": [
+    "Fasching",
+    "Verkleiden",
+    "Spielmobil",
+    "Feiern"
+   ],
+   "e": "Drinnen, für die ganze Familie.",
+   "v": true,
+   "q": "Instagram @mobifant_nord (Fahrplan Januar)",
+   "qid": [
+    "mobifant-nord-fahrplan-instagram"
+   ],
+   "neu": "2026-12-16",
+   "best": "2026-12-16",
+   "u": "https://www.instagram.com/p/DgrwLdEiI0b/"
+  },
+  {
+   "c": "ev",
+   "n": "Maultaschen kochen auf dem Aktivspielplatz Raitelsberg",
+   "b": "Ost (Aktivspielplatz Raitelsberg, Poststraße 78–94)",
+   "ll": [
+    48.7935,
+    9.2135
+   ],
+   "t": "out",
+   "a": [
+    5,
+    12
+   ],
+   "x": [
+    {
+     "d": "2026-12-17",
+     "h": [
+      14.5,
+      16.5
+     ]
+    }
+   ],
+   "hl": "Maultaschen selber kochen",
+   "cost": "kostenlos",
+   "note": "Beginn 14:30 Uhr laut Aktivspielplatz, Ende nicht angegeben",
+   "k": [
+    "Gemeinsam Maultaschen kochen und zusammen essen, offenes Angebot – einfach vorbeikommen"
+   ],
+   "chips": [
+    "Kochen",
+    "Essen",
+    "Mitmachen"
+   ],
+   "e": "Aktivspielplatz für Schulkinder; Jüngere mit Eltern.",
+   "v": true,
+   "q": "Instagram @aki_raitelsberg",
+   "qid": [
+    "aktivspielplatz-raitelsberg-instagram"
+   ],
+   "neu": "2026-12-16",
+   "best": "2026-12-16",
+   "u": "https://www.instagram.com/p/Dg999I5I4e8/"
+  },
+  {
+   "c": "ev",
+   "n": "Bienenwachstücher gestalten auf dem Aktivspielplatz Raitelsberg",
+   "b": "Ost (Aktivspielplatz Raitelsberg, Poststraße 78–94)",
+   "ll": [
+    48.7935,
+    9.2135
+   ],
+   "t": "out",
+   "a": [
+    5,
+    12
+   ],
+   "x": [
+    {
+     "d": "2026-12-16",
+     "h": null
+    },
+    {
+     "d": "2026-12-18",
+     "h": null
+    }
+   ],
+   "hl": "Bienenwachstücher selbst gestalten",
+   "cost": "kostenlos",
+   "note": "Uhrzeit nicht angegeben – in den Öffnungszeiten des Aktivspielplatzes, vorher prüfen",
+   "k": [
+    "Eigene Bienenwachstücher gestalten (Di, Mi und Fr dieser Woche) – einfach vorbeischauen"
+   ],
+   "chips": [
+    "Basteln",
+    "Gestalten",
+    "Nachhaltig"
+   ],
+   "e": "Aktivspielplatz für Schulkinder; Jüngere mit Eltern.",
+   "v": true,
+   "q": "Instagram @aki_raitelsberg",
+   "qid": [
+    "aktivspielplatz-raitelsberg-instagram"
+   ],
+   "neu": "2026-12-16",
+   "best": "2026-12-16",
+   "u": "https://www.instagram.com/p/Dg99fACodT9/"
   }
  ],
  "radar": [
