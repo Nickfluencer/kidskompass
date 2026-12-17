@@ -106,9 +106,7 @@ body:not(.newbie) .intro{display:none}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kinderausflüge Stuttgart</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="fonts/fonts.css" rel="stylesheet">
 <style>
 :root{
   /* Hell und warm: Creme als Grund, Orange als Akzent, Gelb für Auswahlfelder und draußen, Himmelblau für drinnen und aktive Knöpfe; alles weich gerundet. Eine Spalte, Satz-Filter oben, Top 3 groß, Alternativen kompakt */
@@ -203,6 +201,7 @@ h2{font-family:var(--display);font-weight:600;font-size:1.15rem;margin:8px 0 0}
 .cal .m{font-family:var(--display);font-weight:600}
 .cal ul{margin:2px 0 0;padding-left:18px;color:var(--muted);font-weight:600;font-size:.92rem}
 footer{color:var(--muted);font-size:.8rem}
+footer a{color:var(--sky-strong);font-weight:700;text-decoration:none}
 @media (max-width:420px){.card{grid-template-columns:44px 1fr;gap:12px}.ic{width:44px;height:44px;font-size:1.35rem;border-radius:14px}}
 @media (prefers-reduced-motion: reduce){*{transition:none!important}}
 
@@ -518,7 +517,7 @@ body.finding #qf,body.finding #evstate,body.finding #summary,body.finding #sub,b
   <button type="button" data-tab="suchen"><span class="ti-e" aria-hidden="true">🔍</span><span>Suchen</span></button>
   <button type="button" data-tab="gemerkt"><span class="ti-e" aria-hidden="true">⭐</span><span>Gemerkt <b class="tcount" id="markn" hidden>0</b></span></button>
 </nav>
-<footer>Unter jedem Vorschlag steht die Quelle. Gelber Hinweis = noch nicht bestätigt, bitte vorher prüfen. Anfahrtszeiten grob geschätzt. Termine werden täglich für die nächsten 7 Tage aktualisiert, für Kinder von 0 bis 10 Jahren.<br>Ein Angebot von Kidskompass.AI</footer>
+<footer>Unter jedem Vorschlag steht die Quelle. Gelber Hinweis = noch nicht bestätigt, bitte vorher prüfen. Anfahrtszeiten grob geschätzt. Termine werden täglich für die nächsten 7 Tage aktualisiert, für Kinder von 0 bis 10 Jahren.<br>Ein Angebot von Kidskompass.AI · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></footer>
 </div>
 
 <script>
