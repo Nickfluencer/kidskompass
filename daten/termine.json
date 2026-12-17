@@ -6109,7 +6109,7 @@
     "jugendfarm-stammheim-instagram"
    ],
    "neu": "2026-12-11",
-   "best": "2026-12-11",
+   "best": "2026-12-17",
    "u": "https://www.instagram.com/p/DgxMfgiiJTI/",
    "px": "📝 Vorher in die Liste im Farmhaus eintragen"
   },
@@ -9671,6 +9671,276 @@
    "neu": "2026-12-17",
    "best": "2026-12-17",
    "u": "https://kindheitstraum-deutschland.de/events/lichterfahrten-2026"
+  },
+  {
+   "c": "ev",
+   "n": "Stallweihnacht auf dem Stadtteilbauernhof",
+   "b": "Bad Cannstatt (Sommerrain, Stadtteilbauernhof, In den Wannenäckern 27)",
+   "wo": "Stadtteilbauernhof",
+   "ll": [
+    48.8175,
+    9.239
+   ],
+   "t": "out",
+   "a": [
+    0,
+    10
+   ],
+   "x": [
+    {
+     "d": "2026-12-19",
+     "h": [
+      16,
+      18
+     ]
+    }
+   ],
+   "hl": "Advent im Stall feiern",
+   "cost": "keine Angabe (Türchen des Lebendigen Adventskalenders)",
+   "note": "Türchen öffnet um 16 Uhr; der Hof hat samstags schon ab 11 Uhr offen",
+   "k": [
+    "Türchen 19 des Lebendigen Adventskalenders Sommerrain auf dem Bauernhof",
+    "Punsch und Plätzchen, Engelchor und Mitsinglieder, Geschichte im Stall"
+   ],
+   "chips": [
+    "Tiere",
+    "Singen",
+    "Geschichte",
+    "Punsch"
+   ],
+   "e": "Wer mag, hilft vorher beim Vorbereiten; gemütlicher letzter Samstag vor Weihnachten auf der Farm.",
+   "v": true,
+   "q": "Instagram @stadtteilbauernhof",
+   "qid": [
+    "stadtteilbauernhof-bad-cannstatt-instagram"
+   ],
+   "neu": "2026-12-17",
+   "best": "2026-12-17",
+   "u": "https://www.instagram.com/p/Dg-EIrZjVYt/"
+  },
+  {
+   "c": "ev",
+   "n": "Weihnachtsfeuer mit Marshmallows auf dem Abenteuerspielplatz Feuerbach",
+   "b": "Feuerbach (Abenteuerspielplatz, Föhrichstraße 147)",
+   "wo": "Abenteuerspielplatz",
+   "ll": [
+    48.817,
+    9.15
+   ],
+   "t": "out",
+   "a": [
+    4,
+    12
+   ],
+   "x": [
+    {
+     "d": "2026-12-19",
+     "h": [
+      11,
+      17
+     ]
+    }
+   ],
+   "hl": "Marshmallows am Feuer grillen",
+   "cost": "kostenlos",
+   "note": "Beginn 11 Uhr, Ende nicht angegeben; letzter Öffnungstag 2026, danach Winterpause bis 6.1.",
+   "k": [
+    "Großes Weihnachtsfeuer mit Marshmallows zum Jahresabschluss",
+    "Offener Abenteuerspielplatz von Caritas und stjg"
+   ],
+   "chips": [
+    "Lagerfeuer",
+    "Marshmallows",
+    "Draußen spielen"
+   ],
+   "e": "Offener, betreuter Abenteuerspielplatz; ab Do 7.1. wieder geöffnet.",
+   "v": true,
+   "q": "Instagram @abi_feuerbach",
+   "qid": [
+    "abenteuerspielplatz-feuerbach-instagram"
+   ],
+   "neu": "2026-12-17",
+   "best": "2026-12-17",
+   "u": "https://www.instagram.com/p/DhAqGD4o1bB/"
+  },
+  {
+   "c": "ev",
+   "n": "Flöhhöliche Weihnacht auf der Jugendfarm Freiberg/Rot",
+   "b": "Zuffenhausen (Rot, Jugendfarm Freiberg/Rot, Balthasar-Neumann-Straße 99)",
+   "wo": "Jugendfarm Freiberg/Rot",
+   "ll": [
+    48.84,
+    9.205
+   ],
+   "t": "out",
+   "a": [
+    1,
+    6
+   ],
+   "x": [
+    {
+     "d": "2026-12-23",
+     "h": [
+      15.5,
+      17.5
+     ]
+    }
+   ],
+   "hl": "Weihnachtslieder im Heu singen",
+   "cost": "keine Angabe",
+   "note": "Weihnachtsfeier der Farmflöhe; nur mit verbindlicher Anmeldung per Mail (Adresse im Instagram-Beitrag), Infos danach",
+   "k": [
+    "Heißer Kakao und Weihnachtsplätzchen",
+    "Weihnachtslieder im Heu, Weihnachtsfutter für die Tiere"
+   ],
+   "chips": [
+    "Tiere",
+    "Singen",
+    "Kakao",
+    "Weihnachten"
+   ],
+   "e": "Gemütliche Feier für die Kleinen auf der Farm; vorher anmelden.",
+   "v": true,
+   "q": "Instagram @jugendfarm_freiberg_rot",
+   "qid": [
+    "jugendfarm-freiberg-rot-instagram"
+   ],
+   "neu": "2026-12-17",
+   "best": "2026-12-17",
+   "u": "https://www.instagram.com/p/Dgz-g85tF5p/",
+   "px": "📧 Vorher per Mail anmelden (Adresse im Beitrag)"
+  },
+  {
+   "c": "ev",
+   "n": "Weihnachtsfest im KinderWunder",
+   "b": "Süd (KinderWunder, Lehenstraße 9)",
+   "wo": "KinderWunder",
+   "ll": [
+    48.765,
+    9.17
+   ],
+   "t": "in",
+   "a": [
+    1,
+    8
+   ],
+   "x": [
+    {
+     "d": "2026-12-27",
+     "h": [
+      14,
+      16
+     ]
+    }
+   ],
+   "hl": "Weihnachtsmann treffen und tanzen",
+   "cost": "35 € pro Kind, Begleitpersonen frei",
+   "note": "Höchstens 10 Kinder, Platz vorher sichern",
+   "k": [
+    "Weihnachtsprogramm mit Weihnachtsmann und Elfe, Lieder, Tänze und Spiele",
+    "Süße Überraschung für jedes Kind, dazu 2 Stunden Indoorspielplatz"
+   ],
+   "chips": [
+    "Weihnachtsmann",
+    "Tanzen",
+    "Spiele",
+    "Indoor-Spielplatz"
+   ],
+   "e": "Kleine Gruppe, Begleitpersonen kostenlos; nahe Marienplatz.",
+   "v": true,
+   "q": "Instagram @kinderwunder.st",
+   "qid": [
+    "kinderwunder-instagram"
+   ],
+   "neu": "2026-12-17",
+   "best": "2026-12-17",
+   "u": "https://www.instagram.com/reel/Dg3GEWFNOIu/",
+   "px": "📩 Platz vorher sichern, max. 10 Kinder"
+  },
+  {
+   "c": "ev",
+   "n": "Papa + Mini Workshop: Brandmalerei bei OH LENI",
+   "b": "Weilimdorf (OH LENI, Kaiserslauterer Straße 13)",
+   "wo": "OH LENI",
+   "ll": [
+    48.818,
+    9.1
+   ],
+   "t": "in",
+   "a": [
+    3,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-03",
+     "h": null
+    }
+   ],
+   "hl": "Frühstücksbrett mit Papa brennen",
+   "cost": "kostenpflichtig, Buchung über ohleni.de",
+   "note": "Uhrzeit und Preis über den Buchungslink (ohleni.de, Link in der Instagram-Bio)",
+   "k": [
+    "Papa-Kind-Brandmalerei: eigenes Motiv aussuchen und gemeinsam in ein Frühstücksbrett aus Holz brennen"
+   ],
+   "chips": [
+    "Basteln",
+    "Holz",
+    "Papa-Zeit"
+   ],
+   "e": "Workshop für Papa und Kind mit Anleitung.",
+   "v": true,
+   "q": "Instagram @ohleni.room",
+   "qid": [
+    "oh-leni-instagram"
+   ],
+   "neu": "2026-12-17",
+   "best": "2026-12-17",
+   "u": "https://www.instagram.com/p/Dg8TFh-GlJo/",
+   "px": "🎟️ Vorher buchen über ohleni.de"
+  },
+  {
+   "c": "ev",
+   "n": "DIY-Spielbrett – Kids Workshop bei OH LENI",
+   "b": "Weilimdorf (OH LENI, Kaiserslauterer Straße 13)",
+   "wo": "OH LENI",
+   "ll": [
+    48.818,
+    9.1
+   ],
+   "t": "in",
+   "a": [
+    3,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-07",
+     "h": null
+    }
+   ],
+   "hl": "Eigenes Spielbrett gestalten",
+   "cost": "kostenpflichtig, Buchung über ohleni.de",
+   "note": "Uhrzeit und Preis über den Buchungslink (ohleni.de, Link in der Instagram-Bio)",
+   "k": [
+    "Eigenes Mensch-ärgere-dich-nicht-Spielbrett aus Holz gestalten, inklusive Spielfiguren",
+    "Kein festes Mindestalter"
+   ],
+   "chips": [
+    "Basteln",
+    "Malen",
+    "Spielen"
+   ],
+   "e": "Kreativ-Workshop für Kinder.",
+   "v": true,
+   "q": "Instagram @ohleni.room",
+   "qid": [
+    "oh-leni-instagram"
+   ],
+   "neu": "2026-12-17",
+   "best": "2026-12-17",
+   "u": "https://www.instagram.com/p/Dg8TFh-GlJo/",
+   "px": "🎟️ Vorher buchen über ohleni.de"
   }
  ],
  "radar": [
@@ -9783,7 +10053,7 @@
    "n": "Mini-Disco im Spielzelt Leonberg",
    "b": "Leonberg",
    "wann": "monatlich freitags",
-   "todo": "17.12.: Mini-Disco-Seite ohne Termine (Daten nur über resmio-Buchungslink); Preise: Erw./1–2 J. 10 €, ab 3 J. 16 €. Termin Dez/Jan weiter offen – Instagram @spielwelten_familienzeit prüfen.",
+   "todo": "17.12. IG-Scan: Highlight „Mini-Disco“ ohne neuen Termin (neueste Folie ca. Mitte Nov.), keine Posts zu Dez./Jan. – weiter offen.",
    "q": "@spielwelten_familienzeit"
   },
   {
@@ -9820,13 +10090,6 @@
    "wann": "unregelmäßig, 2026 u. a. 22.2. und 21.3., je 11–15 Uhr",
    "todo": "05.12.: lebenshof-tierlieben.de/termine: Winterpause bis März, keine Dezember-/Januartermine – ab Februar 2027 wieder prüfen",
    "q": "Instagram @rausmacherin"
-  },
-  {
-   "n": "Lebendiger Adventskalender: Stallweihnacht Stadtteilbauernhof",
-   "b": "Bad Cannstatt",
-   "wann": "Sa 19.12.2026, Uhrzeit offen",
-   "todo": "17.12.: Stallweihnacht 19.12. weder auf stadtteilbauernhof-stuttgart.de (Start/Aktuelles) noch per Websuche gefunden; Instagram nicht abrufbar – Tel. 0711 9079718 oder Instagram manuell prüfen.",
-   "q": "Instagram @stadtteilbauernhof (Programm Okt–Dez)"
   },
   {
    "n": "Jahreshauptübung Feuerwehr Riedenberg",
