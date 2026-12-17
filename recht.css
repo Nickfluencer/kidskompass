@@ -1,0 +1,18 @@
+/* Gemeinsamer Stil für Impressum und Datenschutz, passend zur App */
+:root{--bg:#fffbf6;--surface:#fff;--ink:#3a332c;--muted:#8a7f74;--line:#f3e9dc;--blue:#2f6fa8;--cockpit:#eaf4ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Nunito","Segoe UI",system-ui,sans-serif;font-size:16px;line-height:1.55}
+main{max-width:680px;margin:0 auto;padding:20px 18px 48px}
+a{color:var(--blue);font-weight:700;text-decoration:none;overflow-wrap:anywhere}
+a:hover{text-decoration:underline}
+.back{display:inline-block;margin:4px 0 14px;font-size:.92rem}
+h1{font-family:"Fredoka","Nunito",system-ui,sans-serif;font-weight:600;font-size:clamp(1.7rem,6vw,2.2rem);line-height:1.15;margin:0 0 8px}
+h2{font-family:"Fredoka","Nunito",system-ui,sans-serif;font-weight:600;font-size:1.12rem;line-height:1.25;margin:0 0 6px}
+.lead{color:var(--muted);margin:0 0 18px}
+section{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:16px 18px;margin:0 0 12px}
+section p{margin:0 0 8px}
+section p:last-child,section ul:last-child{margin-bottom:0}
+ul{margin:4px 0 8px;padding-left:1.2em}
+li{margin:2px 0}
+.short{background:var(--cockpit);border-color:#cfe4fb}
+.foot{text-align:center;font-size:.9rem;color:var(--muted);margin-top:18px}
