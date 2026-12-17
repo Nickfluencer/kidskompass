@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:50",
+ "updated": "2026-12-17T05:59",
  "fenster_tage": 7,
  "hinweis": "events: werden auf der Seite angezeigt (Datum in x oder Zeitraum in d). radar: wiederkehrende/angekündigte Termine ohne bestätigtes Datum – werden nicht angezeigt, sondern vom täglichen Update geprüft und bei Bestätigung nach events verschoben.",
  "events": [
@@ -119,8 +119,14 @@
     "haus-der-familie-instagram",
     "rausmacherin-instagram"
    ],
-   "u_versucht": "2026-12-12",
-   "best": "2026-12-11"
+   "u_versucht": "2026-12-17",
+   "best": "2026-12-11",
+   "skip": [
+    [
+     "2026-12-23",
+     "2027-01-09"
+    ]
+   ]
   },
   {
    "c": "ev",
@@ -742,7 +748,7 @@
     "lift-kinderkalender",
     "stuttgart-tourist-de"
    ],
-   "best": "2026-12-15"
+   "best": "2026-12-17"
   },
   {
    "c": "ev",
@@ -1185,7 +1191,7 @@
    "t": "in",
    "a": [
     4,
-    8
+    10
    ],
    "x": [
     {
@@ -1197,7 +1203,7 @@
     }
    ],
    "hl": "Weihnachtsbilderbuch auf Leinwand",
-   "cost": "kostenlos",
+   "cost": "kostenlos, Anmeldung erforderlich (Tel. 0711 216-80532)",
    "note": "Stadtteilbibliothek Feuerbach, St. Pöltener Str. 29; Ende geschätzt",
    "px": "📅 Anmeldung: 0711 216-80532",
    "k": [
@@ -1215,7 +1221,7 @@
    "qid": [
     "stuttgart-de-veranstaltungskalender"
    ],
-   "best": "2026-12-15"
+   "best": "2026-12-17"
   },
   {
    "c": "ev",
@@ -1387,7 +1393,7 @@
     "raus-mit-uns-de",
     "raus-mit-uns-wochen-sammelpost-instagram"
    ],
-   "best": "2026-12-15"
+   "best": "2026-12-17"
   },
   {
    "c": "ev",
@@ -1577,7 +1583,7 @@
    "qid": [
     "theaterhaus"
    ],
-   "best": "2026-12-04"
+   "best": "2026-12-17"
   },
   {
    "c": "ev",
@@ -2093,9 +2099,10 @@
    "qid": [
     "stuttgart-de-veranstaltungskalender",
     "lift-kinderkalender",
-    "stuttgarter-philharmoniker"
+    "stuttgarter-philharmoniker",
+    "stuttgart-tourist-de"
    ],
-   "best": "2026-12-15"
+   "best": "2026-12-17"
   },
   {
    "c": "ev",
@@ -2183,13 +2190,6 @@
     10
    ],
    "x": [
-    {
-     "d": "2026-12-16",
-     "h": [
-      10,
-      10.75
-     ]
-    },
     {
      "d": "2026-12-17",
      "h": [
@@ -2282,50 +2282,6 @@
   },
   {
    "c": "ev",
-   "n": "Musik zwischen Büchern: Wie der Schnee zu seiner Farbe kam",
-   "b": "Münster (Stadtteilbibliothek)",
-   "wo": "Stadtteilbibliothek",
-   "ll": [
-    48.8225,
-    9.2155
-   ],
-   "t": "in",
-   "a": [
-    5,
-    8
-   ],
-   "x": [
-    {
-     "d": "2026-12-16",
-     "h": [
-      16,
-      17
-     ]
-    }
-   ],
-   "hl": "Klanggeschichte mitklingen",
-   "cost": "",
-   "note": "Beginn 16 Uhr; Anmeldung erforderlich",
-   "k": [
-    "Musikpädagoge José Gonzalez erzählt eine Wintergeschichte als Klanggeschichte"
-   ],
-   "chips": [
-    "Musik",
-    "Geschichte",
-    "Winter"
-   ],
-   "e": "Anmeldung erforderlich (Stadtteilbibliothek Münster, Moselstr. 25). Mit Musiker José Gonzalez.",
-   "v": false,
-   "q": "LIFT-Kinderkalender",
-   "qid": [
-    "lift-kinderkalender"
-   ],
-   "u": "https://www.lift-online.de/e/musik-zwischen-buechern-1544445/",
-   "neu": "2026-11-23",
-   "best": "2026-12-15"
-  },
-  {
-   "c": "ev",
    "n": "Cannstatt singt – Weihnachtssingen in der MHP Arena",
    "b": "Bad Cannstatt (MHP Arena)",
    "wo": "MHP Arena",
@@ -2341,12 +2297,15 @@
    "x": [
     {
      "d": "2026-12-17",
-     "h": null
+     "h": [
+      18.5,
+      21
+     ]
     }
    ],
    "hl": "Weihnachtslieder mitsingen",
-   "cost": "15,90 € Kinder bis 12, 48,90 € Normalpreis",
-   "note": "Beginn 18:30 Uhr",
+   "cost": "ab 15 €, Kinder ermäßigt",
+   "note": "Beginn 18:30, Einlass ab 16:30; Ende geschätzt. Mitsingen für Jung und Alt",
    "k": [
     "Tausende singen Weihnachtsklassiker und Mitsinghits"
    ],
@@ -2356,15 +2315,15 @@
     "Musik"
    ],
    "e": "Beginn 18:30 Uhr; Tickets über AXS, Ende nicht angegeben.",
-   "v": false,
+   "v": true,
    "q": "kindaling Stuttgart",
    "qid": [
     "kindaling-stuttgart",
     "stuttgart-tourist-de"
    ],
-   "u": "https://www.kindaling.de/sonstige-veranstaltungen/cannstatt-singt-das-grosse-weihnachtssingen/stuttgart-bad-cannstatt-muenster",
+   "u": "https://www.vfb.de/de/vfb/aktuell/neues/verein/2026/cannstatt-singt-----das-grosse-weihnachtssingen--swr3-praesentiert-besonderes-weihnachtsevent-in-der-mhp-arena/",
    "neu": "2026-11-23",
-   "best": "2026-12-15"
+   "best": "2026-12-17"
   },
   {
    "c": "ev",
@@ -2425,7 +2384,7 @@
     "maerchenschnecke"
    ],
    "neu": "2026-11-23",
-   "best": "2026-12-10",
+   "best": "2026-12-17",
    "n": "Märchenhafter Waldspaziergang: Stadtteil- und Familienzentrum Feuerbach",
    "t": "out",
    "a": [
@@ -2600,7 +2559,7 @@
    "u": "https://www.lapidarium-stuttgart.de/winterlichter-im-lapidarium/",
    "px": "🔦 Taschenlampe mitbringen, Wege teils unbefestigt",
    "neu": "2026-11-24",
-   "best": "2026-12-12",
+   "best": "2026-12-17",
    "note": "Öffentliche Laternenführungen 17:30–18:30 Uhr am 12.12., 19.12., 26.12., 2.1., 9.1. und 16.1.; Laternen begrenzt vor Ort ausleihbar, eigene Laterne/Taschenlampe mitbringen; feste Schuhe."
   },
   {
@@ -2647,7 +2606,7 @@
    "u": "https://www.waldorfschule-uhlandshoehe.de/termine/detail/paradeis-und-christgeburtspiel-6-1",
    "note": "Ende ca. 18:30 Uhr geschätzt",
    "neu": "2026-11-24",
-   "best": "2026-12-03"
+   "best": "2026-12-17"
   },
   {
    "c": "ev",
@@ -2795,7 +2754,7 @@
     "jugendfarm-mohringen-vaihingen"
    ],
    "neu": "2026-11-25",
-   "best": "2026-12-09",
+   "best": "2026-12-17",
    "u": "https://www.jufa.de/termine-2026",
    "px": "🔦 Taschenlampe und warme Schuhe mitnehmen"
   },
@@ -2814,13 +2773,6 @@
     8
    ],
    "x": [
-    {
-     "d": "2026-12-16",
-     "h": [
-      15.5,
-      16.75
-     ]
-    },
     {
      "d": "2026-12-21",
      "h": [
@@ -3302,7 +3254,7 @@
     "stuttgart-de-veranstaltungskalender"
    ],
    "neu": "2026-11-28",
-   "best": "2026-12-14",
+   "best": "2026-12-17",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/leseohren-aufgeklappt-eine-geschichte-nur-fuer-dich-stammheim-474448",
    "px": "☎️ vorher anmelden"
   },
@@ -3501,7 +3453,7 @@
     "stuttgart-de-veranstaltungskalender"
    ],
    "neu": "2026-11-29",
-   "best": "2026-12-15"
+   "best": "2026-12-17"
   },
   {
    "c": "ev",
@@ -3958,13 +3910,6 @@
    ],
    "x": [
     {
-     "d": "2026-12-16",
-     "h": [
-      11.5,
-      12.5
-     ]
-    },
-    {
      "d": "2026-12-19",
      "h": [
       13.5,
@@ -4035,53 +3980,6 @@
    "neu": "2026-12-01",
    "best": "2026-12-13",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/leseohren-aufgeklappt-una-storia-solo-per-te-533340"
-  },
-  {
-   "c": "ev",
-   "n": "Kreativwerkstatt im Treffpunkt Pfaffenäcker",
-   "b": "Weilimdorf (Kaiserslauterer Straße 14)",
-   "wo": "Treffpunkt Pfaffenäcker",
-   "ll": [
-    48.814,
-    9.113
-   ],
-   "t": "in",
-   "a": [
-    3,
-    5
-   ],
-   "x": [
-    {
-     "d": "2026-12-16",
-     "h": [
-      16,
-      17.25
-     ]
-    }
-   ],
-   "hl": "Malen und kreativ gestalten",
-   "cost": "nicht angegeben (offenes Angebot)",
-   "note": "Neues Angebot ab 02.12., immer mittwochs 16–17:15 Uhr",
-   "k": [
-    "Kinder von 3 bis 5 Jahren probieren mit vielen Materialien und Techniken Neues aus und gestalten Fantasievolles.",
-    "Offenes Angebot ohne Anmeldung."
-   ],
-   "chips": [
-    "Basteln",
-    "Malen",
-    "Kleinkinder"
-   ],
-   "e": "Malkittel oder Kleidung mitbringen, die dreckig werden darf.",
-   "v": true,
-   "q": "Instagram @treff.pfaffenaecker",
-   "qid": [
-    "treffpunkt-pfaffenacker-instagram",
-    "treffpunkt-pfaffenacker"
-   ],
-   "neu": "2026-12-01",
-   "best": "2026-12-16",
-   "u": "https://www.instagram.com/p/Df497H4sOUF/",
-   "px": "🎨 Kleidung, die dreckig werden darf"
   },
   {
    "c": "ev",
@@ -4176,7 +4074,7 @@
    ],
    "t": "in",
    "a": [
-    4,
+    5,
     10
    ],
    "x": [
@@ -4189,8 +4087,8 @@
     }
    ],
    "hl": "Theater schauen und staunen",
-   "cost": "kostenlos, Freikarten am i-Punkt (solange Vorrat)",
-   "note": "10.12. „Pinocchio“, 17.12. „Der Zauberlehrling“",
+   "cost": "kostenlos, Platzkarten im i-Punkt (Marktplatz 2)",
+   "note": "„Der Zauberlehrling“ – Musiktheater von Theater Kopfkonfetti",
    "k": [
     "Donnerstags Kindertheater in der Galerie der Stadt: Pinocchio und Der Zauberlehrling"
    ],
@@ -4202,12 +4100,12 @@
    "e": "Freikarten vorher am i-Punkt holen, danach Weihnachtsmarkt.",
    "v": true,
    "q": "fellbach.de",
-   "u": "https://www.fellbach.de/de/Kultur,Genuss,Wein/Feste-und-Veranstaltungen/Weihnachtsmarkt",
+   "u": "https://www.fellbach.de/de/Aktuelles/Veranstaltungen/Veranstaltung?view=publish&item=eventDate&id=4339",
    "qid": [
     "fellbach-jugendtechnikschule-stadtfeste"
    ],
    "neu": "2026-12-02",
-   "best": "2026-12-10"
+   "best": "2026-12-17"
   },
   {
    "c": "ev",
@@ -4473,7 +4371,7 @@
     "rausmacherin-instagram"
    ],
    "neu": "2026-12-03",
-   "best": "2026-12-12",
+   "best": "2026-12-17",
    "u": "https://wouahou.de/assets/downloads/wouahou-programm-2026.pdf"
   },
   {
@@ -4517,7 +4415,7 @@
     "marienplatz-winterdorf"
    ],
    "neu": "2026-12-03",
-   "best": "2026-12-15",
+   "best": "2026-12-17",
    "u": "https://wouahou.de/assets/downloads/wouahou-programm-2026.pdf"
   },
   {
@@ -4734,31 +4632,27 @@
     "naturkundemuseum"
    ],
    "neu": "2026-12-05",
-   "best": "2026-12-12",
+   "best": "2026-12-17",
    "u": "https://www.naturkundemuseum-bw.de/fileadmin/downloads/veranstaltungskalender/smns-veranstaltungskalender-2026-dez-jan-feb.pdf",
-   "note": "18-Uhr-Führung ausgebucht, 19:30 Uhr noch Plätze (Stand 12.12.)",
+   "note": "Ausgebucht – beide Führungen (18 und 19:30 Uhr) laut Museum belegt (Stand 17.12.)",
    "px": "🔦 Taschenlampe mitbringen"
   },
   {
    "c": "ev",
-   "n": "Weihnachtswerkstatt in der Stadtteilbücherei Mühlhausen",
-   "b": "Mühlhausen (Stadtteilbibliothek, Adalbert-Stifter-Straße 101)",
-   "wo": "Stadtteilbücherei",
+   "n": "Weihnachtswerkstatt in der Stadtteilbibliothek Freiberg",
+   "b": "Mühlhausen (Freiberg, Stadtteilbibliothek, Adalbert-Stifter-Straße 101)",
+   "wo": "Stadtteilbibliothek Freiberg",
    "ll": [
     48.8385,
     9.2215
    ],
    "t": "in",
    "a": [
-    3,
+    4,
     10
    ],
-   "d": [
-    "2026-12-05",
-    "2026-12-19"
-   ],
-   "cost": "Preis nicht angegeben",
-   "note": "Zu den Öffnungszeiten der Bibliothek, ohne Anmeldung",
+   "cost": "kostenlos, ohne Anmeldung, Material wird gestellt",
+   "note": "Weihnachtskarten basteln; nur noch Sa 19.12.",
    "k": [
     "Aus bereitliegenden Materialien festliche Dekorationen und kleine Geschenke gestalten"
    ],
@@ -4768,15 +4662,25 @@
     "Bibliothek"
    ],
    "e": "Offenes Angebot, spontan möglich.",
-   "v": false,
+   "v": true,
    "q": "lift-online.de",
-   "hl": "Geschenke und Deko basteln",
-   "u": "https://www.lift-online.de/e/weihnachtswerkstatt-1544520/",
+   "hl": "Weihnachtskarten basteln",
+   "u": "https://veranstaltungen-stadtbibliothek-stuttgart.de/events?id=26703",
    "qid": [
-    "lift-kinderkalender"
+    "lift-kinderkalender",
+    "stadtbibliothek-stuttgart-und-stadtteilbibliothe"
    ],
    "neu": "2026-12-05",
-   "best": "2026-12-05"
+   "best": "2026-12-17",
+   "x": [
+    {
+     "d": "2026-12-19",
+     "h": [
+      10,
+      13
+     ]
+    }
+   ]
   },
   {
    "c": "ev",
@@ -4986,51 +4890,6 @@
   {
    "c": "ev",
    "v": true,
-   "n": "Plätzchen backen für Kinder im Gaisenhaus",
-   "b": "Ost (Gaisburg, Gaisenhaus, Hornbergstraße 99)",
-   "wo": "Gaisenhaus",
-   "ll": [
-    48.7836,
-    9.2108
-   ],
-   "t": "in",
-   "a": [
-    3,
-    10
-   ],
-   "x": [
-    {
-     "d": "2026-12-16",
-     "h": [
-      15,
-      17
-     ]
-    }
-   ],
-   "hl": "Plätzchen backen",
-   "cost": "kostenlos",
-   "note": "Zuschuss Verfügungsfonds Sanierungsgebiet Gaisburg; nicht im stuttgart.de-Kalender gefunden",
-   "k": [
-    "Gemeinsames Plätzchenbacken mit der Stadtteilassistenz Gaisburg; jedes Kind darf ein Tütchen eigener Plätzchen mitnehmen, der Rest ist für die Weihnachtsfeier im Klingenbachpark am 17.12."
-   ],
-   "chips": [
-    "Backen",
-    "Weihnachten",
-    "Mitmachen"
-   ],
-   "e": "Anmeldung erforderlich, danach gemeinsames Weihnachtslieder-Singen.",
-   "q": "Gaisenhaus (Stadtteil- und Familienzentrum)",
-   "qid": [
-    "gaisenhaus",
-    "gaisenhaus-instagram"
-   ],
-   "u": "https://www.instagram.com/p/Dge-cwZNcVQ/",
-   "neu": "2026-12-07",
-   "best": "2026-12-16"
-  },
-  {
-   "c": "ev",
-   "v": true,
    "n": "Dezember-Programm auf der Jugendfarm Botnang",
    "b": "Botnang (Jugendfarm, Am Buberlesbach 20/I)",
    "wo": "Jugendfarm",
@@ -5044,13 +4903,6 @@
     10
    ],
    "x": [
-    {
-     "d": "2026-12-16",
-     "h": [
-      15,
-      17.5
-     ]
-    },
     {
      "d": "2026-12-17",
      "h": [
@@ -5103,13 +4955,6 @@
     10
    ],
    "x": [
-    {
-     "d": "2026-12-16",
-     "h": [
-      13.5,
-      18
-     ]
-    },
     {
      "d": "2026-12-17",
      "h": [
@@ -5269,8 +5114,9 @@
     "feuerbach-de"
    ],
    "neu": "2026-12-08",
-   "best": "2026-12-10",
-   "u": "https://www.feuerbach.de/aktuelles/news/2026/11/23/taschenlampen-wanderung,-musik-und-spielspaß-für-die-ganze-familie"
+   "best": "2026-12-17",
+   "u": "https://www.feuerbach.de/aktuelles/news/2026/11/23/taschenlampen-wanderung,-musik-und-spielspaß-für-die-ganze-familie",
+   "note": "feuerbach.de-Liste nennt als Ort Festhalle Feuerbach (Kärntner Str. 48) – Treffpunkt vorher prüfen"
   },
   {
    "c": "ev",
@@ -5403,50 +5249,6 @@
   },
   {
    "c": "ev",
-   "v": true,
-   "neu": "2026-12-08",
-   "best": "2026-12-16",
-   "b": "Ost (Gaisburg, Gaisenhaus, Hornbergstraße 99)",
-   "wo": "Gaisenhaus",
-   "ll": [
-    48.7836,
-    9.2108
-   ],
-   "t": "in",
-   "q": "Instagram @familienzentrum_gaisenhaus",
-   "qid": [
-    "gaisenhaus-instagram"
-   ],
-   "n": "Einfach Singen im Advent im Gaisenhaus",
-   "a": [
-    0,
-    10
-   ],
-   "x": [
-    {
-     "d": "2026-12-16",
-     "h": [
-      17,
-      17.5
-     ]
-    }
-   ],
-   "hl": "Weihnachtslieder singen",
-   "cost": "keine Angabe",
-   "k": [
-    "Inklusives Mitsingen von Advents- und Weihnachtsliedern ohne Noten für Jung und Alt, Kinder ausdrücklich willkommen"
-   ],
-   "chips": [
-    "Singen",
-    "Musik",
-    "Advent",
-    "Inklusiv"
-   ],
-   "note": "Kosten nicht angegeben; nicht im stuttgart.de-Kalender gefunden",
-   "u": "https://www.instagram.com/p/Dge-MbiN5ee/"
-  },
-  {
-   "c": "ev",
    "n": "Eisbahn „Gerlingen auf Eis“ auf dem Rathausplatz",
    "b": "Umland (Gerlingen, Rathausplatz)",
    "wo": "Rathausplatz Gerlingen",
@@ -5573,7 +5375,28 @@
    ],
    "x": [
     {
-     "d": "2026-12-16",
+     "d": "2027-01-13",
+     "h": [
+      16.5,
+      17.5
+     ]
+    },
+    {
+     "d": "2027-01-20",
+     "h": [
+      16.5,
+      17.5
+     ]
+    },
+    {
+     "d": "2027-01-22",
+     "h": [
+      16,
+      17
+     ]
+    },
+    {
+     "d": "2027-01-27",
      "h": [
       16.5,
       17.5
@@ -5582,7 +5405,7 @@
    ],
    "hl": "Geschichten zuhören",
    "cost": "kostenlos",
-   "note": "Ende geschätzt; nächste Termine ab 13.1.2027",
+   "note": "Ende geschätzt",
    "k": [
     "Ehrenamtliche Lesepaten von Leseohren e. V. lesen in kleinen Gruppen vor"
    ],
@@ -5598,7 +5421,7 @@
     "stuttgart-de-veranstaltungskalender"
    ],
    "neu": "2026-12-10",
-   "best": "2026-12-15",
+   "best": "2026-12-17",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/leseohren-aufgeklappt-eine-geschichte-nur-fuer-dich-537214"
   },
   {
@@ -5661,13 +5484,6 @@
     10
    ],
    "x": [
-    {
-     "d": "2026-12-16",
-     "h": [
-      14,
-      17
-     ]
-    },
     {
      "d": "2026-12-17",
      "h": [
@@ -5965,7 +5781,7 @@
     "maerchenschnecke"
    ],
    "neu": "2026-12-10",
-   "best": "2026-12-10",
+   "best": "2026-12-17",
    "u": "https://eveeno.com/144852906",
    "px": "📅 Kostenloses Ticket über eveeno buchen"
   },
@@ -6525,7 +6341,7 @@
     "feuerbach-de"
    ],
    "neu": "2026-12-12",
-   "best": "2026-12-14",
+   "best": "2026-12-17",
    "u": "https://www.feuerbach.de/aktuelles/news/2026/12/09/alle-termine-im-dezember-und-januar",
    "note": "Zweiter Termin Mo 11.01.2027, 9:45 Uhr (laut Satyagraha-Terminliste auf feuerbach.de); Anmeldung info@klotz-musik.de"
   },
@@ -6796,7 +6612,7 @@
    ],
    "u": "https://www.feuerbach.de/aktuelles/aktionen-und-angebote/2026/11/24/unsere-adventstermine-2026",
    "neu": "2026-12-13",
-   "best": "2026-12-13"
+   "best": "2026-12-17"
   },
   {
    "c": "ev",
@@ -6930,52 +6746,6 @@
    "neu": "2026-12-13",
    "best": "2026-12-13",
    "u": "https://950botnang.de/events/weihnachtliches-staendchen-2/"
-  },
-  {
-   "c": "ev",
-   "n": "Feuerwehr-Christbaumfestle in Zazenhausen",
-   "b": "Zuffenhausen (Zazenhausen, Ortsmitte, Blankensteinstraße 90 / Einfahrt Spitalhofstraße)",
-   "wo": "Zazenhausen",
-   "ll": [
-    48.853,
-    9.192
-   ],
-   "t": "out",
-   "a": [
-    2,
-    10
-   ],
-   "x": [
-    {
-     "d": "2026-12-16",
-     "h": [
-      18,
-      21
-     ]
-    }
-   ],
-   "hl": "Feuerwehr am Christbaum erleben",
-   "cost": "",
-   "k": [
-    "Christbaumfest der Freiwilligen Feuerwehr Zazenhausen am Weihnachtsbaum in der Ortsmitte; wegen Wetter vom 09.12. verschoben. Programm nicht näher angegeben."
-   ],
-   "chips": [
-    "Feuerwehr",
-    "Weihnachtsbaum",
-    "Dorffest",
-    "Abends"
-   ],
-   "e": "Glühwein und Treffen im Ort",
-   "v": true,
-   "q": "Bürgerverein Zazenhausen (Terminliste)",
-   "qid": [
-    "burgerverein-zazenhausen"
-   ],
-   "neu": "2026-12-14",
-   "best": "2026-12-16",
-   "u": "https://www.bv-zazenhausen.de/termine/termine-detail/feuerwehr-christbaumfestle",
-   "note": "Kein ausdrückliches Kinderprogramm genannt; Aufnahme wegen Feuerbach-Gebiet-Regel",
-   "px": "🔦 Abends dunkel und kalt – Taschenlampe und warme Kleidung mitnehmen"
   },
   {
    "c": "ev",
@@ -8159,13 +7929,6 @@
    ],
    "x": [
     {
-     "d": "2026-12-16",
-     "h": [
-      15,
-      17
-     ]
-    },
-    {
      "d": "2026-12-17",
      "h": [
       13,
@@ -8198,8 +7961,9 @@
     "kinder-und-jugendhaus-cafe-ratz"
    ],
    "neu": "2026-12-15",
-   "best": "2026-12-16",
-   "u_versucht": "2026-12-16"
+   "best": "2026-12-17",
+   "u_versucht": "2026-12-17",
+   "note": "Do 17.12. Familien-Hüpftag 13–17 Uhr; Fr 18.12. Kinder bis Klasse 5 15–17 Uhr"
   },
   {
    "c": "ev",
@@ -8399,49 +8163,6 @@
   },
   {
    "c": "ev",
-   "n": "Kinder-Bastelaktion des Stadtmuseums auf dem Fellbacher Weihnachtsmarkt",
-   "b": "Umland (Fellbach, Galerie der Stadt im Rathaus-Innenhof)",
-   "wo": "Rathaus-Innenhof Fellbach",
-   "ll": [
-    48.8093,
-    9.276
-   ],
-   "t": "in",
-   "a": [
-    4,
-    10
-   ],
-   "x": [
-    {
-     "d": "2026-12-16",
-     "h": [
-      14.5,
-      16.5
-     ]
-    }
-   ],
-   "hl": "Weihnachtliches basteln",
-   "cost": "keine Angabe",
-   "k": [
-    "Bastel-Mitmachaktion des Stadtmuseums Fellbach im Kinderprogramm des Weihnachtsmarkts"
-   ],
-   "chips": [
-    "Basteln",
-    "Weihnachtsmarkt",
-    "Mitmachen"
-   ],
-   "e": "Weihnachtsmarkt im Rathaus-Innenhof direkt nebenan",
-   "v": true,
-   "q": "Stadt Fellbach Veranstaltungskalender",
-   "qid": [
-    "fellbach-jugendtechnikschule-stadtfeste"
-   ],
-   "neu": "2026-12-15",
-   "best": "2026-12-16",
-   "u": "https://www.fellbach.de/de/Kultur,Genuss,Wein/Feste-und-Veranstaltungen/Veranstaltungskalender/Veranstaltung?view=publish&item=eventDate&id=4338"
-  },
-  {
-   "c": "ev",
    "n": "Zweisprachiges Vorlesen in der Bücherei Echterdingen",
    "b": "Umland (Leinfelden-Echterdingen, Bücherei Zehntscheuer, Maiergasse 8)",
    "wo": "Bücherei Echterdingen",
@@ -8485,49 +8206,6 @@
   },
   {
    "c": "ev",
-   "n": "Bilderbuchkino „Hase Hibiskus und das Weihnachtstier“ in der Stadtbücherei Leonberg",
-   "b": "Umland (Leonberg, Stadtbücherei)",
-   "wo": "Stadtbücherei Leonberg",
-   "ll": [
-    48.798,
-    9.012
-   ],
-   "t": "in",
-   "a": [
-    3,
-    7
-   ],
-   "x": [
-    {
-     "d": "2026-12-16",
-     "h": [
-      15,
-      16
-     ]
-    }
-   ],
-   "hl": "Bilderbuch auf Leinwand anschauen",
-   "cost": "keine Angabe",
-   "k": [
-    "Weihnachtliches Bilderbuchkino mit Hase Hibiskus; Endzeit und Alter nicht angegeben (geschätzt)"
-   ],
-   "chips": [
-    "Bilderbuchkino",
-    "Vorlesen",
-    "Weihnachten"
-   ],
-   "e": "Kurz, drinnen, Bücherei zum Ausleihen",
-   "v": true,
-   "q": "Stadt Leonberg Veranstaltungskalender",
-   "qid": [
-    "leonberg-stadtfeste"
-   ],
-   "neu": "2026-12-15",
-   "best": "2026-12-16",
-   "u": "https://www.leonberg.de/Kultur-Sport-Tourismus/Kultur/Veranstaltungskalender/Bilderbuchkino-Hase-Hibiskus-und-das-Weihnachtstier-.php"
-  },
-  {
-   "c": "ev",
    "n": "Nikolausfeier im Stadtteil- und Familienzentrum TRiO 9a",
    "b": "Ost (Raitelsberg, SFZ TRiO 9a, Abelsbergstraße 9A)",
    "wo": "TRiO 9a",
@@ -8566,7 +8244,9 @@
     "trio-9a-raitelsberg"
    ],
    "neu": "2026-12-16",
-   "best": "2026-12-16"
+   "best": "2026-12-17",
+   "note": "Beginn 15 Uhr laut Veranstalter, Ende nicht genannt",
+   "u_versucht": "2026-12-17"
   },
   {
    "c": "ev",
@@ -9632,10 +9312,6 @@
    ],
    "x": [
     {
-     "d": "2026-12-16",
-     "h": null
-    },
-    {
      "d": "2026-12-18",
      "h": null
     }
@@ -9660,6 +9336,341 @@
    "neu": "2026-12-16",
    "best": "2026-12-16",
    "u": "https://www.instagram.com/p/Dg99fACodT9/"
+  },
+  {
+   "c": "ev",
+   "n": "Schattenwerfer – Schattentheater im FITZ",
+   "b": "Mitte (FITZ, Eberhardstraße 61A)",
+   "wo": "FITZ",
+   "ll": [
+    48.7737,
+    9.1745
+   ],
+   "t": "in",
+   "a": [
+    4,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-09",
+     "h": [
+      15,
+      15.75
+     ]
+    },
+    {
+     "d": "2027-01-10",
+     "h": [
+      14,
+      14.75
+     ]
+    }
+   ],
+   "hl": "Schattenspiel staunend erleben",
+   "cost": "4–8 € (ermäßigt möglich)",
+   "note": "Kollektiv TANGRAM, ausgezeichnet mit dem Fox Award for Innovation in Puppetry; ab 4 J.",
+   "k": [
+    "Schatten machen sich selbständig, vervielfachen sich und spielen mit dem Licht – poetisches Schattentheater ohne viel Sprache"
+   ],
+   "chips": [
+    "Figurentheater",
+    "Schattenspiel",
+    "Theater",
+    "Ferien"
+   ],
+   "e": "Kurz (45 Min.), zentral, gut für Kinder ab 4 am letzten Ferienwochenende",
+   "v": true,
+   "q": "stuttgart.de Veranstaltungskalender; stuttgart-tourist.de",
+   "qid": [
+    "stuttgart-de-veranstaltungskalender",
+    "stuttgart-tourist-de"
+   ],
+   "neu": "2026-12-17",
+   "best": "2026-12-17",
+   "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/schattenwerfer-467721"
+  },
+  {
+   "c": "ev",
+   "n": "Hier tanze ich! Pippi – Mitmach-Tanztheater im Theaterhaus",
+   "b": "Feuerbach (Theaterhaus, Siemensstraße 11)",
+   "wo": "Theaterhaus",
+   "ll": [
+    48.8189,
+    9.1699
+   ],
+   "t": "in",
+   "a": [
+    5,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-06",
+     "h": [
+      16,
+      17
+     ]
+    },
+    {
+     "d": "2027-01-07",
+     "h": [
+      16,
+      17
+     ]
+    },
+    {
+     "d": "2027-01-08",
+     "h": [
+      16,
+      17
+     ]
+    },
+    {
+     "d": "2027-01-09",
+     "h": [
+      16,
+      17
+     ]
+    },
+    {
+     "d": "2027-01-10",
+     "h": [
+      16,
+      17
+     ]
+    }
+   ],
+   "hl": "Mittanzen mit Pippi",
+   "cost": "ab 25,60 € (VVK), ermäßigt 13,50 €",
+   "note": "Beginn jeweils 16 Uhr, Ende geschätzt; Halle T3 laut Ticketportal",
+   "k": [
+    "Tanztheater nach Pippi Langstrumpf von Katja Erdmann-Rajski, mit Kindern (7–12 J.) und Profi-Tänzern entwickelt; Publikum jeden Alters darf mittanzen, keine Vorkenntnisse nötig"
+   ],
+   "chips": [
+    "Tanzen",
+    "Theater",
+    "Mitmachen",
+    "Ferien"
+   ],
+   "e": "Für Erwachsene ausdrücklich mitgedacht – Familien und tanzlustige Eltern dürfen mitmachen",
+   "v": true,
+   "q": "Produktionszentrum Tanz+Performance (Produzent), Ticketportale mvp.de/regioactive",
+   "qid": [
+    "theaterhaus"
+   ],
+   "neu": "2026-12-17",
+   "best": "2026-12-17",
+   "u": "https://www.produktionszentrum.de/calendar/hier-tanze-ich-pippi-oder-das-ulkige-maedchen-mit-den-grossen-schuhen/"
+  },
+  {
+   "c": "ev",
+   "n": "Laternen-Führung durch die Winterlichter im Lapidarium",
+   "b": "Süd (Städtisches Lapidarium, Mörikestraße 24/1)",
+   "wo": "Lapidarium",
+   "ll": [
+    48.7652,
+    9.17
+   ],
+   "t": "out",
+   "a": [
+    4,
+    10
+   ],
+   "x": [
+    {
+     "d": "2026-12-19",
+     "h": [
+      17.5,
+      18.5
+     ]
+    },
+    {
+     "d": "2026-12-26",
+     "h": [
+      17.5,
+      18.5
+     ]
+    },
+    {
+     "d": "2027-01-02",
+     "h": [
+      17.5,
+      18.5
+     ]
+    },
+    {
+     "d": "2027-01-09",
+     "h": [
+      17.5,
+      18.5
+     ]
+    },
+    {
+     "d": "2027-01-16",
+     "h": [
+      17.5,
+      18.5
+     ]
+    }
+   ],
+   "hl": "mit Laterne Skulpturen entdecken",
+   "cost": "5 €, ermäßigt 4 €",
+   "note": "max. 20 Personen, keine Anmeldung, wer zuerst kommt; warme Kleidung und feste Schuhe",
+   "k": [
+    "Geführter Laternengang durch den beleuchteten Skulpturengarten mit Geschichten und Sagen zu den Figuren; eigene Laterne mitbringen oder vor Ort leihen"
+   ],
+   "chips": [
+    "Laternen",
+    "Geschichten",
+    "Lichtinstallation",
+    "Draußen"
+   ],
+   "e": "Stimmungsvoller Abendspaziergang im Lichtgarten, danach Winterlichter bis 20 Uhr frei zugänglich",
+   "v": true,
+   "q": "Städtisches Lapidarium",
+   "qid": [
+    "lapidarium",
+    "stuttgart-de-veranstaltungskalender"
+   ],
+   "neu": "2026-12-17",
+   "best": "2026-12-17",
+   "u": "https://www.lapidarium-stuttgart.de/winterlichter-im-lapidarium/"
+  },
+  {
+   "c": "ev",
+   "n": "Kleine Farm mit Imkerei-Programm auf der Jugendfarm Möhringen-Vaihingen",
+   "b": "Möhringen (Jugendfarm, Balinger Str. 111)",
+   "wo": "Jugendfarm",
+   "ll": [
+    48.7245,
+    9.129
+   ],
+   "t": "out",
+   "a": [
+    1,
+    6
+   ],
+   "x": [
+    {
+     "d": "2026-12-18",
+     "h": [
+      14,
+      18
+     ]
+    }
+   ],
+   "hl": "Tiere versorgen und werkeln",
+   "cost": "kostenlos, Spende erbeten",
+   "note": "nur mit Begleitperson; keine Anmeldung",
+   "k": [
+    "Eltern/Großeltern mit Kindern unter 6 erleben das Farmleben, helfen bei den Tieren und basteln in der Werkstatt, unterstützt von älteren Farmkindern; am 18.12. mit Imkerei-Programm"
+   ],
+   "chips": [
+    "Tiere",
+    "Werkstatt",
+    "Bienen",
+    "Bauernhof"
+   ],
+   "e": "Entspannter Nachmittag auf der Farm, Kinder im eigenen Tempo",
+   "v": true,
+   "q": "Jugendfarm Möhringen-Vaihingen (jufa.de)",
+   "qid": [
+    "jugendfarm-mohringen-vaihingen"
+   ],
+   "neu": "2026-12-17",
+   "best": "2026-12-17",
+   "u": "https://www.jufa.de/termine-2026"
+  },
+  {
+   "c": "ev",
+   "n": "Abschluss des Lebendigen Adventskalenders an der Steigkirche",
+   "b": "Bad Cannstatt (Kirchplatz an der Steigkirche)",
+   "wo": "Steigkirche",
+   "ll": [
+    48.8085,
+    9.2218
+   ],
+   "t": "out",
+   "a": [
+    0,
+    10
+   ],
+   "x": [
+    {
+     "d": "2026-12-23",
+     "h": [
+      18.5,
+      21
+     ]
+    }
+   ],
+   "hl": "Weihnachtslieder singen, Bildergeschichte schauen",
+   "cost": "kostenlos (Verpflegung gegen Bezahlung)",
+   "note": "Ort laut Beschreibung Kirchplatz (Steig); veranstaltet vom Otto-open-Team",
+   "k": [
+    "Stadtteil-Abschluss des Lebendigen Adventskalenders mit Weihnachtsliedern, Bildergeschichte an der Turmwand, Glühwein, Punsch und Maultaschen"
+   ],
+   "chips": [
+    "Singen",
+    "Bildergeschichte",
+    "Advent",
+    "Nachbarschaft"
+   ],
+   "e": "Gemütlicher Nachbarschaftsabend kurz vor Weihnachten",
+   "v": false,
+   "q": "Wir im Hallschlag – Veranstaltungskalender",
+   "qid": [
+    "wir-im-hallschlag"
+   ],
+   "neu": "2026-12-17",
+   "best": "2026-12-17",
+   "u": "https://www.wir-im-hallschlag.de/veranstaltungen/liste/"
+  },
+  {
+   "c": "ev",
+   "n": "Lichterfahrt mit geschmückten Traktoren in Hofen",
+   "b": "Mühlhausen (Hofen, Kelterplatz)",
+   "wo": "Kelterplatz Hofen",
+   "ll": [
+    48.836,
+    9.226
+   ],
+   "t": "out",
+   "a": [
+    0,
+    10
+   ],
+   "x": [
+    {
+     "d": "2026-12-19",
+     "h": [
+      17,
+      21
+     ]
+    }
+   ],
+   "hl": "Leuchttraktoren bestaunen",
+   "cost": "frei, Spenden erwünscht",
+   "note": "Mitfahrplätze für Kinder sind ausgebucht – Zuschauen ist möglich",
+   "k": [
+    "Festlich beleuchtete Traktoren fahren durch Hofen, mit dem Traktormuseum Stuttgart; letzter von drei Terminen"
+   ],
+   "chips": [
+    "Traktoren",
+    "Lichter",
+    "draußen",
+    "Advent"
+   ],
+   "e": "Kostenlos, abends draußen, warm anziehen",
+   "v": true,
+   "q": "Kindheitstraum Deutschland e.V. (Veranstalter), gefunden über rallytakesthetrain.com",
+   "qid": [
+    "kindheitstraum-deutschland-e-v"
+   ],
+   "neu": "2026-12-17",
+   "best": "2026-12-17",
+   "u": "https://kindheitstraum-deutschland.de/events/lichterfahrten-2026"
   }
  ],
  "radar": [
@@ -9674,7 +9685,7 @@
    "n": "Faschings-Kinderpartys in Eltern-Kind-Cafés",
    "b": "Region",
    "wann": "Fasching 2027",
-   "todo": "15.12.: Noch keine Fasching-2027-Termine für Spielzelt Leonberg oder Treffpunkt Pfaffenäcker online – Anfang Jan. Instagram beider prüfen.",
+   "todo": "17.12.: Keine Fasching-2027-Termine bei Spielzelt Leonberg (Start/Mini-Disco-Seite) oder Treffpunkt Pfaffenäcker gefunden – ab Mitte Januar erneut prüfen.",
    "q": "@ciaosarina"
   },
   {
@@ -9688,7 +9699,7 @@
    "n": "Spatzentreff Indoor-Spielplatz Christuskirche Feuerbach",
    "b": "Feuerbach",
    "wann": "in Schulferien (Fasching, Ostern, Herbst)",
-   "todo": "15.12.: efg-feuerbach.de/gruppen/spatzentreff nennt keine Termine 2027/Faschingsferien (Infos nur via WhatsApp-Kanal, spatzentreff@gmx.de); Kalender leer – Mitte Jan. erneut prüfen.",
+   "todo": "17.12.: efg-feuerbach.de Spatzen-Treff-Seite zeigt Hinweis 'Großer Indoorspielplatz für Kindergartenkinder' ohne Datum; Detailseite nicht abrufbar, Kalender leer, Adventsseite ohne Indoorspielplatz – Faschingsferien-Termin 2027 offen, Kontakt spatzentreff@gmx.de.",
    "q": "Gemeinde / Instagram"
   },
   {
@@ -9772,14 +9783,14 @@
    "n": "Mini-Disco im Spielzelt Leonberg",
    "b": "Leonberg",
    "wann": "monatlich freitags",
-   "todo": "15.12.: Kein Dez/Jan-Termin der Mini-Disco im Spielzelt Leonberg online auffindbar (nur Instagram vermutet) – Instagram spielzelt-leonberg prüfen.",
+   "todo": "17.12.: Mini-Disco-Seite ohne Termine (Daten nur über resmio-Buchungslink); Preise: Erw./1–2 J. 10 €, ab 3 J. 16 €. Termin Dez/Jan weiter offen – Instagram @spielwelten_familienzeit prüfen.",
    "q": "@spielwelten_familienzeit"
   },
   {
    "n": "Lilccino Familiencafé Weilimdorf",
    "b": "Weilimdorf",
    "wann": "Eröffnung offen",
-   "todo": "15.12.: Websuche „Lilccino“ ohne jeden Treffer – Eröffnung weiterhin unbelegt; Schreibweise/Instagram prüfen.",
+   "todo": "17.12.: Keinerlei Treffer zu 'Lilccino' (Websuche) – Eröffnung unbestätigt, Schreibweise/Instagram-Handle prüfen.",
    "q": "@lilccino_"
   },
   {
@@ -9814,7 +9825,7 @@
    "n": "Lebendiger Adventskalender: Stallweihnacht Stadtteilbauernhof",
    "b": "Bad Cannstatt",
    "wann": "Sa 19.12.2026, Uhrzeit offen",
-   "todo": "15.12.: Stallweihnacht Stadtteilbauernhof (Sa 19.12.) weder auf stadtteilbauernhof-stuttgart.de (Startseite/Aktuelles) noch in stuttgart.de-Suche „Stallweihnacht“/„Lebendiger Adventskalender“ noch per Websuche belegt – Instagram des Hofs oder Tel. 0711 9079718 prüfen.",
+   "todo": "17.12.: Stallweihnacht 19.12. weder auf stadtteilbauernhof-stuttgart.de (Start/Aktuelles) noch per Websuche gefunden; Instagram nicht abrufbar – Tel. 0711 9079718 oder Instagram manuell prüfen.",
    "q": "Instagram @stadtteilbauernhof (Programm Okt–Dez)"
   },
   {
