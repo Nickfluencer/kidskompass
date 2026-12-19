@@ -1633,7 +1633,8 @@
    "qid": [
     "stuttgart-de-veranstaltungskalender",
     "stadtpalais",
-    "labyrinth-kulturzentrum"
+    "labyrinth-kulturzentrum",
+    "rausmacherin-instagram"
    ],
    "best": "2026-12-19"
   },
@@ -2229,15 +2230,15 @@
   {
    "c": "ev",
    "n": "Fackellauf zum Jahresende auf der Etzelfarm",
-   "b": "Süd (Etzelfarm, Heslach)",
+   "b": "Süd (Etzelfarm, Etzelstraße)",
    "wo": "Etzelfarm",
    "ll": [
-    48.7565,
-    9.1545
+    48.7666,
+    9.1807
    ],
    "t": "out",
    "a": [
-    3,
+    5,
     10
    ],
    "x": [
@@ -2249,29 +2250,29 @@
      ]
     }
    ],
-   "hl": "mit Fackeln durch die Dämmerung",
-   "cost": "keine Angabe",
+   "hl": "Mit Fackeln über die Farm",
+   "cost": "Fackeln gegen Spende",
    "k": [
-    "Die Jugendfarm verabschiedet das Jahr mit einem gemeinsamen Fackellauf.",
-    "Samstag, 19.12., 17 bis 18:30 Uhr."
+    "Gemeinsam mit Fackeln über die Farm ziehen, danach bis 18:30 Uhr am Lagerfeuer"
    ],
    "chips": [
     "Fackellauf",
-    "Jugendfarm",
-    "Draußen",
-    "Jahresabschluss"
+    "Lagerfeuer",
+    "Jugendfarm"
    ],
-   "e": "Stimmungsvoller Jahresausklang auf der Farm",
-   "v": false,
-   "q": "Etzelfarm – Programm & Termine",
+   "e": "Jahresausklang am Lagerfeuer.",
+   "v": true,
+   "q": "Instagram @etzelfarm",
    "qid": [
-    "etzelfarm"
+    "etzelfarm",
+    "etzelfarm-instagram-2",
+    "rausmacherin-instagram"
    ],
-   "u": "https://etzelfarm.de/programm-termine/",
+   "u": "https://www.instagram.com/p/Dg9vL0ChD00/",
    "px": "🧤 Warm anziehen, es ist schon dunkel",
    "neu": "2026-11-24",
-   "best": "2026-12-08",
-   "note": "Steht seit dem 18.12. nicht mehr auf der Website der Etzelfarm – vorher anrufen (0711 6499480)"
+   "best": "2026-12-19",
+   "note": "Für Kinder ab 5 Jahren und ihre Eltern; eigene Fackeln sind erlaubt"
   },
   {
    "c": "ev",
@@ -9336,6 +9337,142 @@
    "u": "https://www.lift-online.de/kinder/fuer-vorschueler/",
    "neu": "2026-12-19",
    "best": "2026-12-19"
+  },
+  {
+   "c": "ev",
+   "n": "Winterfest in der Waldmühle",
+   "b": "Umland (Waiblingen, Waldmühleweg 81/1)",
+   "wo": "Waldmühle Waiblingen",
+   "ll": [
+    48.8395,
+    9.3113
+   ],
+   "t": "out",
+   "a": [
+    1,
+    10
+   ],
+   "x": [
+    {
+     "d": "2026-12-19",
+     "h": [
+      14,
+      18
+     ]
+    }
+   ],
+   "hl": "Alpakas besuchen und basteln",
+   "cost": "kostenlos (Waffeln und Getränke extra)",
+   "k": [
+    "Alpakas, Schafe, Kaninchen und Hühner aus der Nähe erleben, dazu ein Bastelangebot für Kinder drinnen"
+   ],
+   "chips": [
+    "Alpakas",
+    "Basteln",
+    "Waffeln"
+   ],
+   "e": "Waffeln, Punsch und Glühwein auf dem Gelände.",
+   "v": true,
+   "q": "Instagram @waldmuehle_waiblingen",
+   "qid": [
+    "rausmacherin-instagram",
+    "waldmuehle-waiblingen-instagram"
+   ],
+   "neu": "2026-12-19",
+   "best": "2026-12-19",
+   "u": "https://www.instagram.com/p/DgQY7CNuvU7/",
+   "px": "✅ Ohne Anmeldung"
+  },
+  {
+   "c": "ev",
+   "n": "Bergweihnacht im Klettergarten Stetten",
+   "b": "Umland (Kernen-Stetten, Klettergarten)",
+   "wo": "Klettergarten Stetten",
+   "ll": [
+    48.7739,
+    9.3444
+   ],
+   "t": "out",
+   "a": [
+    3,
+    10
+   ],
+   "x": [
+    {
+     "d": "2026-12-19",
+     "h": [
+      16.5,
+      19.5
+     ]
+    }
+   ],
+   "hl": "Mit Fackeln zum Nikolaus",
+   "cost": "Fackel 3 € (passend mitbringen)",
+   "note": "Fackelverkauf ab 16 Uhr, Fackelzug für Kinder 16:30 Uhr, Programm im Klettergarten ab 17:30 Uhr. Treffpunkt des Fackelzugs nicht genannt (2023: Glockenkelter Stetten). Ende geschätzt",
+   "k": [
+    "Fackelzug zum geschmückten Klettergarten, dort Gedichte, Lieder und Posaunenchor; der Nikolaus bringt jedem Kind ein kleines Geschenk"
+   ],
+   "chips": [
+    "Fackelzug",
+    "Nikolaus",
+    "Lieder"
+   ],
+   "e": "Feier mit Posaunenchor mitten im Wald.",
+   "v": true,
+   "q": "Alpenverein Stuttgart (Bezirksgruppe Remstal)",
+   "qid": [
+    "rausmacherin-instagram"
+   ],
+   "neu": "2026-12-19",
+   "best": "2026-12-19",
+   "u": "https://www.alpenverein-stuttgart.de/aktive-gruppen-aktuelles.html",
+   "px": "🥾 Fußweg, nichts für Kinderwagen"
+  },
+  {
+   "c": "ev",
+   "n": "Fackelumzug zur Esslinger Burg",
+   "b": "Umland (Esslingen, Rathausplatz)",
+   "wo": "Rathausplatz Esslingen",
+   "ll": [
+    48.7426,
+    9.3077
+   ],
+   "t": "out",
+   "a": [
+    6,
+    10
+   ],
+   "x": [
+    {
+     "d": "2026-12-20",
+     "h": [
+      20,
+      22
+     ]
+    }
+   ],
+   "hl": "Mit Fackeln zur Burg",
+   "cost": "2 € pro Fackel",
+   "note": "Fackelverkauf ab 20 Uhr an der Bühne auf dem Rathausplatz, Start 20:30 Uhr. Ende geschätzt",
+   "k": [
+    "Fackelzug zur Wintersonnenwende vom Rathausplatz hinauf zur Burg, oben großes Feuer und Feuershow"
+   ],
+   "chips": [
+    "Fackelzug",
+    "Feuershow",
+    "Burg"
+   ],
+   "e": "Lässt sich mit dem Mittelaltermarkt verbinden.",
+   "v": true,
+   "q": "Esslingen Tourismus (esslingen-info.com)",
+   "qid": [
+    "rausmacherin-instagram",
+    "esslingen-villa-merkel-stadtbucherei-markte"
+   ],
+   "neu": "2026-12-19",
+   "best": "2026-12-19",
+   "u": "https://www.esslingen-info.com/veranstaltungen/mittelaltermarkt-weihnachtsmarkt/fackelumzug-zur-burg",
+   "px": "🌙 Beginnt erst um 20 Uhr"
   }
  ],
  "radar": [
@@ -9468,9 +9605,9 @@
   {
    "n": "Etzelfest (Etzelfarm und Kinderhaus Etzel)",
    "b": "Süd (Etzelstraße)",
-   "wann": "jährlich an einem Samstag im Juli (2025: 12.7.)",
-   "todo": "Ab Mai 2027 Termin und Kinderprogramm suchen (stuttgart-tourist.de, Kinderhaus Etzel e.V., etzelfarm). Beim nächsten Instagram-Scan zusätzlich den Instagram-Account der Etzelfarm suchen und als Kandidaten testen (Feste, Aktionen mit Datum).",
-   "q": "stuttgart-tourist.de (Etzelfest 2025), Instagram noch offen"
+   "wann": "Sa 3.7.2027 (laut Jahresübersicht der Etzelfarm)",
+   "todo": "Ab Mai 2027 Uhrzeit und Kinderprogramm suchen (Instagram @etzelfarm, etzelfarm.de, Kinderhaus Etzel e.V.), dann als Termin aufnehmen.",
+   "q": "Instagram @etzelfarm (Jahresübersicht 2027, https://www.instagram.com/p/Dg-BsIjiLUU/)"
   },
   {
    "n": "Kinderturntag SportVg Feuerbach",
@@ -9499,6 +9636,20 @@
    "wann": "Herbst (2026: So 11.10., 14–17 Uhr)",
    "todo": "Im September 2027 prüfen, ob es wieder einen gibt; 2026 mit Elterncafé, Mitmachaktionen und Kindertheater",
    "q": "Instagram @villa_jo"
+  },
+  {
+   "n": "Backtage und Familiengrillen auf der Etzelfarm",
+   "b": "Süd (Etzelstraße)",
+   "wann": "Backtage 14–18 Uhr: 19.1., 18.2., 16.3., 15.4., 4.5., 10.6., 13.7., 7.10., 16.11., 9.12.2027; Familiengrillen 18–19:30 Uhr: 12.3., 9.4., 14.5., 11.6., 9.7., 8.10.2027",
+   "todo": "Ab 4.1.2027 als Termine aufnehmen (Brot und Kuchen aus dem Holzofen, gegen Spende; an Familientagen für alle Altersgruppen); jeweils kurz vorher auf Instagram @etzelfarm bestätigen.",
+   "q": "Instagram @etzelfarm (Jahresübersicht 2027, https://www.instagram.com/p/Dg-BsIjiLUU/?img_index=2)"
+  },
+  {
+   "n": "Feste auf der Etzelfarm 2027",
+   "b": "Süd (Etzelstraße)",
+   "wann": "10.2. Faschingsfest, 14.5. Abenteuerfarmfest auf dem Marktplatz, 15.5. Bolivianisches Fest, 19.6. Bubble Soccer, 30.7. Bogenturnier, 29.10. Halloweenfeier, 22.12. Fackellauf",
+   "todo": "Je ca. 3 Wochen vorher Uhrzeit und Alter suchen (Instagram @etzelfarm, etzelfarm.de), dann als Termin aufnehmen.",
+   "q": "Instagram @etzelfarm (Jahresübersicht 2027, https://www.instagram.com/p/Dg-BsIjiLUU/)"
   }
  ],
  "schema": {
