@@ -8771,6 +8771,121 @@
    "best": "2026-12-21",
    "u": "https://www.lift-online.de/kinder/uebersicht/",
    "v": false
+  },
+  {
+   "c": "ev",
+   "n": "Gedichte für Wichte im FaZ Nord",
+   "b": "Nord (FaZ Nord, Heilbronner Straße)",
+   "wo": "FaZ Nord",
+   "ll": [
+    48.7935,
+    9.1835
+   ],
+   "t": "in",
+   "a": [
+    0,
+    3
+   ],
+   "x": [
+    {
+     "d": "2027-01-14",
+     "h": [
+      10,
+      12
+     ]
+    },
+    {
+     "d": "2027-01-21",
+     "h": [
+      10,
+      12
+     ]
+    },
+    {
+     "d": "2027-01-28",
+     "h": [
+      10,
+      12
+     ]
+    },
+    {
+     "d": "2027-02-04",
+     "h": [
+      10,
+      12
+     ]
+    }
+   ],
+   "hl": "Reime und Lieder singen",
+   "cost": "kostenlos",
+   "k": [
+    "Offener Treff mit Bilderbüchern, kurzen Reimen, Liedern, Fingerspielen und Bewegung für Eltern und Großeltern mit Kindern von 0 bis 3 Jahren",
+    "Immer donnerstags 10–12 Uhr, nicht in den Schulferien"
+   ],
+   "chips": [
+    "Bilderbücher",
+    "Singen",
+    "Kleinkinder",
+    "kostenlos"
+   ],
+   "e": "Ohne Anmeldung, einfach vorbeikommen. Veranstalter: Familienbildung der Stadt mit dem Stadtteil- und Familienzentrum Nord.",
+   "v": true,
+   "q": "stuttgart.de Veranstaltungskalender / FaZ Nord",
+   "qid": [
+    "stuttgart-de-veranstaltungskalender",
+    "faz-nord"
+   ],
+   "neu": "2026-12-21",
+   "best": "2026-12-21",
+   "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/offener-treff-gedichte-fuer-wichte-537105",
+   "note": "Donnerstags 10–12 Uhr außer in den Schulferien; 24.12. steht im Stadtkalender, widerspricht aber „außer in den Schulferien“ – nicht aufgenommen. Hinweis auf die Reihe aus Elternzeitung Luftballon (Dez. 2026, Foto von Nicolas)."
+  },
+  {
+   "c": "ev",
+   "n": "Kinderprogramm im Heimatmuseum Plieningen",
+   "b": "Plieningen (Heimatmuseum, Mönchhof)",
+   "wo": "Heimatmuseum Plieningen",
+   "ll": [
+    48.701,
+    9.216
+   ],
+   "t": "in",
+   "a": [
+    6,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-20",
+     "h": [
+      16,
+      17
+     ]
+    }
+   ],
+   "hl": "Alte Dinge entdecken",
+   "cost": "kostenlos",
+   "k": [
+    "Rund einstündiges Kinderprogramm: im Museum nach fast vergessenen Gegenständen und Geschichten suchen und erfahren, wie Alltag und Arbeit früher waren",
+    "Einmal im Monat, jedes Mal mit anderem Motto"
+   ],
+   "chips": [
+    "Museum",
+    "Geschichten",
+    "Entdecken",
+    "kostenlos"
+   ],
+   "e": "Für Kinder von 6 bis 10 Jahren; Museum in der Zehntscheuer, Mönchhof 7.",
+   "v": true,
+   "q": "StadtPalais – Museum für Stuttgart",
+   "qid": [
+    "stadtpalais",
+    "heimatmuseum-plieningen"
+   ],
+   "neu": "2026-12-21",
+   "best": "2026-12-21",
+   "u": "https://www.stadtpalais-stuttgart.de/veranstaltungen/kinderprogramm-heimatmuseum-plieningen",
+   "px": "✍️ Laut Elternzeitung Luftballon Anmeldung übers StadtPalais"
   }
  ],
  "radar": [
