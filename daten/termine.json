@@ -1174,9 +1174,10 @@
     "jes-junges-ensemble-stuttgart",
     "lift-kinderkalender",
     "raus-mit-uns-de",
-    "raus-mit-uns-wochen-sammelpost-instagram"
+    "raus-mit-uns-wochen-sammelpost-instagram",
+    "jes-instagram"
    ],
-   "best": "2026-12-20"
+   "best": "2026-12-22"
   },
   {
    "c": "ev",
@@ -3273,10 +3274,11 @@
    "hl": "Turbulentes Theater erleben",
    "u": "https://www.jes-stuttgart.de/eintritt-auf-eigene-gefahr/",
    "qid": [
-    "jes-junges-ensemble-stuttgart"
+    "jes-junges-ensemble-stuttgart",
+    "jes-instagram"
    ],
    "neu": "2026-12-05",
-   "best": "2026-12-10"
+   "best": "2026-12-22"
   },
   {
    "c": "ev",
@@ -9359,6 +9361,96 @@
    "neu": "2026-12-22",
    "best": "2026-12-22",
    "u": "https://www.junges-schloss.de/angebote/veranstaltungen/"
+  },
+  {
+   "c": "ev",
+   "n": "Sonnenwendfeuer auf der Jugendfarm Birkach",
+   "b": "Birkach (Jugendfarm Birkach, Aulendorfer Straße 50)",
+   "wo": "Jugendfarm Birkach",
+   "ll": [
+    48.7285,
+    9.2017
+   ],
+   "t": "out",
+   "a": [
+    3,
+    12
+   ],
+   "x": [
+    {
+     "d": "2026-12-22",
+     "h": [
+      17,
+      18.5
+     ]
+    }
+   ],
+   "hl": "Am Sonnenwendfeuer sitzen",
+   "cost": "keine Angabe",
+   "k": [
+    "Besinnliches Beisammensein am Feuer auf der Jugendfarm"
+   ],
+   "chips": [
+    "Feuer",
+    "Jugendfarm",
+    "Winter"
+   ],
+   "e": "Gemütlicher Ausklang am Feuer; warm anziehen.",
+   "v": true,
+   "q": "Instagram @jugendfarm_birkach",
+   "qid": [
+    "jugendfarm-birkach-instagram"
+   ],
+   "neu": "2026-12-22",
+   "best": "2026-12-22",
+   "u": "https://www.instagram.com/p/DgVjCMzlbPY/",
+   "px": "🧤 Draußen am Feuer, warm anziehen"
+  },
+  {
+   "c": "ev",
+   "n": "Weihnachtsbrunch im SFZ „Die Heidelbeere“ Obertürkheim",
+   "b": "Obertürkheim (Stadtteil- und Familienzentrum „Die Heidelbeere“, Heidelbeerstraße 5)",
+   "wo": "Die Heidelbeere",
+   "ll": [
+    48.7643,
+    9.2689
+   ],
+   "t": "in",
+   "a": [
+    0,
+    10
+   ],
+   "x": [
+    {
+     "d": "2026-12-24",
+     "h": [
+      11,
+      13
+     ]
+    }
+   ],
+   "hl": "Zusammen Weihnachten frühstücken",
+   "cost": "Spende, Richtwert 5 €, ermäßigt 2,50 €",
+   "note": "Beginn ab 11 Uhr, Ende nicht angegeben.",
+   "k": [
+    "Buffet für alle Menschen im Stadtteil, ob jung oder alt",
+    "Spontane Gäste sind auch ohne Anmeldung willkommen"
+   ],
+   "chips": [
+    "Brunch",
+    "Weihnachten",
+    "Gemeinschaft"
+   ],
+   "e": "Gemütlicher Heiligabend-Vormittag mit Buffet, das Kochen fällt aus.",
+   "v": true,
+   "q": "Instagram @sfz.heidelbeere",
+   "qid": [
+    "sfz-oberturkheim-instagram"
+   ],
+   "neu": "2026-12-22",
+   "best": "2026-12-22",
+   "u": "https://www.instagram.com/p/DgrsWmUi0hC/",
+   "px": "🍽️ Auch ohne Anmeldung möglich"
   }
  ],
  "radar": [
@@ -9571,6 +9663,34 @@
    "wann": "2026: Sa 25.7., 11–16 Uhr, Löwen-Markt; ob 2027 wieder, offen",
    "todo": "Ab Juni 2027 Termin suchen",
    "q": "Instagram @jugendfeuerwehr_weilimdorf"
+  },
+  {
+   "n": "Offen für alle im Kinder- und Jugendhaus B10",
+   "b": "Wangen",
+   "wann": "sonntags 12–17 Uhr, etwa alle zwei Monate (2026: 18.10., 13.12.)",
+   "todo": "Ab Januar nächsten Sonntag suchen (Elterncafé, Basteltisch, Kleinkind-Spielbereich)",
+   "q": "Instagram @jugendhausb10wangen"
+  },
+  {
+   "n": "Wintersonnwendfeuer Jugendfarm Möhringen",
+   "b": "Möhringen",
+   "wann": "jährlich um den 21.12. (2026: Mo 21.12., ab 17 Uhr)",
+   "todo": "Anfang Dezember 2027 Termin suchen",
+   "q": "Instagram @jufa.de"
+  },
+  {
+   "n": "Familienkonzert „Kekse & Kakao“ im Club Zentral",
+   "b": "Mitte",
+   "wann": "Sa 15.5.2027, 15 Uhr",
+   "todo": "Im April Preis und Altersangabe prüfen, dann als Termin eintragen",
+   "q": "Instagram @stjg_jugendhaus / @dasmitte"
+  },
+  {
+   "n": "Imaginale 2027 – Figurentheaterfestival",
+   "b": "Mitte",
+   "wann": "21.–31.1.2027",
+   "todo": "Kinderstücke im Programm heraussuchen und eintragen",
+   "q": "Instagram @fitz.stuttgart"
   }
  ],
  "schema": {
