@@ -1307,6 +1307,13 @@
       14.5,
       16.5
      ]
+    },
+    {
+     "d": "2027-01-12",
+     "h": [
+      14.5,
+      16.5
+     ]
     }
    ],
    "hl": "Schätze basteln",
@@ -1325,7 +1332,8 @@
    "u": "https://www.junges-schloss.de/angebote/veranstaltungen/",
    "qid": [
     "landesmuseum-junges-schloss",
-    "lift-kinderkalender"
+    "lift-kinderkalender",
+    "junges-schloss-instagram"
    ],
    "best": "2026-12-22"
   },
@@ -3174,12 +3182,13 @@
    "q": "tredeschin.de",
    "qid": [
     "theater-tredeschin",
-    "lift-kinderkalender"
+    "lift-kinderkalender",
+    "wir-im-hallschlag"
    ],
    "u": "https://tredeschin.de/stucke/koenig-drosselbart",
    "px": "📅 Vorab reservieren",
    "neu": "2026-12-04",
-   "best": "2026-12-19"
+   "best": "2026-12-22"
   },
   {
    "c": "ev",
@@ -6256,7 +6265,7 @@
     "mobifant-neckar-bad-cannstatt-fahrplan-instagram"
    ],
    "neu": "2026-12-16",
-   "best": "2026-12-16",
+   "best": "2026-12-22",
    "u": "https://www.instagram.com/p/Dgr0fpml8X5/",
    "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
   },
@@ -6301,7 +6310,7 @@
     "mobifant-neckar-bad-cannstatt-fahrplan-instagram"
    ],
    "neu": "2026-12-16",
-   "best": "2026-12-16",
+   "best": "2026-12-22",
    "u": "https://www.instagram.com/p/Dgr0fpml8X5/",
    "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
   },
@@ -6346,7 +6355,7 @@
     "mobifant-neckar-bad-cannstatt-fahrplan-instagram"
    ],
    "neu": "2026-12-16",
-   "best": "2026-12-16",
+   "best": "2026-12-22",
    "u": "https://www.instagram.com/p/Dgr0fpml8X5/",
    "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
   },
@@ -6391,7 +6400,7 @@
     "mobifant-neckar-bad-cannstatt-fahrplan-instagram"
    ],
    "neu": "2026-12-16",
-   "best": "2026-12-16",
+   "best": "2026-12-22",
    "u": "https://www.instagram.com/p/Dgr0fpml8X5/",
    "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
   },
@@ -6436,7 +6445,7 @@
     "mobifant-neckar-bad-cannstatt-fahrplan-instagram"
    ],
    "neu": "2026-12-16",
-   "best": "2026-12-16",
+   "best": "2026-12-22",
    "u": "https://www.instagram.com/p/Dgr0fpml8X5/",
    "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
   },
@@ -6481,7 +6490,7 @@
     "mobifant-neckar-bad-cannstatt-fahrplan-instagram"
    ],
    "neu": "2026-12-16",
-   "best": "2026-12-16",
+   "best": "2026-12-22",
    "u": "https://www.instagram.com/p/Dgr0fpml8X5/",
    "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
   },
@@ -6526,7 +6535,7 @@
     "mobifant-neckar-bad-cannstatt-fahrplan-instagram"
    ],
    "neu": "2026-12-16",
-   "best": "2026-12-16",
+   "best": "2026-12-22",
    "u": "https://www.instagram.com/p/Dgr0fpml8X5/",
    "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
   },
@@ -6571,7 +6580,7 @@
     "mobifant-neckar-bad-cannstatt-fahrplan-instagram"
    ],
    "neu": "2026-12-16",
-   "best": "2026-12-16",
+   "best": "2026-12-22",
    "u": "https://www.instagram.com/p/Dgr0fpml8X5/",
    "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
   },
@@ -6616,7 +6625,7 @@
     "mobifant-nord-fahrplan-instagram"
    ],
    "neu": "2026-12-16",
-   "best": "2026-12-16",
+   "best": "2026-12-22",
    "u": "https://www.instagram.com/p/DgrwLdEiI0b/",
    "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
   },
@@ -6661,7 +6670,7 @@
     "mobifant-nord-fahrplan-instagram"
    ],
    "neu": "2026-12-16",
-   "best": "2026-12-16",
+   "best": "2026-12-22",
    "u": "https://www.instagram.com/p/DgrwLdEiI0b/",
    "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
   },
@@ -6706,7 +6715,7 @@
     "mobifant-nord-fahrplan-instagram"
    ],
    "neu": "2026-12-16",
-   "best": "2026-12-16",
+   "best": "2026-12-22",
    "u": "https://www.instagram.com/p/DgrwLdEiI0b/",
    "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
   },
@@ -6751,7 +6760,7 @@
     "mobifant-nord-fahrplan-instagram"
    ],
    "neu": "2026-12-16",
-   "best": "2026-12-16",
+   "best": "2026-12-22",
    "u": "https://www.instagram.com/p/DgrwLdEiI0b/",
    "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
   },
@@ -6796,7 +6805,7 @@
     "mobifant-nord-fahrplan-instagram"
    ],
    "neu": "2026-12-16",
-   "best": "2026-12-16",
+   "best": "2026-12-22",
    "u": "https://www.instagram.com/p/DgrwLdEiI0b/",
    "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
   },
@@ -6841,7 +6850,7 @@
     "mobifant-nord-fahrplan-instagram"
    ],
    "neu": "2026-12-16",
-   "best": "2026-12-16",
+   "best": "2026-12-22",
    "u": "https://www.instagram.com/p/DgrwLdEiI0b/",
    "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
   },
@@ -6886,7 +6895,7 @@
     "mobifant-nord-fahrplan-instagram"
    ],
    "neu": "2026-12-16",
-   "best": "2026-12-16",
+   "best": "2026-12-22",
    "u": "https://www.instagram.com/p/DgrwLdEiI0b/",
    "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
   },
@@ -6932,7 +6941,7 @@
     "mobifant-nord-fahrplan-instagram"
    ],
    "neu": "2026-12-16",
-   "best": "2026-12-16",
+   "best": "2026-12-22",
    "u": "https://www.instagram.com/p/DgrwLdEiI0b/"
   },
   {
@@ -8045,7 +8054,8 @@
    "qid": [
     "ev-kirche-feuerbach",
     "kirchengemeinden-mit-familienformaten",
-    "feuerbach-de"
+    "feuerbach-de",
+    "ev-kirche-feuerbach-instagram"
    ],
    "q": "Ev. Kirchengemeinde Feuerbach",
    "u": "https://www.evangelische-kirche-feuerbach.de/"
@@ -8092,7 +8102,8 @@
    "qid": [
     "ev-kirche-feuerbach",
     "kirchengemeinden-mit-familienformaten",
-    "feuerbach-de"
+    "feuerbach-de",
+    "ev-kirche-feuerbach-instagram"
    ],
    "q": "Ev. Kirchengemeinde Feuerbach",
    "u": "https://www.evangelische-kirche-feuerbach.de/"
@@ -8731,9 +8742,10 @@
    "v": true,
    "q": "sfz-pfaffenaecker.de",
    "qid": [
-    "treffpunkt-pfaffenacker"
+    "treffpunkt-pfaffenacker",
+    "treffpunkt-pfaffenacker-instagram"
    ],
-   "note": "Laut Website 23.12.2026–08.01.2027, Mo–Fr 10–14 Uhr; ob an den Feiertagen (24./25.12., 31.12./1.1., 6.1.) geöffnet ist, ist unklar – vorher nachfragen.",
+   "note": "23.12.2026–08.01.2027 Mo–Fr 10–14 Uhr; geschlossen 24.–26.12., 31.12., 1.1. und 6.1. (laut Instagram). Indoorspielplatz im Obergeschoss.",
    "u": "https://www.sfz-pfaffenaecker.de/index.php?view=article&id=337:veranstaltung-drei-ein-zweizeiliger-veranstaltungstitel&catid=8",
    "neu": "2026-12-22",
    "best": "2026-12-22",
@@ -8763,7 +8775,21 @@
      14
     ]
    },
-   "px": "📞 An Feiertagen vorher nachfragen"
+   "px": "🚫 Zu am 24.–26.12., 31.12., 1.1. und 6.1.",
+   "skip": [
+    [
+     "2026-12-24",
+     "2026-12-26"
+    ],
+    [
+     "2026-12-31",
+     "2027-01-01"
+    ],
+    [
+     "2027-01-06",
+     "2027-01-06"
+    ]
+   ]
   },
   {
    "c": "ev",
@@ -9113,6 +9139,226 @@
    "best": "2026-12-22",
    "u": "https://www.bv-muehlhausen.de/veranstaltungen/",
    "note": "Alter geschätzt (frühere VHS-Kinderkurse dort 5–8 J.); Ende unbekannt; nicht bei stuttgart.de gefunden (Abruf + 1 WebSearch); Ende geschätzt"
+  },
+  {
+   "c": "ev",
+   "n": "Bratapfel und Popcorn am Feuer auf dem Abenteuerspielplatz Hofen",
+   "b": "Mühlhausen (Hofen, Abenteuerspielplatz Neu-Stein-Hofen, Hartwaldstraße 150)",
+   "wo": "ABI Hofen",
+   "ll": [
+    48.8367,
+    9.2332
+   ],
+   "t": "out",
+   "a": [
+    3,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-04",
+     "h": [
+      10.5,
+      17
+     ]
+    }
+   ],
+   "hl": "Bratapfel und Popcorn machen",
+   "cost": "kostenlos",
+   "k": [
+    "Winterferien auf dem ABI: Bratäpfel und Popcorn am Feuer, dazu Spielgelände und Tiere"
+   ],
+   "chips": [
+    "Feuer",
+    "Popcorn",
+    "Tiere",
+    "Spielplatz"
+   ],
+   "e": "Kinder unter 6 Jahren kommen mit einem Erwachsenen; Mittagessen nur mit Anmeldung über die Website.",
+   "v": true,
+   "q": "Instagram @abi_hofen",
+   "qid": [
+    "abenteuerspielplatz-hofen-instagram"
+   ],
+   "neu": "2026-12-22",
+   "best": "2026-12-22",
+   "u": "https://www.instagram.com/p/Dguc-K5DQoY/",
+   "note": "Uhrzeit = Ferienöffnung 10:30–17 Uhr laut Website"
+  },
+  {
+   "c": "ev",
+   "n": "Bogenschießen auf dem Abenteuerspielplatz Hofen",
+   "b": "Mühlhausen (Hofen, Abenteuerspielplatz Neu-Stein-Hofen, Hartwaldstraße 150)",
+   "wo": "ABI Hofen",
+   "ll": [
+    48.8367,
+    9.2332
+   ],
+   "t": "out",
+   "a": [
+    6,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-05",
+     "h": [
+      10.5,
+      17
+     ]
+    }
+   ],
+   "hl": "mit Pfeil und Bogen schießen",
+   "cost": "kostenlos",
+   "k": [
+    "Winterferien auf dem ABI: Bogenschießen, dazu Spielgelände und Tiere"
+   ],
+   "chips": [
+    "Bogenschießen",
+    "Tiere",
+    "Spielplatz"
+   ],
+   "e": "Kinder unter 6 Jahren kommen mit einem Erwachsenen; Mittagessen nur mit Anmeldung über die Website.",
+   "v": true,
+   "q": "Instagram @abi_hofen",
+   "qid": [
+    "abenteuerspielplatz-hofen-instagram"
+   ],
+   "neu": "2026-12-22",
+   "best": "2026-12-22",
+   "u": "https://www.instagram.com/p/Dguc-K5DQoY/",
+   "note": "Uhrzeit = Ferienöffnung 10:30–17 Uhr laut Website; Mindestalter fürs Bogenschießen nicht genannt"
+  },
+  {
+   "c": "ev",
+   "n": "Holzwerkstatt auf dem Abenteuerspielplatz Hofen",
+   "b": "Mühlhausen (Hofen, Abenteuerspielplatz Neu-Stein-Hofen, Hartwaldstraße 150)",
+   "wo": "ABI Hofen",
+   "ll": [
+    48.8367,
+    9.2332
+   ],
+   "t": "out",
+   "a": [
+    6,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-07",
+     "h": [
+      10.5,
+      17
+     ]
+    }
+   ],
+   "hl": "mit Holz werken",
+   "cost": "kostenlos",
+   "k": [
+    "Winterferien auf dem ABI: Holzwerkstatt, dazu Spielgelände und Tiere"
+   ],
+   "chips": [
+    "Werken",
+    "Holz",
+    "Tiere",
+    "Spielplatz"
+   ],
+   "e": "Kinder unter 6 Jahren kommen mit einem Erwachsenen; Mittagessen nur mit Anmeldung über die Website.",
+   "v": true,
+   "q": "Instagram @abi_hofen",
+   "qid": [
+    "abenteuerspielplatz-hofen-instagram"
+   ],
+   "neu": "2026-12-22",
+   "best": "2026-12-22",
+   "u": "https://www.instagram.com/p/Dguc-K5DQoY/",
+   "note": "Uhrzeit = Ferienöffnung 10:30–17 Uhr laut Website"
+  },
+  {
+   "c": "ev",
+   "n": "Ausflug zum Eislaufen mit dem Abenteuerspielplatz Hofen",
+   "b": "Mühlhausen (Hofen, Abenteuerspielplatz Neu-Stein-Hofen, Hartwaldstraße 150)",
+   "wo": "ABI Hofen",
+   "ll": [
+    48.8367,
+    9.2332
+   ],
+   "t": "out",
+   "a": [
+    6,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-08",
+     "h": null
+    }
+   ],
+   "hl": "gemeinsam Eislaufen gehen",
+   "cost": "keine Angabe",
+   "k": [
+    "Winterferien auf dem ABI: Ausflug zum Eislaufen mit dem Team"
+   ],
+   "chips": [
+    "Eislaufen",
+    "Ausflug",
+    "Ferien"
+   ],
+   "e": "Betreuter Ausflug für Kinder ab 6 Jahren; vorher vor Ort anmelden.",
+   "v": true,
+   "q": "Instagram @abi_hofen",
+   "qid": [
+    "abenteuerspielplatz-hofen-instagram"
+   ],
+   "neu": "2026-12-22",
+   "best": "2026-12-22",
+   "u": "https://www.instagram.com/p/Dguc-K5DQoY/",
+   "note": "Nur mit Anmeldung vor Ort; Uhrzeit, Eisbahn und Kosten nicht genannt",
+   "px": "📝 Vorher vor Ort anmelden"
+  },
+  {
+   "c": "ev",
+   "n": "Schatzgeschichten im Kindermuseum Junges Schloss",
+   "b": "Mitte (Schillerplatz)",
+   "wo": "Junges Schloss",
+   "ll": [
+    48.7771,
+    9.179
+   ],
+   "t": "in",
+   "a": [
+    4,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-07",
+     "h": [
+      15.5,
+      16
+     ]
+    }
+   ],
+   "hl": "Schatzgeschichten hören",
+   "cost": "im Eintritt (Kinder 5,50 €, Erw. 7,50 €)",
+   "k": [
+    "Vorlese-Aktion in der Mitmachausstellung SCHÄTZE, ohne Anmeldung"
+   ],
+   "chips": [
+    "Vorlesen",
+    "Museum",
+    "Geschichten"
+   ],
+   "e": "Jeden Donnerstag am Nachmittag; in den Ferien Tickets früh online buchen.",
+   "v": true,
+   "q": "Junges Schloss (Website und Instagram @jungesschloss)",
+   "qid": [
+    "junges-schloss-instagram",
+    "landesmuseum-junges-schloss"
+   ],
+   "neu": "2026-12-22",
+   "best": "2026-12-22",
+   "u": "https://www.junges-schloss.de/angebote/veranstaltungen/"
   }
  ],
  "radar": [
@@ -9297,6 +9543,13 @@
    "wann": "23.1. (Wobachspatzen, Wangen), 24.1. (Blau-Weiss), 6.2. (Zigeunerinsel), 7.2. (Stuttgarter Rössle, KG Rosenmontag) 2027",
    "todo": "22.12.: Wobachspatzen 23.1. neu im LWK-Kalender; Detailseiten der fünf Stuttgarter Vereine in den Abruf aufgenommen. Ab Anfang Januar Ort und Uhrzeit je Verein suchen (lwkstuttgart.de/termine), dann als Termin aufnehmen; Kursaal 31.1. und Obertürkheim 7.2. stehen schon als Termin, dort Uhrzeit ergänzen",
    "q": "lwkstuttgart.de"
+  },
+  {
+   "n": "Januarprogramm Abenteuerspielplatz Hofen",
+   "b": "Mühlhausen (Hofen, Hartwaldstraße 150)",
+   "wann": "15.1.2027 Punsch und Stockbrot am Lagerfeuer, 16.1.2027 Ponyspaziergang",
+   "todo": "Ab 26.12.2026 als Termine aufnehmen (regulär Fr 13–18 Uhr, Sa 11–17 Uhr laut Website; Uhrzeit der Aktionen nicht genannt).",
+   "q": "Instagram @abi_hofen (https://www.instagram.com/p/Dguc-K5DQoY/?img_index=3)"
   }
  ],
  "schema": {
