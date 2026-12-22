@@ -256,7 +256,8 @@
    "qid": [
     "minihelden-stuttgart-sammelposts-instagram",
     "felunas-welt-steinheim-instagram"
-   ]
+   ],
+   "best": "2026-12-22"
   },
   {
    "c": "ev",
@@ -2338,7 +2339,8 @@
    "v": true,
    "q": "tripsdrill.de",
    "qid": [
-    "rausmacherin-instagram"
+    "rausmacherin-instagram",
+    "hej-levi-instagram"
    ],
    "neu": "2026-11-28",
    "best": "2026-12-22",
@@ -5339,7 +5341,8 @@
    "q": "stuttgart.de Veranstaltungskalender",
    "qid": [
     "stuttgart-de-veranstaltungskalender",
-    "kath-kirche-stuttgart-ost"
+    "kath-kirche-stuttgart-ost",
+    "kath-gesamtkirchengemeinde-stuttgart-neckar-instagram"
    ],
    "neu": "2026-12-15",
    "best": "2026-12-22",
@@ -5471,10 +5474,11 @@
    "q": "stuttgart.de Veranstaltungskalender",
    "qid": [
     "stuttgart-de-veranstaltungskalender",
-    "kath-kirche-stuttgart-ost"
+    "kath-kirche-stuttgart-ost",
+    "kath-gesamtkirchengemeinde-stuttgart-neckar-instagram"
    ],
    "neu": "2026-12-15",
-   "best": "2026-12-20",
+   "best": "2026-12-22",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/oekumenischer-familiengottesdienst-mit-krippenspiel-im-burgholzhof-536237"
   },
   {
@@ -5523,7 +5527,8 @@
    "q": "stuttgart.de Veranstaltungskalender",
    "qid": [
     "stuttgart-de-veranstaltungskalender",
-    "kath-kirche-stuttgart-ost"
+    "kath-kirche-stuttgart-ost",
+    "kath-gesamtkirchengemeinde-stuttgart-neckar-instagram"
    ],
    "neu": "2026-12-15",
    "best": "2026-12-22",
@@ -9445,12 +9450,199 @@
    "v": true,
    "q": "Instagram @sfz.heidelbeere",
    "qid": [
-    "sfz-oberturkheim-instagram"
+    "sfz-oberturkheim-instagram",
+    "sfz-oberturkheim"
    ],
    "neu": "2026-12-22",
    "best": "2026-12-22",
    "u": "https://www.instagram.com/p/DgrsWmUi0hC/",
    "px": "🍽️ Auch ohne Anmeldung möglich"
+  },
+  {
+   "c": "ev",
+   "v": true,
+   "neu": "2026-12-22",
+   "best": "2026-12-22",
+   "n": "Drei-Königstreff im Tierpark Göppingen",
+   "b": "Umland (Göppingen, Tierpark, Lorcher Straße 99)",
+   "wo": "Tierpark Göppingen",
+   "ll": [
+    48.7147,
+    9.649
+   ],
+   "t": "out",
+   "a": [
+    1,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-06",
+     "h": null
+    }
+   ],
+   "hl": "Tiere bei der Tierschau erleben",
+   "cost": "Eintritt: Kinder 3–18 J. 4 €, Erwachsene 7,50 €",
+   "note": "Uhrzeit des Programms noch nicht angegeben; der Tierpark hat sonst 10–17 Uhr geöffnet. Nur Barzahlung.",
+   "k": [
+    "Kinderprogramm und Tierschau am Dreikönigstag"
+   ],
+   "chips": [
+    "Tiere",
+    "Kinderprogramm",
+    "Feiertag"
+   ],
+   "e": "Feiertagsausflug in einen kleinen, überschaubaren Tierpark.",
+   "q": "Instagram @tierpark_goeppingen",
+   "qid": [
+    "tierpark-goppingen-instagram"
+   ],
+   "u": "https://www.instagram.com/p/DhCl98zMSSX/",
+   "px": "💶 Nur Barzahlung",
+   "auto": true
+  },
+  {
+   "c": "ev",
+   "v": true,
+   "neu": "2026-12-22",
+   "best": "2026-12-22",
+   "n": "Winterwald-Abenteuer in Allmersbach im Tal",
+   "b": "Umland (Allmersbach im Tal, Heutensbach, Spielplatz beim Schützenhaus)",
+   "wo": "Heutensbach",
+   "ll": [
+    48.9018,
+    9.49
+   ],
+   "t": "out",
+   "a": [
+    4,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-03",
+     "h": [
+      10,
+      13
+     ]
+    }
+   ],
+   "hl": "Tierspuren im Winterwald suchen",
+   "cost": "5 €, Kinder bis 12 Jahre kostenlos",
+   "note": "Anmeldung bis 30.12. beim Naturparkführer Walter Hieber; Dauer ca. 3 Stunden, Alter nicht angegeben.",
+   "k": [
+    "Spiele, Aktionen und Geschichten auf einer Wanderung durch den Winterwald",
+    "Zum Abschluss Würstle am Feuer grillen"
+   ],
+   "chips": [
+    "Wald",
+    "Tierspuren",
+    "Spiele",
+    "Lagerfeuer"
+   ],
+   "e": "Auch für Unsportliche; Getränke und Grillgut selbst mitbringen.",
+   "q": "Instagram @naturparksfw / naturpark-sfw.de",
+   "qid": [
+    "naturpark-sfw-instagram"
+   ],
+   "u": "https://www.naturpark-sfw.de/aktuelles/veranstaltungskalender",
+   "px": "📝 Anmeldung bis 30.12.",
+   "auto": true
+  },
+  {
+   "c": "ev",
+   "v": true,
+   "neu": "2026-12-22",
+   "best": "2026-12-22",
+   "n": "Winterzauber – und was machen die Tiere? in Weissach im Tal",
+   "b": "Umland (Weissach im Tal, Parkplatz bei Bruch, K 1908 Richtung Lutzenberg)",
+   "wo": "Weissach im Tal",
+   "ll": [
+    48.9212,
+    9.5201
+   ],
+   "t": "out",
+   "a": [
+    5,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-06",
+     "h": [
+      14,
+      17
+     ]
+    }
+   ],
+   "hl": "Tiere im Winter entdecken",
+   "cost": "15 €, Kinder bis 14 Jahre 8 €",
+   "note": "Anmeldung bis 5.1. bei Naturparkführerin Andrea Schad; Dauer ca. 3 Stunden, Alter nicht angegeben.",
+   "k": [
+    "Winterwanderung mit Geschichten, Liedern und Gedichten",
+    "Zum Abschluss Stockbrot und heißer Umtrunk"
+   ],
+   "chips": [
+    "Wald",
+    "Tiere",
+    "Stockbrot",
+    "Geschichten"
+   ],
+   "e": "Rundweg an der frischen Luft mit Snacks und heißem Getränk.",
+   "q": "Instagram @naturparksfw / naturpark-sfw.de",
+   "qid": [
+    "naturpark-sfw-instagram"
+   ],
+   "u": "https://www.instagram.com/p/DhOLcgzhUC1/",
+   "px": "📝 Anmeldung bis 5.1.",
+   "auto": true
+  },
+  {
+   "c": "ev",
+   "v": true,
+   "neu": "2026-12-22",
+   "best": "2026-12-22",
+   "n": "Alpaka-Ferientag in der Waldmühle Waiblingen",
+   "b": "Umland (Waiblingen, Waldmühleweg 81/1)",
+   "wo": "Waldmühle Waiblingen",
+   "ll": [
+    48.8397,
+    9.3112
+   ],
+   "t": "out",
+   "a": [
+    6,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-07",
+     "h": [
+      10,
+      15
+     ]
+    }
+   ],
+   "hl": "Mit Alpakas wandern",
+   "cost": "59 € pro Kind inkl. Verpflegung",
+   "note": "Nur 10 Plätze, Anmeldung über die Website; Kinder ohne Eltern.",
+   "k": [
+    "Alpakawanderung, Tierkontakt und Filzen",
+    "Für Kinder ab 6 Jahren"
+   ],
+   "chips": [
+    "Alpakas",
+    "Tiere",
+    "Filzen",
+    "Ferien"
+   ],
+   "e": "Betreuter Ferientag, während ihr frei habt.",
+   "q": "Instagram @waldmuehle_waiblingen",
+   "qid": [
+    "waldmuehle-waiblingen-instagram"
+   ],
+   "u": "https://www.instagram.com/p/DglTPcwNlEO/",
+   "px": "📝 Nur 10 Plätze, vorher anmelden"
   }
  ],
  "radar": [
@@ -9691,6 +9883,20 @@
    "wann": "21.–31.1.2027",
    "todo": "Kinderstücke im Programm heraussuchen und eintragen",
    "q": "Instagram @fitz.stuttgart"
+  },
+  {
+   "n": "Tag der offenen Tür beim THW Stuttgart",
+   "b": "stadtweit",
+   "wann": "2026: So 20.9., 11–17 Uhr; ob 2027 wieder, offen",
+   "todo": "Ab Juli 2027 Termin suchen",
+   "q": "Instagram @thw_ov_stuttgart"
+  },
+  {
+   "n": "Tag der offenen Tür und Magazinfest der Feuerwehr Botnang",
+   "b": "Botnang",
+   "wann": "jährlich im September (2026: Sa 26.9., ab 11 Uhr)",
+   "todo": "Ab August 2027 Termin suchen (Feuerwehr-Spielstraße, Rundfahrten)",
+   "q": "Instagram @feuerwehr_botnang"
   }
  ],
  "schema": {
