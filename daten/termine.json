@@ -1,80 +1,8 @@
 {
- "updated": "2026-12-23T05:47",
+ "updated": "2026-12-24T05:47",
  "fenster_tage": 7,
  "hinweis": "events: werden auf der Seite angezeigt (Datum in x oder Zeitraum in d). radar: wiederkehrende/angekündigte Termine ohne bestätigtes Datum – werden nicht angezeigt, sondern vom täglichen Update geprüft und bei Bestätigung nach events verschoben.",
  "events": [
-  {
-   "c": "ev",
-   "n": "Kinder-Märchenland auf dem Weihnachtsmarkt",
-   "b": "Mitte (Schlossplatz)",
-   "wo": "Schlossplatz",
-   "ll": [
-    48.7784,
-    9.18
-   ],
-   "t": "out",
-   "a": [
-    1,
-    8
-   ],
-   "d": [
-    "2026-11-25",
-    "2026-12-23"
-   ],
-   "o": {
-    "0": [
-     11,
-     21
-    ],
-    "1": [
-     11,
-     21
-    ],
-    "2": [
-     11,
-     21
-    ],
-    "3": [
-     11,
-     21
-    ],
-    "4": [
-     11,
-     21
-    ],
-    "5": [
-     11,
-     22
-    ],
-    "6": [
-     11,
-     22
-    ]
-   },
-   "cost": "Fahrgeschäfte kosten",
-   "k": [
-    "Mini-Zug durch eine Miniaturlandschaft, Mini-Riesenrad, nostalgisches Kinderkarussell, Lebkuchenherzen verzieren"
-   ],
-   "e": "Glühwein und Weihnachtsmarkt rundherum.",
-   "v": true,
-   "q": "stuttgarter-weihnachtsmarkt.de",
-   "chips": [
-    "Karussell fahren",
-    "Mini-Zug fahren",
-    "Mini-Riesenrad",
-    "Lebkuchen verzieren"
-   ],
-   "hl": "Karussell und Mini-Zug fahren",
-   "u": "https://www.stuttgarter-weihnachtsmarkt.de/de/fuer-kinder/kinder-maerchenland",
-   "note": "Zeiten = Marktzeiten (So–Do 11–21, Fr/Sa 11–22 Uhr), eigene Märchenland-Zeiten nicht angegeben; Eröffnungstag 25.11. erst ab 17 Uhr",
-   "qid": [
-    "stuttgart-de-veranstaltungskalender",
-    "stuttgart-tourist-de",
-    "stuttgarter-zeitung-familie",
-    "freizeitmonster-de"
-   ],
-   "best": "2026-12-23"
-  },
   {
    "c": "ev",
    "n": "Winterspielplatz im Haus der Familie",
@@ -127,65 +55,6 @@
      "2027-01-09"
     ]
    ]
-  },
-  {
-   "c": "ev",
-   "n": "Weihnachts-Erlebnisdorf bei Pflanzen-Kölle",
-   "b": "Zuffenhausen",
-   "wo": "Pflanzen-Kölle",
-   "ll": [
-    48.83,
-    9.154
-   ],
-   "t": "in",
-   "a": [
-    1,
-    8
-   ],
-   "d": [
-    "2026-11-05",
-    "2026-12-23"
-   ],
-   "o": {
-    "2": [
-     14,
-     19
-    ],
-    "3": [
-     14,
-     19
-    ],
-    "4": [
-     14,
-     19
-    ],
-    "5": [
-     14,
-     19
-    ],
-    "6": [
-     12,
-     19
-    ]
-   },
-   "cost": "Eintritt frei; Rodelbahn 3 € Tageskarte, Eisenbahn 2 €",
-   "k": [
-    "Kinder-Eisenbahn zum Mitfahren",
-    "Weihnachtsdorf-Kulisse im warmen Gewächshaus"
-   ],
-   "e": "Weihnachtsdeko schauen, trocken bei jedem Wetter.",
-   "v": true,
-   "q": "pflanzen-koelle.de",
-   "chips": [
-    "Zug fahren",
-    "Weihnachtsdorf entdecken",
-    "Lichter schauen"
-   ],
-   "hl": "Zug fahren im Weihnachtsdorf",
-   "note": "Montag Ruhetag; sonntags in Stuttgart geschlossen; Kinderland in Zuffenhausen wegen Reparatur geschlossen",
-   "u": "https://www.pflanzen-koelle.de/filialen/termine/winter-erlebnisdorf/",
-   "qid": [],
-   "best": "2026-12-23"
   },
   {
    "c": "ev",
@@ -261,79 +130,6 @@
   },
   {
    "c": "ev",
-   "n": "Cannstatter Sternenmarkt",
-   "b": "Bad Cannstatt",
-   "wo": "Altstadt",
-   "ll": [
-    48.805,
-    9.214
-   ],
-   "t": "out",
-   "a": [
-    0,
-    10
-   ],
-   "d": [
-    "2026-11-26",
-    "2026-12-23"
-   ],
-   "o": {
-    "0": [
-     11.5,
-     21
-    ],
-    "1": [
-     11.5,
-     21
-    ],
-    "2": [
-     11.5,
-     21
-    ],
-    "3": [
-     11.5,
-     21
-    ],
-    "4": [
-     11.5,
-     21
-    ],
-    "5": [
-     11.5,
-     21
-    ],
-    "6": [
-     11.5,
-     21
-    ]
-   },
-   "cost": "kostenlos",
-   "k": [
-    "Kinderkarussell",
-    "Bastelangebote"
-   ],
-   "e": "Altstadt-Weihnachtsmarkt mit Almhütte.",
-   "v": true,
-   "q": "bad-cannstatt-erleben.de",
-   "chips": [
-    "Karussell fahren",
-    "Basteln",
-    "Nikolaus (6.12.)"
-   ],
-   "hl": "Karussell fahren und basteln",
-   "u": "https://www.bad-cannstatt-erleben.de/veranstaltungskalender/",
-   "note": "Marktstraße / Erbsenbrunnen / Rathausplatz; Kinderkarussell und Basteln 2026 nicht bestätigt",
-   "qid": [
-    "festivalsindeutschland-de",
-    "stuttgart-de-veranstaltungskalender",
-    "ghv-bad-cannstatt",
-    "die-altstadt-bad-cannstatt-e-v",
-    "freizeitmonster-de"
-   ],
-   "best": "2026-12-23"
-  },
-  {
-   "c": "ev",
    "n": "LEGO Winter City im StadtPalais",
    "b": "Mitte",
    "wo": "StadtPalais",
@@ -393,7 +189,7 @@
     "stuttgart-de-veranstaltungskalender",
     "stadtpalais"
    ],
-   "best": "2026-12-23"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -522,51 +318,6 @@
   },
   {
    "c": "ev",
-   "n": "Das Schokoladenschiff im FITZ",
-   "b": "Mitte (Eberhardstraße)",
-   "wo": "FITZ",
-   "ll": [
-    48.7745,
-    9.1745
-   ],
-   "t": "in",
-   "a": [
-    4,
-    10
-   ],
-   "x": [
-    {
-     "d": "2026-12-23",
-     "h": [
-      15,
-      15.67
-     ]
-    }
-   ],
-   "cost": "Kinder 6 €, Erwachsene 8 €",
-   "k": [
-    "Puppen- und Erzähltheater"
-   ],
-   "e": "Alle Vorstellungen ab 19.12. sind ausverkauft, nur für Fr 18.12. (10 Uhr) gab es zuletzt noch Tickets (Stand 17.12.).",
-   "v": true,
-   "q": "stuttgart.de Veranstaltungskalender",
-   "chips": [
-    "Puppentheater",
-    "Geschichten hören"
-   ],
-   "hl": "Puppentheater schauen",
-   "u": "https://www.fitz-stuttgart.de/stueck/das-schokoladenschiff/",
-   "qid": [
-    "stuttgart-de-veranstaltungskalender",
-    "lift-kinderkalender",
-    "fitz-zentrum-fur-figurentheater",
-    "stuttgart-tourist-de"
-   ],
-   "best": "2026-12-23",
-   "px": "🎟️ Ausverkauft (Stand 22.12.)"
-  },
-  {
-   "c": "ev",
    "n": "Die Weihnachtsbäckerei – Das Musical",
    "b": "Möhringen (Stage Palladium Theater)",
    "wo": "Stage Palladium",
@@ -619,7 +370,7 @@
     "lift-kinderkalender",
     "stuttgart-tourist-de"
    ],
-   "best": "2026-12-23"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -701,7 +452,7 @@
     "stuttgart-tourist-de",
     "stuttgarter-zeitung-familie"
    ],
-   "best": "2026-12-23"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -765,7 +516,7 @@
    "qid": [
     "rausmacherin-instagram"
    ],
-   "best": "2026-12-23"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -825,7 +576,7 @@
     "ev-kirchengemeinde-markus-haigst",
     "rausmacherin-instagram"
    ],
-   "best": "2026-12-23"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -869,7 +620,7 @@
    "qid": [
     "lift-kinderkalender"
    ],
-   "best": "2026-12-14"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -965,7 +716,7 @@
     "stuttgart-tourist-de",
     "lift-kinderkalender"
    ],
-   "best": "2026-12-19"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -1109,7 +860,7 @@
     "schauspielbuehnen-komoedie-im-marquardt",
     "stuttgart-tourist-de"
    ],
-   "best": "2026-12-21"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -1163,15 +914,16 @@
    "v": true,
    "q": "jes-stuttgart.de",
    "u": "https://www.jes-stuttgart.de/nils-holgersson/",
-   "px": "🎟️ 20.12. ausverkauft (Stand 20.12.)",
+   "px": "🎟️ 27.12. ausverkauft (Stand 24.12.)",
    "qid": [
     "jes-junges-ensemble-stuttgart",
     "lift-kinderkalender",
     "raus-mit-uns-de",
     "raus-mit-uns-wochen-sammelpost-instagram",
-    "jes-instagram"
+    "jes-instagram",
+    "stuttgart-tourist-de"
    ],
-   "best": "2026-12-22"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -1229,7 +981,7 @@
     "nellys-puppentheater",
     "lift-kinderkalender"
    ],
-   "best": "2026-12-19"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -1341,13 +1093,6 @@
    ],
    "x": [
     {
-     "d": "2026-12-23",
-     "h": [
-      11.5,
-      12.5
-     ]
-    },
-    {
      "d": "2026-12-26",
      "h": [
       13.5,
@@ -1426,7 +1171,7 @@
     "planetarium",
     "stuttgart-tourist-de"
    ],
-   "best": "2026-12-23"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -1464,10 +1209,10 @@
     "stuttgarter-zeitung-familie"
    ],
    "u": "https://www.wintertraum-stuttgart.de/infos-preise/",
-   "note": "täglich 11–22:30 Uhr, letzter Einlass 21:30; an Feiertagen andere Zeiten; wetterbedingte Änderungen möglich",
+   "note": "täglich 11–22:30 Uhr, letzter Einlass 21:30; Feiertage: 24.12. 11–15, 25.–27.12. 12–18, ab 28.12. 11–21, Silvester 11–15, Neujahr 11–18, 6.1. 11–18 Uhr; wetterbedingte Änderungen möglich",
    "px": "🛼 Kinder unter 6 frei, müssen aber sicher auf den Beinen sein",
    "neu": "2026-11-22",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "o": {
     "0": [
      11,
@@ -1552,11 +1297,12 @@
    "q": "LIFT-Kinderkalender",
    "qid": [
     "lift-kinderkalender",
-    "friedrichsbau-variete"
+    "friedrichsbau-variete",
+    "stuttgart-tourist-de"
    ],
    "u": "https://www.friedrichsbau.de/portfolio-item/zimt-und-zauber-knallpurgas-reise-zum-mond-26-27/",
    "neu": "2026-11-23",
-   "best": "2026-12-06"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -1572,7 +1318,7 @@
     "maerchenschnecke"
    ],
    "neu": "2026-11-23",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "n": "Märchenhafter Waldspaziergang: Stadtteil- und Familienzentrum Feuerbach",
    "t": "out",
    "a": [
@@ -1601,7 +1347,7 @@
    ],
    "e": "Gut, um die Wartezeit aufs Christkind zu verkürzen.",
    "hl": "Märchen im Wald hören",
-   "px": "📅 Anmeldung über maerchenschnecke.de",
+   "px": "🎟️ Ausverkauft (Stand 24.12.)",
    "u": "https://eveeno.com/171721556"
   },
   {
@@ -1658,7 +1404,7 @@
    "u": "https://www.lapidarium-stuttgart.de/winterlichter-im-lapidarium/",
    "px": "🔦 Taschenlampe mitbringen, Wege teils unbefestigt",
    "neu": "2026-11-24",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "note": "Öffentliche Laternenführungen 17:30–18:30 Uhr am 19.12., 2.1., 9.1. und 16.1. (26.12. abgesagt); Laternen begrenzt vor Ort ausleihbar, eigene Laterne/Taschenlampe mitbringen; feste Schuhe."
   },
   {
@@ -1699,7 +1445,7 @@
    ],
    "u": "https://www.stuttgart-tourist.de/en/e-weltweihnachtscircus-20262027",
    "neu": "2026-11-27",
-   "best": "2026-12-23"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -1752,7 +1498,7 @@
    ],
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/die-kleine-hexe-530149",
    "neu": "2026-11-27",
-   "best": "2026-12-14"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -1770,13 +1516,6 @@
     9
    ],
    "x": [
-    {
-     "d": "2026-12-23",
-     "h": [
-      10,
-      11
-     ]
-    },
     {
      "d": "2026-12-29",
      "h": [
@@ -1805,7 +1544,7 @@
    ],
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/armstrong-die-abenteuerliche-reise-einer-maus-zum-mond-527957",
    "neu": "2026-11-27",
-   "best": "2026-12-23"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -1859,11 +1598,12 @@
    "e": "Kleines Marionettentheater, Reservierung 0711 604850.",
    "q": "Theater am Faden",
    "qid": [
-    "theater-am-faden"
+    "theater-am-faden",
+    "stuttgart-tourist-de"
    ],
    "u": "https://www.theateramfaden.de/produktion/der-sternaeugige-schaefer",
    "neu": "2026-11-27",
-   "best": "2026-12-19"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -1909,7 +1649,7 @@
    ],
    "u": "https://lindenmuseum.de/gemeinsam-fantastisch/",
    "neu": "2026-11-27",
-   "best": "2026-12-20"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -1972,9 +1712,19 @@
     "naturkundemuseum"
    ],
    "neu": "2026-11-28",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.naturkundemuseum-bw.de/fileadmin/downloads/veranstaltungskalender/smns-veranstaltungskalender-2026-dez-jan-feb.pdf",
-   "note": "Öffnungszeiten übliche Museumszeiten (Mo geschlossen); Feiertage vorher prüfen"
+   "note": "Öffnungszeiten übliche Museumszeiten (Mo geschlossen); geschlossen 24./25.12., 31.12. und 1.1.",
+   "skip": [
+    [
+     "2026-12-24",
+     "2026-12-25"
+    ],
+    [
+     "2026-12-31",
+     "2027-01-01"
+    ]
+   ]
   },
   {
    "c": "ev",
@@ -2013,9 +1763,9 @@
     "hej-levi-instagram"
    ],
    "neu": "2026-11-28",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://tripsdrill.de/de/wildparadies/veranstaltung/winterwunderwald",
-   "note": "28.11.2026–31.1.2027; Nostalgie-Fahrgeschäfte (Dampfkarussell, Dampfbahn, Kinderriesenrad) täglich Mo–Fr 11–17, Sa/So 10–17 Uhr; Verkaufsstände nur an Wochenenden und in den Ferien; Nikolaus 6./13./20.12. 16:30; Weihnachtsgeschichten 13./20.12. ab 13 Uhr",
+   "note": "28.11.2026–31.1.2027; Nostalgie-Fahrgeschäfte (Dampfkarussell, Dampfbahn, Kinderriesenrad) täglich Mo–Fr 11–17, Sa/So 10–17 Uhr; Verkaufsstände nur an Wochenenden und in den Ferien; Nikolaus 6./13./20.12. 16:30; Weihnachtsgeschichten 13./20.12. ab 13 Uhr. Am 24. und 31.12. nur bis 15:30 Uhr geöffnet.",
    "auto": true,
    "px": "🚗 Kostenlos parken direkt am Wildparadies"
   },
@@ -2056,7 +1806,7 @@
     "kindaling-stuttgart"
    ],
    "neu": "2026-11-28",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.bga-illuminationen.de/veranstaltung/",
    "note": "Geöffnet 17.–20.12., 23.12., 25.–30.12. und 1.–6.1., jeweils 16:30–21 Uhr, letzter Einlass 20:30",
    "skip": [
@@ -2188,51 +1938,6 @@
   },
   {
    "c": "ev",
-   "n": "Zauberflöte für Familien in der Liederhalle",
-   "b": "Mitte (Liederhalle, Berliner Platz 1-3)",
-   "wo": "Liederhalle",
-   "ll": [
-    48.7787,
-    9.17
-   ],
-   "t": "in",
-   "a": [
-    4,
-    10
-   ],
-   "x": [
-    {
-     "d": "2026-12-23",
-     "h": [
-      16,
-      17.5
-     ]
-    }
-   ],
-   "cost": "ab 31,40 € (auch Kinder brauchen ein Ticket)",
-   "note": "Beethoven-Saal, Beginn 16 Uhr, Einlass 15 Uhr; Veranstalter Point Event GmbH; Alter und Dauer nicht angegeben, Ende geschätzt",
-   "k": [
-    "Mozarts Zauberflöte in kindgerechter Fassung mit Erzähler"
-   ],
-   "chips": [
-    "Oper",
-    "Musik",
-    "Zuschauen"
-   ],
-   "e": "Einstieg in die Oper kurz vor Weihnachten.",
-   "v": false,
-   "q": "lift-online.de",
-   "hl": "Kinderoper erleben",
-   "u": "https://www.stuttgart-tourist.de/en/e-zauberfloete-fuer-die-ganze-familie",
-   "qid": [
-    "lift-kinderkalender",
-    "stuttgart-tourist-de"
-   ],
-   "neu": "2026-11-29",
-   "best": "2026-12-23"
-  },
-  {
-   "c": "ev",
    "n": "Das Spongebob Musical der Jungen Akademie",
    "b": "Vaihingen (Junge Akademie, Kupferstr. 36)",
    "wo": "Junge Akademie",
@@ -2331,7 +2036,7 @@
     "stuttgart-tourist-de"
    ],
    "neu": "2026-11-29",
-   "best": "2026-12-18"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -2349,10 +2054,11 @@
    "qid": [
     "planetarium",
     "stuttgart-de-veranstaltungskalender",
-    "rausmacherin-instagram"
+    "rausmacherin-instagram",
+    "lift-kinderkalender"
    ],
    "neu": "2026-11-30",
-   "best": "2026-12-13",
+   "best": "2026-12-24",
    "n": "Polaris und das Geheimnis der Nacht im Planetarium",
    "a": [
     5,
@@ -2395,10 +2101,11 @@
    "px": "📅 Vorab buchen",
    "qid": [
     "planetarium",
-    "stuttgart-de-veranstaltungskalender"
+    "stuttgart-de-veranstaltungskalender",
+    "lift-kinderkalender"
    ],
    "neu": "2026-11-30",
-   "best": "2026-12-12",
+   "best": "2026-12-24",
    "n": "Plötzlich Astronaut – Kindershow im Planetarium",
    "a": [
     5,
@@ -2481,45 +2188,6 @@
   },
   {
    "c": "ev",
-   "n": "Weihnachtswichtel in der Kinderbücherei Ludwigsburg",
-   "b": "Umland (Ludwigsburg, Kulturzentrum)",
-   "wo": "Kinderbücherei Ludwigsburg",
-   "ll": [
-    48.895,
-    9.193
-   ],
-   "t": "in",
-   "a": [
-    4,
-    10
-   ],
-   "d": [
-    "2026-12-02",
-    "2026-12-23"
-   ],
-   "hl": "Wichtelstreiche entdecken und basteln",
-   "cost": "kostenlos, ohne Anmeldung",
-   "note": "während der Öffnungszeiten der Stadtbibliothek (Zeiten vorher prüfen)",
-   "k": [
-    "Ein Weihnachtswichtel zieht in die Kinderbücherei ein: täglich neue Streiche, Vorlese- und Bastelaktionen"
-   ],
-   "chips": [
-    "Wichtel suchen",
-    "Basteln",
-    "Vorlesen"
-   ],
-   "e": "Gut mit einem Bummel über den Barock-Weihnachtsmarkt zu verbinden.",
-   "v": true,
-   "q": "stabi.ludwigsburg.de (Programmheft)",
-   "u": "https://stabi.ludwigsburg.de/site/Ludwigsburg-Stadtbibliothek-2021/get/documents_E-1619226552/lb/Stadtbibliothek/Veranstaltungen/260617_Stabi_Programmheft_web.pdf",
-   "qid": [
-    "ludwigsburg-stadtbibliothek-kinderfuhrungen-bluh"
-   ],
-   "neu": "2026-12-02",
-   "best": "2026-12-23"
-  },
-  {
-   "c": "ev",
    "n": "Der kleine Prinz im Dreigroschentheater",
    "b": "Süd (Dreigroschentheater, Kolbstraße 4C)",
    "wo": "Dreigroschentheater",
@@ -2556,12 +2224,13 @@
    "v": true,
    "q": "Dreigroschentheater (stuttgart.de Veranstaltungskalender)",
    "qid": [
-    "stuttgart-de-veranstaltungskalender"
+    "stuttgart-de-veranstaltungskalender",
+    "stuttgart-tourist-de"
    ],
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/der-kleine-prinz-450380",
    "px": "🎟️ Karten: 0711 650935",
    "neu": "2026-12-03",
-   "best": "2026-12-12"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -2614,7 +2283,7 @@
    ],
    "u": "https://nellyspuppentheater.com/veranstaltung/die-kleine-raupe-37/",
    "neu": "2026-12-03",
-   "best": "2026-12-19"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -2747,12 +2416,13 @@
    "qid": [
     "theater-tredeschin",
     "lift-kinderkalender",
-    "wir-im-hallschlag"
+    "wir-im-hallschlag",
+    "stuttgart-tourist-de"
    ],
    "u": "https://tredeschin.de/stucke/koenig-drosselbart",
    "px": "📅 Vorab reservieren",
    "neu": "2026-12-04",
-   "best": "2026-12-22"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -2796,7 +2466,7 @@
    ],
    "u": "https://lindenmuseum.de/neujahr-in-japan/",
    "neu": "2026-12-04",
-   "best": "2026-12-10"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -2902,20 +2572,6 @@
     10
    ],
    "x": [
-    {
-     "d": "2026-12-23",
-     "h": [
-      11,
-      12
-     ]
-    },
-    {
-     "d": "2026-12-23",
-     "h": [
-      14,
-      15
-     ]
-    },
     {
      "d": "2026-12-29",
      "h": [
@@ -3046,7 +2702,7 @@
     "stuttgart-de-veranstaltungskalender"
    ],
    "neu": "2026-12-08",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/34.stuttgarter-silvesterlauf-431937"
   },
   {
@@ -3091,7 +2747,7 @@
     "linden-museum"
    ],
    "neu": "2026-12-08",
-   "best": "2026-12-14",
+   "best": "2026-12-24",
    "u": "https://lindenmuseum.de/wie-der-rabe/"
   },
   {
@@ -3109,20 +2765,6 @@
     10
    ],
    "x": [
-    {
-     "d": "2026-12-23",
-     "h": [
-      15,
-      17.5
-     ]
-    },
-    {
-     "d": "2026-12-23",
-     "h": [
-      19.5,
-      22
-     ]
-    },
     {
      "d": "2026-12-25",
      "h": [
@@ -3188,10 +2830,11 @@
    "q": "LIFT-Kinderkalender, stuttgart-tourist.de",
    "qid": [
     "lift-kinderkalender",
-    "stuttgart-tourist-de"
+    "stuttgart-tourist-de",
+    "stuttgart-de-veranstaltungskalender"
    ],
    "neu": "2026-12-08",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.mvp.de/stuttgart/veranstaltungen/drei-haselnuesse-fuer-aschenbroedel-das-musical-stuttgart/"
   },
   {
@@ -3263,7 +2906,8 @@
    ],
    "u": "https://mein-gerlingen.de/gerlingen-eisbahn/",
    "neu": "2026-12-09",
-   "best": "2026-12-23"
+   "best": "2026-12-24",
+   "note": "Feiertage: 24./31.12. 10–14 Uhr, 25./26.12. sowie 1./6.1. 11–20 Uhr"
   },
   {
    "c": "ev",
@@ -3327,7 +2971,7 @@
     "stuttgart-de-veranstaltungskalender"
    ],
    "neu": "2026-12-10",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/leseohren-aufgeklappt-eine-geschichte-nur-fuer-dich-537214"
   },
   {
@@ -3373,7 +3017,7 @@
     "lift-kinderkalender"
    ],
    "neu": "2026-12-10",
-   "best": "2026-12-21",
+   "best": "2026-12-24",
    "u": "https://www.mvp.de/stuttgart/veranstaltungen/der-loewe-lacht-ein-weihnachts-liederzirkus-theaterhaus-t2/"
   },
   {
@@ -3467,7 +3111,7 @@
     "weilimdorf-de"
    ],
    "neu": "2026-12-10",
-   "best": "2026-12-21",
+   "best": "2026-12-24",
    "u": "https://www.weilimdorfer-heimatkreis.de/100-jahre-strassenbahn-in-weil-im-dorf-heimatkreis-laedt-zu-ausstellung-matinee-und-festtag-ins-alte-rathaus/"
   },
   {
@@ -3573,56 +3217,12 @@
    "v": true,
    "q": "tredeschin.de",
    "qid": [
-    "theater-tredeschin"
+    "theater-tredeschin",
+    "stuttgart-tourist-de"
    ],
    "neu": "2026-12-10",
-   "best": "2026-12-19",
+   "best": "2026-12-24",
    "u": "https://tredeschin.de/stucke/jim-knopf-und-lukas-der-lokomotivfuehrer"
-  },
-  {
-   "c": "ev",
-   "n": "Weihnachts-Märchenspaziergang in Feuerbach",
-   "b": "Feuerbach",
-   "ll": [
-    48.8095,
-    9.147
-   ],
-   "t": "out",
-   "a": [
-    3,
-    10
-   ],
-   "x": [
-    {
-     "d": "2026-12-23",
-     "h": [
-      15,
-      17
-     ]
-    }
-   ],
-   "hl": "Märchen im Wald hören",
-   "cost": "gegen Spende, kostenloses Ticket nötig",
-   "note": "Wegen Baumfällarbeiten von Botnang nach Feuerbach verlegt; Treffpunkt nach Anmeldung",
-   "k": [
-    "Märchenspaziergang durch den Winterwald mit der Märchenschnecke",
-    "Dose Plätzchen zum Teilen und warmen Tee mitbringen"
-   ],
-   "chips": [
-    "Märchen",
-    "Wald",
-    "Spazieren"
-   ],
-   "e": "Warm anziehen; ganze Familie willkommen",
-   "v": true,
-   "q": "maerchenschnecke.de",
-   "qid": [
-    "maerchenschnecke"
-   ],
-   "neu": "2026-12-10",
-   "best": "2026-12-23",
-   "u": "https://eveeno.com/144852906",
-   "px": "🎟️ Ausverkauft (Stand 22.12.)"
   },
   {
    "c": "ev",
@@ -3776,7 +3376,7 @@
     "stuttgart-tourist-de"
    ],
    "neu": "2026-12-12",
-   "best": "2026-12-20",
+   "best": "2026-12-24",
    "u": "https://www.schauspiel-stuttgart.de/en/whats-on/a-z/the-thief-lord/"
   },
   {
@@ -3856,7 +3456,7 @@
     "rausgegangen-de"
    ],
    "neu": "2026-12-12",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/strotmanns-familientag-504890"
   },
   {
@@ -3949,7 +3549,7 @@
     "feuerbach-de"
    ],
    "neu": "2026-12-12",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.feuerbach.de/aktuelles/news/2026/12/09/alle-termine-im-dezember-und-januar",
    "note": "Zweiter Termin Mo 11.01.2027, 9:45 Uhr (laut Satyagraha-Terminliste auf feuerbach.de); Anmeldung info@klotz-musik.de"
   },
@@ -3995,7 +3595,7 @@
     "lift-kinderkalender"
    ],
    "neu": "2026-12-12",
-   "best": "2026-12-20",
+   "best": "2026-12-24",
    "u": "https://www.naturkundemuseum-bw.de/besuch/veranstaltungen"
   },
   {
@@ -4056,13 +3656,6 @@
     6
    ],
    "x": [
-    {
-     "d": "2026-12-23",
-     "h": [
-      9.5,
-      14
-     ]
-    },
     {
      "d": "2026-12-24",
      "h": [
@@ -4154,7 +3747,7 @@
     "sfz-giebel-instagram-2"
    ],
    "neu": "2026-12-12",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.sfz-giebel.de/index.php/programm",
    "px": "☕ Café 9:30–14 Uhr, nur werktags"
   },
@@ -4191,61 +3784,16 @@
     "Märchen",
     "Russisch"
    ],
-   "e": "Nur auf Russisch; laut Anbieter weitere Termine bis 27.12. in der Buchungsübersicht",
+   "e": "Nur auf Russisch",
    "v": false,
    "q": "stuttgart-tourist.de",
    "qid": [
     "stuttgart-tourist-de"
    ],
-   "u": "https://www.regioactive.de/baba-jaga-ist-dagegen-auf-russisch/tour-termine-tickets",
+   "u": "https://www.theater-stuttgart.de/spielplan/baba-jaga-ist-dagegen-auf-russisch/",
    "neu": "2026-12-13",
-   "best": "2026-12-22",
-   "note": "Auf Russisch; zweite Vorstellung am 27.12. laut Ticketportal"
-  },
-  {
-   "c": "ev",
-   "n": "Weihnachtliches Ständchen im Bürgerhaus-Hof",
-   "b": "Botnang (Bürgerhaus, Griegstr. 18)",
-   "wo": "Bürgerhaus",
-   "ll": [
-    48.7787,
-    9.1186
-   ],
-   "t": "out",
-   "a": [
-    0,
-    10
-   ],
-   "x": [
-    {
-     "d": "2026-12-23",
-     "h": [
-      18,
-      21
-     ]
-    }
-   ],
-   "hl": "Weihnachtslieder mitsingen",
-   "cost": "frei",
-   "k": [
-    "Traditionelles gemeinsames Weihnachtssingen am Vorabend von Heiligabend im Innenhof vor dem Intus, für alle Altersgruppen"
-   ],
-   "chips": [
-    "Singen",
-    "Advent",
-    "draußen",
-    "Nachbarschaft"
-   ],
-   "e": "Glühwein und Gutsle",
-   "v": true,
-   "q": "Bürgerverein Botnang (950botnang.de)",
-   "qid": [
-    "burgerverein-botnang",
-    "950botnang-de"
-   ],
-   "neu": "2026-12-13",
-   "best": "2026-12-22",
-   "u": "https://950botnang.de/events/weihnachtliches-staendchen-2/"
+   "best": "2026-12-24",
+   "note": "Auf Russisch; eine Vorstellung am 27.12. um 12 Uhr"
   },
   {
    "c": "ev",
@@ -4290,7 +3838,7 @@
     "feuerbach-de"
    ],
    "neu": "2026-12-14",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/st.josef-heiligabend-krippenfeier-539162",
    "note": "Endzeit im Kalender als 0:00 angegeben, Dauer geschätzt; ggf. Anmeldung über kirche-stuttgart-nordwest.de",
    "px": "⛪ Früh da sein – Heiligabend-Feiern sind oft voll"
@@ -4337,7 +3885,7 @@
     "kath-kirche-stuttgart-ost"
    ],
    "neu": "2026-12-14",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/salvator-heiligabend-krippenfeier-mit-krippenspiel-539164",
    "note": "Endzeit im Kalender als 0:00 angegeben, Dauer geschätzt; ggf. Anmeldung über kirche-stuttgart-nordwest.de",
    "px": "⛪ Früh da sein – Heiligabend-Feiern sind oft voll"
@@ -4384,7 +3932,7 @@
     "kath-kirche-stuttgart-ost"
    ],
    "neu": "2026-12-14",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/st.theresia-heiligabend-krippenfeier-mit-krippenspiel-539166",
    "note": "Endzeit im Kalender als 0:00 angegeben, Dauer geschätzt; ggf. Anmeldung über kirche-stuttgart-nordwest.de",
    "px": "⛪ Früh da sein – Heiligabend-Feiern sind oft voll"
@@ -4431,56 +3979,10 @@
     "kath-kirche-stuttgart-ost"
    ],
    "neu": "2026-12-14",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/krippenfeier-mit-st.laurentius-538512",
    "note": "Krippenspiel nicht ausdrücklich genannt; Endzeit geschätzt",
    "px": "⛪ Früh da sein – Heiligabend-Feiern sind oft voll"
-  },
-  {
-   "c": "ev",
-   "n": "Weihnachtswerkstatt für Kinder im Gemeindehaus Erlöser",
-   "b": "Nord (Gemeindehaus Erlöser, Birkenwaldstr. 26)",
-   "wo": "Gemeindehaus Erlöser",
-   "ll": [
-    48.7905,
-    9.1715
-   ],
-   "t": "in",
-   "a": [
-    6,
-    10
-   ],
-   "x": [
-    {
-     "d": "2026-12-23",
-     "h": [
-      10,
-      14
-     ]
-    }
-   ],
-   "hl": "basteln, spielen, Plätzchen backen",
-   "cost": "",
-   "k": [
-    "Weihnachtswerkstatt der Ev. Kirchengemeinde Nord für Kinder der Klassen 1–5: Basteln, Spielen und Plätzchen backen"
-   ],
-   "chips": [
-    "Basteln",
-    "Backen",
-    "Spielen",
-    "Ferien"
-   ],
-   "e": "Vier Stunden Betreuung kurz vor Weihnachten",
-   "v": true,
-   "q": "Ev. Kirchengemeinde Stuttgart Nord",
-   "qid": [
-    "ev-kirchengemeinde-stuttgart-nord"
-   ],
-   "neu": "2026-12-14",
-   "best": "2026-12-23",
-   "u": "https://www.evangelischenordgemeinde.de/events/weihnachtswerkstatt-fuer-kinder-4/",
-   "note": "Anmeldung bis 15.12. per Mail an patrick.schmidt@ejus-online.de; Kosten nicht angegeben",
-   "px": "📝 Anmeldeschluss schon am 15.12."
   },
   {
    "c": "ev",
@@ -4523,7 +4025,7 @@
     "ev-kirchengemeinde-stuttgart-west"
    ],
    "neu": "2026-12-14",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "note": "Ende geschätzt",
    "px": "⏰ Früh kommen – an Heiligabend voll",
    "u": "https://www.stuttgart-west-evangelisch.de/veranstaltungen/alle-adventsveranstaltungen"
@@ -4565,10 +4067,11 @@
    "v": true,
    "q": "Ev. Kirchengemeinde Stuttgart-West",
    "qid": [
-    "ev-kirchengemeinde-stuttgart-west"
+    "ev-kirchengemeinde-stuttgart-west",
+    "paul-gerhardt-zentrum"
    ],
    "neu": "2026-12-14",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "note": "Ende geschätzt; Koordinaten ungefähr (Pauluskirche Stuttgart-West)",
    "px": "👶 Krabbelgottesdienst schon um 14:30",
    "u": "https://www.stuttgart-west-evangelisch.de/veranstaltungen/alle-adventsveranstaltungen"
@@ -4615,7 +4118,7 @@
     "kath-kirche-stuttgart-ost"
    ],
    "neu": "2026-12-14",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/hl.abend-in-st.elisabeth-537146",
    "note": "Ende geschätzt",
    "px": "⏰ Früh kommen – an Heiligabend voll"
@@ -4661,7 +4164,7 @@
     "kath-kirche-stuttgart-ost"
    ],
    "neu": "2026-12-14",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/krippenspiel-im-freien-538654",
    "note": "Beginn 16:30 Uhr, Ende nicht angegeben (ca. 1 Std. geschätzt)",
    "px": "🧥 Warm anziehen, findet draußen statt"
@@ -4750,7 +4253,7 @@
     "lift-kinderkalender"
    ],
    "neu": "2026-12-14",
-   "best": "2026-12-14",
+   "best": "2026-12-24",
    "u": "https://www.lift-online.de/e/der-kleine-erdvogel-1548266/",
    "note": "Ende geschätzt"
   },
@@ -4840,7 +4343,7 @@
     "kath-gesamtkirchengemeinde-stuttgart-neckar-instagram"
    ],
    "neu": "2026-12-15",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/familienkrippenfeier-536227"
   },
   {
@@ -4884,7 +4387,7 @@
     "kath-kirche-stuttgart-ost"
    ],
    "neu": "2026-12-15",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/krippenfeier-538468"
   },
   {
@@ -4928,7 +4431,7 @@
     "kath-kirche-stuttgart-ost"
    ],
    "neu": "2026-12-15",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/krippenfeier-538469"
   },
   {
@@ -4973,7 +4476,7 @@
     "kath-gesamtkirchengemeinde-stuttgart-neckar-instagram"
    ],
    "neu": "2026-12-15",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/oekumenischer-familiengottesdienst-mit-krippenspiel-im-burgholzhof-536237"
   },
   {
@@ -5026,7 +4529,7 @@
     "kath-gesamtkirchengemeinde-stuttgart-neckar-instagram"
    ],
    "neu": "2026-12-15",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/kinder-krippenfeier-536080"
   },
   {
@@ -5070,7 +4573,7 @@
     "kath-kirche-stuttgart-ost"
    ],
    "neu": "2026-12-15",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/krippenfeier-in-herz-jesu-538753"
   },
   {
@@ -5114,7 +4617,7 @@
     "kath-kirche-stuttgart-ost"
    ],
    "neu": "2026-12-15",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/krippenspiel-539320"
   },
   {
@@ -5158,7 +4661,7 @@
     "kath-kirche-stuttgart-ost"
    ],
    "neu": "2026-12-15",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/gemeinsame-krippenfeier-st.augustinus-und-st.bonifatius-538279"
   },
   {
@@ -5202,7 +4705,7 @@
     "kath-kirche-stuttgart-ost"
    ],
    "neu": "2026-12-15",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/krippenfeier-537867"
   },
   {
@@ -5246,7 +4749,7 @@
     "kath-kirche-stuttgart-ost"
    ],
    "neu": "2026-12-15",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/eucharistiefeier-mit-krippenspiel-538162"
   },
   {
@@ -5290,7 +4793,7 @@
     "kath-kirche-stuttgart-ost"
    ],
    "neu": "2026-12-15",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/krippenspiel-538634"
   },
   {
@@ -5334,7 +4837,7 @@
     "kath-kirche-stuttgart-ost"
    ],
    "neu": "2026-12-15",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/krippenspiel-538643"
   },
   {
@@ -5379,50 +4882,6 @@
    "neu": "2026-12-15",
    "best": "2026-12-15",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/familiengottesdienst-mit-den-sternsingern-und-anschl.neujahrsumtrunk-536230"
-  },
-  {
-   "c": "ev",
-   "n": "Waldweihnacht des Club St. Theresia",
-   "b": "Weilimdorf (Treffpunkt vor dem Gemeindesaal St. Theresia, Pirmasenser Straße 8)",
-   "wo": "St. Theresia",
-   "ll": [
-    48.8155,
-    9.1095
-   ],
-   "t": "out",
-   "a": [
-    4,
-    10
-   ],
-   "x": [
-    {
-     "d": "2026-12-23",
-     "h": [
-      19,
-      21
-     ]
-    }
-   ],
-   "hl": "zum Weihnachtsbaum im Wald wandern",
-   "cost": "frei (Angabe fehlt)",
-   "k": [
-    "Kleine Abendwanderung mit besinnlichen Texten zu einem geschmückten Baum im Wald, danach Kinderpunsch und Glühwein im Club."
-   ],
-   "chips": [
-    "Abendwanderung",
-    "Wald",
-    "Kinderpunsch",
-    "Advent"
-   ],
-   "e": "Glühwein im Club danach; Taschenlampe und warme Kleidung sinnvoll",
-   "v": true,
-   "q": "Kath. Kirche Stuttgart Nordwest",
-   "qid": [
-    "kath-kirche-stuttgart-nordwest"
-   ],
-   "neu": "2026-12-15",
-   "best": "2026-12-23",
-   "u": "https://kirche-stuttgart-nordwest.de/waldweihnacht-in-st-theresia-am-23-12/"
   },
   {
    "c": "ev",
@@ -5487,7 +4946,7 @@
     "stuttgart-de-veranstaltungskalender"
    ],
    "neu": "2026-12-15",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://kirche-stuttgart-nordwest.de/sternsinger-2027-salvator/"
   },
   {
@@ -5533,7 +4992,7 @@
    ],
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/krippenspiel-538676",
    "neu": "2026-12-16",
-   "best": "2026-12-23"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -5578,7 +5037,7 @@
    ],
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/eucharistiefeier-mit-krippenspiel-538219",
    "neu": "2026-12-16",
-   "best": "2026-12-23"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -5623,7 +5082,7 @@
    ],
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/krippenfeier-538467",
    "neu": "2026-12-16",
-   "best": "2026-12-23"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -5681,7 +5140,7 @@
    ],
    "u": "https://events-stabi.ludwigsburg.de/",
    "neu": "2026-12-16",
-   "best": "2026-12-19"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -5724,7 +5183,7 @@
    ],
    "u": "https://events-stabi.ludwigsburg.de/Veranstaltung/cmx6ad0b08b9fc86.html",
    "neu": "2026-12-16",
-   "best": "2026-12-16"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -6630,100 +6089,8 @@
     "stuttgart-de-veranstaltungskalender"
    ],
    "neu": "2026-12-17",
-   "best": "2026-12-19",
+   "best": "2026-12-24",
    "u": "https://www.lapidarium-stuttgart.de/winterlichter-im-lapidarium/"
-  },
-  {
-   "c": "ev",
-   "n": "Abschluss des Lebendigen Adventskalenders an der Steigkirche",
-   "b": "Bad Cannstatt (Kirchplatz an der Steigkirche)",
-   "wo": "Steigkirche",
-   "ll": [
-    48.8085,
-    9.2218
-   ],
-   "t": "out",
-   "a": [
-    0,
-    10
-   ],
-   "x": [
-    {
-     "d": "2026-12-23",
-     "h": [
-      18.5,
-      21
-     ]
-    }
-   ],
-   "hl": "Weihnachtslieder singen, Bildergeschichte schauen",
-   "cost": "kostenlos (Verpflegung gegen Bezahlung)",
-   "note": "Ort laut Beschreibung Kirchplatz (Steig); veranstaltet vom Otto-open-Team",
-   "k": [
-    "Stadtteil-Abschluss des Lebendigen Adventskalenders mit Weihnachtsliedern, Bildergeschichte an der Turmwand, Glühwein, Punsch und Maultaschen"
-   ],
-   "chips": [
-    "Singen",
-    "Bildergeschichte",
-    "Advent",
-    "Nachbarschaft"
-   ],
-   "e": "Gemütlicher Nachbarschaftsabend kurz vor Weihnachten",
-   "v": false,
-   "q": "Wir im Hallschlag – Veranstaltungskalender",
-   "qid": [
-    "wir-im-hallschlag"
-   ],
-   "neu": "2026-12-17",
-   "best": "2026-12-23",
-   "u": "https://www.wir-im-hallschlag.de/veranstaltungen/liste/"
-  },
-  {
-   "c": "ev",
-   "n": "Flöhhöliche Weihnacht auf der Jugendfarm Freiberg/Rot",
-   "b": "Zuffenhausen (Rot, Jugendfarm Freiberg/Rot, Balthasar-Neumann-Straße 99)",
-   "wo": "Jugendfarm Freiberg/Rot",
-   "ll": [
-    48.84,
-    9.205
-   ],
-   "t": "out",
-   "a": [
-    1,
-    6
-   ],
-   "x": [
-    {
-     "d": "2026-12-23",
-     "h": [
-      15.5,
-      17.5
-     ]
-    }
-   ],
-   "hl": "Weihnachtslieder im Heu singen",
-   "cost": "keine Angabe",
-   "note": "Weihnachtsfeier der Farmflöhe; nur mit verbindlicher Anmeldung per Mail (Adresse im Instagram-Beitrag), Infos danach",
-   "k": [
-    "Heißer Kakao und Weihnachtsplätzchen",
-    "Weihnachtslieder im Heu, Weihnachtsfutter für die Tiere"
-   ],
-   "chips": [
-    "Tiere",
-    "Singen",
-    "Kakao",
-    "Weihnachten"
-   ],
-   "e": "Gemütliche Feier für die Kleinen auf der Farm; vorher anmelden.",
-   "v": true,
-   "q": "Instagram @jugendfarm_freiberg_rot",
-   "qid": [
-    "jugendfarm-freiberg-rot-instagram"
-   ],
-   "neu": "2026-12-17",
-   "best": "2026-12-17",
-   "u": "https://www.instagram.com/p/Dgz-g85tF5p/",
-   "px": "📧 Vorher per Mail anmelden (Adresse im Beitrag)"
   },
   {
    "c": "ev",
@@ -6899,7 +6266,7 @@
    ],
    "u": "https://www.lift-online.de/kinder/fuer-die-kleinsten/",
    "neu": "2026-12-18",
-   "best": "2026-12-18"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -6991,7 +6358,7 @@
    ],
    "u": "https://www.kindaling.de/kinderkonzerte/stuttgart",
    "neu": "2026-12-18",
-   "best": "2026-12-23"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -7036,7 +6403,7 @@
    ],
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/hase-hibiskus-und-der-schnupfenschnaeuz-538768",
    "neu": "2026-12-19",
-   "best": "2026-12-23"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -7090,10 +6457,11 @@
    "v": true,
    "q": "Theater am Faden",
    "qid": [
-    "theater-am-faden"
+    "theater-am-faden",
+    "stuttgart-tourist-de"
    ],
    "neu": "2026-12-19",
-   "best": "2026-12-20",
+   "best": "2026-12-24",
    "u": "https://www.theateramfaden.de/produktion/der-hecht-hats-gesagt"
   },
   {
@@ -7105,7 +6473,7 @@
    ],
    "v": true,
    "neu": "2026-12-20",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "n": "Krippenfeier in St. Josef Heslach",
    "b": "Süd (Heslach, Kath. Kirche St. Josef, Finkenstraße 36)",
    "wo": "St. Josef Heslach",
@@ -7151,7 +6519,7 @@
    ],
    "v": true,
    "neu": "2026-12-20",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "n": "Krippenfeier in St. Antonius Kaltental",
    "b": "Süd (Kaltental, Kath. Kirche St. Antonius, Burgstraße 25)",
    "wo": "St. Antonius Kaltental",
@@ -7197,7 +6565,7 @@
    ],
    "v": true,
    "neu": "2026-12-20",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "n": "Krippenfeier in Heilig Kreuz Sommerrain",
    "b": "Bad Cannstatt (Sommerrain, Kath. Kirche Heilig Kreuz, Windröschenweg 11)",
    "wo": "Heilig Kreuz",
@@ -7243,7 +6611,7 @@
    ],
    "v": true,
    "neu": "2026-12-20",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "n": "Krippenfeier in St. Barbara Hofen",
    "b": "Mühlhausen (Hofen, Kath. Kirche St. Barbara, Wolfgangstraße 6)",
    "wo": "St. Barbara",
@@ -7289,7 +6657,7 @@
    ],
    "v": true,
    "neu": "2026-12-20",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "n": "Krippenfeier in Zum Guten Hirten Stammheim",
    "b": "Stammheim (Kath. Kirche Zum Guten Hirten, Melchiorstraße 18)",
    "wo": "Zum Guten Hirten",
@@ -7337,7 +6705,7 @@
    ],
    "v": true,
    "neu": "2026-12-20",
-   "best": "2026-12-20",
+   "best": "2026-12-24",
    "n": "Krippenfeier in St. Antonius Zuffenhausen",
    "b": "Zuffenhausen (Kath. Kirche St. Antonius)",
    "wo": "St. Antonius",
@@ -7384,7 +6752,7 @@
    ],
    "v": true,
    "neu": "2026-12-20",
-   "best": "2026-12-20",
+   "best": "2026-12-24",
    "n": "Krippenfeier im Kolpinghaus Stuttgart",
    "b": "Süd (Kolpinghaus, Heusteigstraße 66)",
    "wo": "Kolpinghaus",
@@ -7429,7 +6797,7 @@
    ],
    "v": true,
    "neu": "2026-12-20",
-   "best": "2026-12-20",
+   "best": "2026-12-24",
    "n": "Krippenfeier in St. Fidelis",
    "b": "West (Kath. Kirche St. Fidelis)",
    "wo": "St. Fidelis",
@@ -7475,7 +6843,7 @@
    ],
    "v": true,
    "neu": "2026-12-20",
-   "best": "2026-12-21",
+   "best": "2026-12-24",
    "n": "Krippenfeier mit Weihnachts-Musical in St. Clemens Botnang",
    "b": "Botnang (Kath. Kirche St. Clemens, Lortzingstraße 21)",
    "wo": "St. Clemens",
@@ -7523,7 +6891,7 @@
    ],
    "v": true,
    "neu": "2026-12-20",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "hl": "Krippenspiel anschauen",
    "cost": "frei",
    "chips": [
@@ -7571,7 +6939,7 @@
    ],
    "v": true,
    "neu": "2026-12-20",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "hl": "Krippenspiel anschauen",
    "cost": "frei",
    "chips": [
@@ -7619,7 +6987,7 @@
    ],
    "v": true,
    "neu": "2026-12-20",
-   "best": "2026-12-20",
+   "best": "2026-12-24",
    "hl": "Krippenspiel anschauen",
    "cost": "frei",
    "chips": [
@@ -7628,7 +6996,7 @@
     "Heiligabend"
    ],
    "px": "⏰ Früh kommen – oft voll",
-   "u_versucht": "2026-12-23",
+   "u_versucht": "2026-12-24",
    "n": "Krippenspiel in der Gedächtniskirche",
    "b": "West (Gedächtniskirche, Hölderlinstraße 14)",
    "wo": "Gedächtniskirche",
@@ -7640,8 +7008,8 @@
     {
      "d": "2026-12-24",
      "h": [
-      15,
-      16
+      15.5,
+      16.5
      ]
     }
    ],
@@ -7665,7 +7033,7 @@
    ],
    "v": true,
    "neu": "2026-12-20",
-   "best": "2026-12-20",
+   "best": "2026-12-24",
    "hl": "Krippenspiel anschauen",
    "cost": "frei",
    "chips": [
@@ -7674,7 +7042,7 @@
     "Heiligabend"
    ],
    "px": "⏰ Früh kommen – oft voll",
-   "u_versucht": "2026-12-23",
+   "u_versucht": "2026-12-24",
    "n": "Krippenspiel mit Liedern in der Waldkirche",
    "b": "Nord (Waldkirche, Am Kräherwald 175)",
    "wo": "Waldkirche",
@@ -7711,7 +7079,7 @@
    ],
    "v": false,
    "neu": "2026-12-20",
-   "best": "2026-12-20",
+   "best": "2026-12-24",
    "n": "Winter-Werkstatt im Moki-Store",
    "b": "West (Moki-Store, Schloßstraße 80)",
    "wo": "Moki-Store",
@@ -7854,7 +7222,7 @@
     }
    ],
    "hl": "Weihnachtslieder im Wald singen",
-   "cost": "frei (Bewirtung gegen Bezahlung)",
+   "cost": "frei (Glühwein und Kinderpunsch gegen Bezahlung)",
    "k": [
     "Waldweihnacht der Ev. Kirchengemeinde Weilimdorf mit Posaunenchor, Weihnachtsliedern und Weihnachtsgeschichten; der TSV Weilimdorf bewirtet mit Glühwein"
    ],
@@ -7866,14 +7234,14 @@
    ],
    "e": "Stimmungsvolles Stadtteil-Ritual am zweiten Feiertag – warm anziehen, Taschenlampe mitnehmen",
    "v": false,
-   "note": "Kosten nicht angegeben; Koordinaten ungefähr; Detailseite nicht geprüft, Termin aus Event-Daten der Startseite weilimdorf.de",
+   "note": "Kosten nicht angegeben; Koordinaten ungefähr; Veranstalter Ev. Kirchengemeinde Weilimdorf, Bewirtung TSV Weilimdorf",
    "q": "weilimdorf.de (Ev. Kirchengemeinde Weilimdorf)",
    "qid": [
     "weilimdorf-de"
    ],
    "neu": "2026-12-21",
-   "best": "2026-12-21",
-   "u_versucht": "2026-12-22"
+   "best": "2026-12-24",
+   "u": "https://www.weilimdorf.de/veranstaltungen/traditionelle-waldweihnacht/"
   },
   {
    "c": "ev",
@@ -7915,7 +7283,7 @@
     "ev-kirchengemeinde-stuttgart-nord"
    ],
    "neu": "2026-12-21",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.evangelischenordgemeinde.de/events/categories/kinder-jugend-und-familie/"
   },
   {
@@ -7963,10 +7331,11 @@
    "v": true,
    "q": "Staatsgalerie Stuttgart (Veranstaltungskalender)",
    "qid": [
-    "staatsgalerie-stuttgart"
+    "staatsgalerie-stuttgart",
+    "lift-kinderkalender"
    ],
    "neu": "2026-12-21",
-   "best": "2026-12-21",
+   "best": "2026-12-24",
    "u": "https://www.staatsgalerie.de/de/veranstaltungen/kalender/offene-werkstatt-vorbeikommen-und-mitmachen-28"
   },
   {
@@ -8165,7 +7534,7 @@
     "faz-nord"
    ],
    "neu": "2026-12-21",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/offener-treff-gedichte-fuer-wichte-537105",
    "note": "Donnerstags 10–12 Uhr außer in den Schulferien; 24.12. steht im Stadtkalender, widerspricht aber „außer in den Schulferien“ – nicht aufgenommen. Hinweis auf die Reihe aus Elternzeitung Luftballon (Dez. 2026, Foto von Nicolas)."
   },
@@ -8250,7 +7619,7 @@
    "note": "23.12.2026–08.01.2027 Mo–Fr 10–14 Uhr; geschlossen 24.–26.12., 31.12., 1.1. und 6.1. (laut Instagram). Indoorspielplatz im Obergeschoss.",
    "u": "https://www.sfz-pfaffenaecker.de/index.php?view=article&id=337:veranstaltung-drei-ein-zweizeiliger-veranstaltungstitel&catid=8",
    "neu": "2026-12-22",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "d": [
     "2026-12-23",
     "2027-01-08"
@@ -8334,7 +7703,7 @@
    ],
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/eucharistiefeier-mit-kinder-und-familiensegnung-538755",
    "neu": "2026-12-22",
-   "best": "2026-12-23"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -8378,7 +7747,7 @@
    "note": "Koordinaten ungefähr",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/familiengottesdienst-mit-den-sternsingern-538670",
    "neu": "2026-12-22",
-   "best": "2026-12-23"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -8422,7 +7791,7 @@
    "note": "Koordinaten ungefähr",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/familiengottesdienst-mit-den-sternsingern-539938",
    "neu": "2026-12-22",
-   "best": "2026-12-23"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -8466,7 +7835,7 @@
    "note": "Endzeit im Kalender als 0:00, Dauer geschätzt; Eucharistiefeier, kein reiner Familiengottesdienst",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/st.josef-eucharistiefeier-mit-den-sternsingern-539199",
    "neu": "2026-12-22",
-   "best": "2026-12-23"
+   "best": "2026-12-24"
   },
   {
    "c": "ev",
@@ -8552,7 +7921,7 @@
     "lift-kinderkalender"
    ],
    "neu": "2026-12-22",
-   "best": "2026-12-22",
+   "best": "2026-12-24",
    "u": "https://www.lift-online.de/kinder/fuer-die-kleinsten/",
    "note": "nur bei lift gefunden (Sa 09.01. 11 Uhr), nicht im stuttgart.de-Abruf"
   },
@@ -8814,10 +8183,11 @@
    "q": "Junges Schloss (Website und Instagram @jungesschloss)",
    "qid": [
     "junges-schloss-instagram",
-    "landesmuseum-junges-schloss"
+    "landesmuseum-junges-schloss",
+    "lift-kinderkalender"
    ],
    "neu": "2026-12-22",
-   "best": "2026-12-22",
+   "best": "2026-12-24",
    "u": "https://www.junges-schloss.de/angebote/veranstaltungen/"
   },
   {
@@ -8863,7 +8233,7 @@
     "sfz-oberturkheim"
    ],
    "neu": "2026-12-22",
-   "best": "2026-12-23",
+   "best": "2026-12-24",
    "u": "https://www.sfz-obertuerkheim.de/index.php/programm",
    "px": "🍽️ Auch ohne Anmeldung möglich"
   },
@@ -9052,51 +8422,6 @@
    ],
    "u": "https://www.instagram.com/p/DglTPcwNlEO/",
    "px": "📝 Nur 10 Plätze, vorher anmelden"
-  },
-  {
-   "c": "ev",
-   "n": "Der Nikolaus kommt noch einmal – Der Spielplatz",
-   "b": "Mitte",
-   "wo": "Der Spielplatz",
-   "ll": [
-    48.7768,
-    9.1786
-   ],
-   "t": "in",
-   "a": [
-    1,
-    8
-   ],
-   "x": [
-    {
-     "d": "2026-12-23",
-     "h": [
-      15,
-      16
-     ]
-    }
-   ],
-   "hl": "Nikolaus treffen, toben",
-   "cost": "im normalen Eintritt enthalten (ab 8 €/Std.)",
-   "k": [
-    "Kurz vor Weihnachten besucht der Nikolaus noch einmal den Indoor-Spielplatz und verteilt Geschenke an die Kinder."
-   ],
-   "chips": [
-    "Nikolaus",
-    "Geschenke",
-    "Indoor toben"
-   ],
-   "e": "Ohne Anmeldung; Café mit Siebträger-Kaffee, Stoppersocken nötig.",
-   "v": true,
-   "q": "shop.derspielplatz.de/events",
-   "qid": [
-    "der-spielplatz"
-   ],
-   "neu": "2026-12-23",
-   "best": "2026-12-23",
-   "u": "https://shop.derspielplatz.de/events/",
-   "note": "Ende nicht angegeben; nur heute",
-   "px": "🧦 Stoppersocken mitbringen oder am Empfang kaufen"
   },
   {
    "c": "ev",
@@ -9312,6 +8637,422 @@
    "best": "2026-12-23",
    "u": "https://jungebuehne.ludwigsburg.de/site/Ludwigsburg-JungeBuehne/node/22924158/zmdetail_523255855188/Ding.html?nodeID=523255855188",
    "note": "ab 3 Jahren laut Veranstalter; Ende geschätzt"
+  },
+  {
+   "c": "ev",
+   "n": "Ditzinger Weihnachtscircus auf der Glemsaue",
+   "b": "Umland (Ditzingen)",
+   "wo": "Festplatz Glemsaue Ditzingen",
+   "ll": [
+    48.8262,
+    9.0668
+   ],
+   "t": "in",
+   "a": [
+    3,
+    10
+   ],
+   "x": [
+    {
+     "d": "2026-12-24",
+     "h": [
+      14,
+      16
+     ]
+    },
+    {
+     "d": "2026-12-25",
+     "h": [
+      15,
+      17
+     ]
+    }
+   ],
+   "hl": "Zirkus im Zelt erleben",
+   "cost": "Eintritt, Preise beim Veranstalter",
+   "k": [
+    "Weihnachtszirkus im Zelt auf dem Festplatz Glemsaue – Vorstellungen für die ganze Familie"
+   ],
+   "chips": [
+    "Zirkus",
+    "Artistik",
+    "Clowns"
+   ],
+   "e": "Kurz hinter Weilimdorf, mit Auto oder S6 bis Ditzingen gut erreichbar.",
+   "v": false,
+   "q": "LIFT Kinderkalender",
+   "qid": [
+    "lift-kinderkalender"
+   ],
+   "neu": "2026-12-24",
+   "best": "2026-12-24",
+   "u": "https://www.lift-online.de/kinder/uebersicht/",
+   "note": "Im Abruf nur Do 24.12. 14 Uhr und Fr 25.12. 15 Uhr sichtbar (Liste endet am 25.12.), weitere Tage wahrscheinlich; Dauer geschätzt, Programm und Preise nicht im Abruf.",
+   "px": "🎪 Tickets vorher beim Circus klären"
+  },
+  {
+   "c": "ev",
+   "n": "Miras Sternenreise im Theaterhaus",
+   "b": "Feuerbach (Theaterhaus, Siemensstraße 11)",
+   "wo": "Theaterhaus",
+   "ll": [
+    48.8297,
+    9.1652
+   ],
+   "t": "in",
+   "a": [
+    4,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-06",
+     "h": [
+      11,
+      12
+     ]
+    }
+   ],
+   "hl": "Kindertheater schauen",
+   "cost": "Eintritt, Preise beim Theaterhaus",
+   "k": [
+    "Kindertheater am Feiertag Heilige Drei Könige im Theaterhaus Feuerbach"
+   ],
+   "chips": [
+    "Kindertheater",
+    "Sterne",
+    "Geschichte"
+   ],
+   "e": "Theaterhaus direkt an der S-Bahn/Stadtbahn Feuerbach, Gastro im Haus.",
+   "v": false,
+   "q": "theater-stuttgart.de (über stuttgart-tourist.de)",
+   "qid": [
+    "stuttgart-tourist-de"
+   ],
+   "neu": "2026-12-24",
+   "best": "2026-12-24",
+   "u": "https://www.theater-stuttgart.de/spielplan/baba-jaga-ist-dagegen-auf-russisch/",
+   "note": "Nur Kurzeintrag 'Mi. 6.1. · 11:00 Uhr Miras Sternenreise – Theaterhaus – Kindertheater' in der Kindertheater-Liste gelesen; Altersangabe, Dauer und Inhalt nicht im Abruf – Alter und Endzeit geschätzt, beim Theaterhaus prüfen. Alter und Endzeit geschätzt, beim Theaterhaus prüfen."
+  },
+  {
+   "c": "ev",
+   "n": "Konrad oder das Kind aus der Konservenbüchse in der WLB Esslingen",
+   "b": "Umland (Esslingen)",
+   "wo": "WLB Esslingen",
+   "ll": [
+    48.7404,
+    9.3068
+   ],
+   "t": "in",
+   "a": [
+    6,
+    10
+   ],
+   "x": [
+    {
+     "d": "2026-12-26",
+     "h": [
+      15,
+      16.5
+     ]
+    }
+   ],
+   "hl": "Theaterstück anschauen",
+   "cost": "Eintritt, Preise bei der WLB",
+   "k": [
+    "Familienstück nach Christine Nöstlinger: Frau Bartolotti bekommt per Post einen fertigen Sohn aus der Konservenbüchse"
+   ],
+   "chips": [
+    "Kindertheater",
+    "Schauspiel",
+    "Nöstlinger"
+   ],
+   "e": "Esslinger Altstadt fußläufig, gut mit S1 erreichbar.",
+   "v": false,
+   "q": "LIFT Kinderkalender",
+   "qid": [
+    "lift-kinderkalender"
+   ],
+   "neu": "2026-12-24",
+   "best": "2026-12-24",
+   "u": "https://www.lift-online.de/kinder/fuer-schulkinder/",
+   "note": "LIFT-Rubrik 'Für Schulkinder', Sa 26.12. 15 Uhr; Dauer geschätzt, weitere Termine nicht im Abruf."
+  },
+  {
+   "c": "ev",
+   "n": "Elise und das vergessene Weihnachtsfest im Kommunalen Kino Esslingen",
+   "b": "Umland (Esslingen)",
+   "wo": "Kommunales Kino Esslingen",
+   "ll": [
+    48.7396,
+    9.3047
+   ],
+   "t": "in",
+   "a": [
+    5,
+    10
+   ],
+   "x": [
+    {
+     "d": "2026-12-24",
+     "h": [
+      15,
+      16.5
+     ]
+    }
+   ],
+   "hl": "Weihnachtsfilm im Kino schauen",
+   "cost": "Kinoeintritt",
+   "k": [
+    "Animierter Weihnachtsfilm für Kinder am Heiligabend-Nachmittag im Kommunalen Kino"
+   ],
+   "chips": [
+    "Kinderkino",
+    "Weihnachtsfilm",
+    "Animation"
+   ],
+   "e": "Gut für die Wartezeit aufs Christkind; Kino in der Esslinger Innenstadt.",
+   "v": false,
+   "q": "LIFT Kinderkalender",
+   "qid": [
+    "lift-kinderkalender"
+   ],
+   "neu": "2026-12-24",
+   "best": "2026-12-24",
+   "u": "https://www.lift-online.de/kinder/fuer-schulkinder/",
+   "note": "Do 24.12. 15 Uhr laut LIFT (Rubrik Schulkinder); Filmlänge geschätzt."
+  },
+  {
+   "c": "ev",
+   "n": "Fellbacher Eisbahn auf dem Guntram-Palm-Platz",
+   "b": "Umland (Fellbach, Guntram-Palm-Platz)",
+   "wo": "Guntram-Palm-Platz Fellbach",
+   "ll": [
+    48.8098,
+    9.2768
+   ],
+   "t": "out",
+   "a": [
+    3,
+    10
+   ],
+   "d": [
+    "2026-11-28",
+    "2027-01-06"
+   ],
+   "hl": "Schlittschuh laufen",
+   "cost": "Eintritt, Preise auf der Seite nicht angegeben",
+   "k": [
+    "Mobile Eisbahn in der Fellbacher Innenstadt, 'Eislaufvergnügen für alle', veranstaltet von Fellbach Event & Location, Stadt und Stadtwerke Fellbach"
+   ],
+   "chips": [
+    "Eislaufen",
+    "Draußen",
+    "Winter"
+   ],
+   "e": "Ausflug in den Ferien, mit S-Bahn/Stadtbahn gut erreichbar",
+   "note": "Öffnungszeiten und Feiertagsregelung (24./25./31.12.) im Kalender nicht angegeben; Detailseite nicht im Abruf",
+   "v": true,
+   "q": "fellbach.de Veranstaltungskalender",
+   "qid": [
+    "fellbach-jugendtechnikschule-stadtfeste"
+   ],
+   "neu": "2026-12-24",
+   "best": "2026-12-24",
+   "u": "https://www.fellbach.de/de/Kultur,Genuss,Wein/Feste-und-Veranstaltungen/Veranstaltungskalender"
+  },
+  {
+   "c": "ev",
+   "n": "Neujahrsfahren für Modellschiffe am Stadtparksee Leonberg",
+   "b": "Umland (Leonberg, Stadtpark)",
+   "wo": "Stadtparksee Leonberg",
+   "ll": [
+    48.7975,
+    9.0125
+   ],
+   "t": "out",
+   "a": [
+    3,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-01",
+     "h": [
+      14,
+      17
+     ]
+    }
+   ],
+   "hl": "Modellschiffe fahren sehen",
+   "cost": "keine Angabe (Zuschauen im Park)",
+   "k": [
+    "Der Leonberger Modellbauclub lässt an Neujahr seine Schiffsmodelle auf dem Stadtparksee fahren, darunter selbst gebaute Modelle der Vereinsjugend"
+   ],
+   "chips": [
+    "Schiffe",
+    "Draußen",
+    "Neujahr",
+    "Technik"
+   ],
+   "e": "Entspannter Neujahrsspaziergang mit etwas zum Staunen",
+   "note": "Kosten nicht angegeben; Detailseite nicht im Abruf",
+   "v": false,
+   "q": "leonberg.de Veranstaltungskalender",
+   "qid": [
+    "leonberg-stadtfeste"
+   ],
+   "neu": "2026-12-24",
+   "best": "2026-12-24",
+   "u": "https://www.leonberg.de/B%C3%BCrger-Stadt/Aktuelles/Veranstaltungskalender/"
+  },
+  {
+   "c": "ev",
+   "n": "Maskenabstauben der Leonberger Waldhexen in der Altstadt",
+   "b": "Umland (Leonberg, Altstadt)",
+   "wo": "Altstadt Leonberg",
+   "ll": [
+    48.8006,
+    9.0147
+   ],
+   "t": "out",
+   "a": [
+    4,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-06",
+     "h": [
+      17,
+      20
+     ]
+    }
+   ],
+   "hl": "Hexen und Masken bestaunen",
+   "cost": "keine Angabe",
+   "k": [
+    "Fasnetsauftakt am Dreikönigstag: Hexenmeister und Oberhexe der Narrenzunft Leonberger Waldhexen eröffnen ab 17 Uhr in der Altstadt die Saison"
+   ],
+   "chips": [
+    "Fasnet",
+    "Masken",
+    "Draußen",
+    "Brauchtum"
+   ],
+   "e": "Schwäbisch-alemannischer Brauch zum Ferienende, im Dunkeln – warm anziehen",
+   "note": "Programmdetails/Alter nicht angegeben; laute Hexen können Kleinkinder erschrecken",
+   "v": false,
+   "q": "leonberg.de Veranstaltungskalender",
+   "qid": [
+    "leonberg-stadtfeste"
+   ],
+   "neu": "2026-12-24",
+   "best": "2026-12-24",
+   "u": "https://www.leonberg.de/B%C3%BCrger-Stadt/Aktuelles/Veranstaltungskalender/"
+  },
+  {
+   "c": "ev",
+   "b": "Mitte (FITZ, Eberhardstraße 61A)",
+   "wo": "FITZ",
+   "ll": [
+    48.7745,
+    9.1745
+   ],
+   "t": "in",
+   "v": true,
+   "q": "fitz-stuttgart.de",
+   "qid": [
+    "fitz-zentrum-fur-figurentheater"
+   ],
+   "neu": "2026-12-24",
+   "best": "2026-12-24",
+   "u": "https://www.fitz-stuttgart.de/kinder/",
+   "cost": "Eintritt, Preise beim FITZ",
+   "n": "Imaginale: „unsichtbar“ im FITZ",
+   "a": [
+    4,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-22",
+     "h": [
+      10,
+      11
+     ]
+    },
+    {
+     "d": "2027-01-23",
+     "h": [
+      15,
+      16
+     ]
+    },
+    {
+     "d": "2027-01-24",
+     "h": [
+      11,
+      12
+     ]
+    }
+   ],
+   "hl": "Figurentheater erleben",
+   "k": [
+    "Kinderstück beim internationalen Figurentheaterfestival Imaginale"
+   ],
+   "chips": [
+    "Figurentheater",
+    "Festival",
+    "Theater"
+   ],
+   "e": "Festivalvorstellung; 23.1. bereits ausverkauft",
+   "note": "Endzeit geschätzt",
+   "px": "🎟️ 23.1. ausverkauft (Stand 24.12.)"
+  },
+  {
+   "c": "ev",
+   "b": "Mitte (FITZ, Eberhardstraße 61A)",
+   "wo": "FITZ",
+   "ll": [
+    48.7745,
+    9.1745
+   ],
+   "t": "in",
+   "v": true,
+   "q": "fitz-stuttgart.de",
+   "qid": [
+    "fitz-zentrum-fur-figurentheater"
+   ],
+   "neu": "2026-12-24",
+   "best": "2026-12-24",
+   "u": "https://www.fitz-stuttgart.de/kinder/",
+   "cost": "Eintritt, Preise beim FITZ",
+   "n": "Imaginale: „Ding.“ im FITZ",
+   "a": [
+    2,
+    6
+   ],
+   "x": [
+    {
+     "d": "2027-01-27",
+     "h": [
+      10,
+      11
+     ]
+    }
+   ],
+   "hl": "Materialtheater für Kleine schauen",
+   "k": [
+    "Materialtheater für die Kleinsten beim Figurentheaterfestival Imaginale"
+   ],
+   "chips": [
+    "Materialtheater",
+    "Kleinkinder",
+    "Festival"
+   ],
+   "e": "Vormittagsvorstellung, auch für Kitagruppen",
+   "note": "Endzeit geschätzt; dasselbe Stück auch am 24.1. in der Jungen Bühne Ludwigsburg"
   }
  ],
  "radar": [
@@ -9564,7 +9305,7 @@
    "n": "Imaginale 2027 – Figurentheaterfestival",
    "b": "Mitte",
    "wann": "21.–31.1.2027",
-   "todo": "23.12.: „Ding.“ (Junge Bühne Ludwigsburg, 24.1.) eingetragen; weitere Kinderstücke in Stuttgart (FITZ) suchen und eintragen",
+   "todo": "24.12.: FITZ-Kinderstücke „unsichtbar“ (22.–24.1.) und „Ding.“ (27.1.) eingetragen; „Ding.“ Ludwigsburg (24.1.) steht schon. Weitere Kinderstücke anderer Spielorte bei Bedarf suchen.",
    "q": "Instagram @fitz.stuttgart"
   }
  ],
