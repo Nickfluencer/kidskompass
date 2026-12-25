@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:43",
+ "updated": "2026-12-25T05:46",
  "fenster_tage": 7,
  "hinweis": "events: werden auf der Seite angezeigt (Datum in x oder Zeitraum in d). radar: wiederkehrende/angekündigte Termine ohne bestätigtes Datum – werden nicht angezeigt, sondern vom täglichen Update geprüft und bei Bestätigung nach events verschoben.",
  "events": [
@@ -1887,8 +1887,8 @@
     "fitz-zentrum-fur-figurentheater"
    ],
    "neu": "2026-11-29",
-   "best": "2026-12-18",
-   "px": "🎟️ 29.12. ausverkauft (Stand 17.12.)"
+   "best": "2026-12-24",
+   "px": "🎟️ 29.12. ausverkauft (Stand 24.12.)"
   },
   {
    "c": "ev",
@@ -3241,26 +3241,26 @@
      "d": "2027-01-08",
      "h": [
       19,
-      20.5
+      20.25
      ]
     },
     {
      "d": "2027-01-09",
      "h": [
       19,
-      20.5
+      20.25
      ]
     },
     {
      "d": "2027-01-10",
      "h": [
       15,
-      16.5
+      16.25
      ]
     }
    ],
    "cost": "5–20 € (Preis nach Wahl)",
-   "note": "Dauer nicht angegeben; Sonntag 15 Uhr ist der Familientermin",
+   "note": "75 Minuten; Sonntag 15 Uhr ist der Familientermin",
    "k": [
     "Figurentheater mit Live-Musik: Bilbos Reise mit Zwergen, Trollen, Gollum und dem Drachen Smaug"
    ],
@@ -3278,7 +3278,7 @@
     "stuttgart-tourist-de"
    ],
    "neu": "2026-12-11",
-   "best": "2026-12-18",
+   "best": "2026-12-24",
    "u": "https://www.fitz-stuttgart.de/stueck/der-hobbit/",
    "px": "🌫️ Theaternebel im Einsatz"
   },
@@ -4855,7 +4855,7 @@
     "fitz-zentrum-fur-figurentheater"
    ],
    "neu": "2026-12-17",
-   "best": "2026-12-18",
+   "best": "2026-12-24",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/schattenwerfer-467721"
   },
   {
@@ -7119,8 +7119,8 @@
    ],
    "neu": "2026-12-24",
    "best": "2026-12-24",
-   "u": "https://www.fitz-stuttgart.de/kinder/",
-   "cost": "Eintritt, Preise beim FITZ",
+   "u": "https://www.fitz-stuttgart.de/stueck/imaginale-2027-unsichtbar/",
+   "cost": "Erwachsene nach Wahl 12 / 8 / 5 €, Kinderpreis nicht angegeben",
    "n": "Imaginale: „unsichtbar“ im FITZ",
    "a": [
     4,
@@ -7131,21 +7131,21 @@
      "d": "2027-01-22",
      "h": [
       10,
-      11
+      10.67
      ]
     },
     {
      "d": "2027-01-23",
      "h": [
       15,
-      16
+      15.67
      ]
     },
     {
      "d": "2027-01-24",
      "h": [
       11,
-      12
+      11.67
      ]
     }
    ],
@@ -7159,7 +7159,7 @@
     "Theater"
    ],
    "e": "Festivalvorstellung; 23.1. bereits ausverkauft",
-   "note": "Endzeit geschätzt",
+   "note": "40 Minuten; mit integrierter Audiodeskription, Tastführung 1 Stunde vorher auf Anfrage",
    "px": "🎟️ 23.1. ausverkauft (Stand 24.12.)"
   },
   {
