@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:46",
+ "updated": "2026-12-26T05:47",
  "fenster_tage": 7,
  "hinweis": "events: werden auf der Seite angezeigt (Datum in x oder Zeitraum in d). radar: wiederkehrende/angekündigte Termine ohne bestätigtes Datum – werden nicht angezeigt, sondern vom täglichen Update geprüft und bei Bestätigung nach events verschoben.",
  "events": [
@@ -189,7 +189,7 @@
     "stuttgart-de-veranstaltungskalender",
     "stadtpalais"
    ],
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -368,9 +368,10 @@
     "kindaling-stuttgart",
     "babykonzert",
     "lift-kinderkalender",
-    "stuttgart-tourist-de"
+    "stuttgart-tourist-de",
+    "eventfinder-de"
    ],
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -452,7 +453,7 @@
     "stuttgart-tourist-de",
     "stuttgarter-zeitung-familie"
    ],
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -516,7 +517,7 @@
    "qid": [
     "rausmacherin-instagram"
    ],
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -576,7 +577,7 @@
     "ev-kirchengemeinde-markus-haigst",
     "rausmacherin-instagram"
    ],
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -618,9 +619,10 @@
    "hl": "Hörspiel live erleben",
    "u": "https://www.mvp.de/stuttgart/veranstaltungen/der-kleine-drache-kokosnuss-reist-um-die-welt-stuttgart/",
    "qid": [
-    "lift-kinderkalender"
+    "lift-kinderkalender",
+    "eventfinder-de"
    ],
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -692,6 +694,13 @@
       15,
       15.67
      ]
+    },
+    {
+     "d": "2027-02-06",
+     "h": [
+      15,
+      15.67
+     ]
     }
    ],
    "hl": "Puppenmärchen mit Musik",
@@ -716,7 +725,7 @@
     "stuttgart-tourist-de",
     "lift-kinderkalender"
    ],
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -733,13 +742,6 @@
     10
    ],
    "x": [
-    {
-     "d": "2026-12-25",
-     "h": [
-      15,
-      16
-     ]
-    },
     {
      "d": "2026-12-26",
      "h": [
@@ -860,7 +862,7 @@
     "schauspielbuehnen-komoedie-im-marquardt",
     "stuttgart-tourist-de"
    ],
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -914,7 +916,7 @@
    "v": true,
    "q": "jes-stuttgart.de",
    "u": "https://www.jes-stuttgart.de/nils-holgersson/",
-   "px": "🎟️ 27.12. ausverkauft (Stand 24.12.)",
+   "px": "🎟️ 27.12. ausverkauft (Stand 26.12.)",
    "qid": [
     "jes-junges-ensemble-stuttgart",
     "lift-kinderkalender",
@@ -923,7 +925,7 @@
     "jes-instagram",
     "stuttgart-tourist-de"
    ],
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -981,7 +983,7 @@
     "nellys-puppentheater",
     "lift-kinderkalender"
    ],
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -1024,7 +1026,7 @@
    "qid": [
     "kruschteltunnel"
    ],
-   "best": "2026-12-20"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -1171,7 +1173,7 @@
     "planetarium",
     "stuttgart-tourist-de"
    ],
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -1212,7 +1214,7 @@
    "note": "täglich 11–22:30 Uhr, letzter Einlass 21:30; Feiertage: 24.12. 11–15, 25.–27.12. 12–18, ab 28.12. 11–21, Silvester 11–15, Neujahr 11–18, 6.1. 11–18 Uhr; wetterbedingte Änderungen möglich",
    "px": "🛼 Kinder unter 6 frei, müssen aber sicher auf den Beinen sein",
    "neu": "2026-11-22",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "o": {
     "0": [
      11,
@@ -1302,7 +1304,7 @@
    ],
    "u": "https://www.friedrichsbau.de/portfolio-item/zimt-und-zauber-knallpurgas-reise-zum-mond-26-27/",
    "neu": "2026-11-23",
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -1358,7 +1360,7 @@
    "u": "https://www.lapidarium-stuttgart.de/winterlichter-im-lapidarium/",
    "px": "🔦 Taschenlampe mitbringen, Wege teils unbefestigt",
    "neu": "2026-11-24",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "note": "Öffentliche Laternenführungen 17:30–18:30 Uhr am 19.12., 2.1., 9.1. und 16.1. (26.12. abgesagt); Laternen begrenzt vor Ort ausleihbar, eigene Laterne/Taschenlampe mitbringen; feste Schuhe."
   },
   {
@@ -1399,60 +1401,7 @@
    ],
    "u": "https://www.stuttgart-tourist.de/en/e-weltweihnachtscircus-20262027",
    "neu": "2026-11-27",
-   "best": "2026-12-24"
-  },
-  {
-   "c": "ev",
-   "v": true,
-   "n": "Die kleine Hexe – Szenisches Konzert in der Staatsoper",
-   "b": "Mitte (Opernhaus)",
-   "wo": "Opernhaus",
-   "ll": [
-    48.781,
-    9.1857
-   ],
-   "t": "in",
-   "a": [
-    4,
-    10
-   ],
-   "x": [
-    {
-     "d": "2026-12-25",
-     "h": [
-      15,
-      16
-     ]
-    },
-    {
-     "d": "2026-12-25",
-     "h": [
-      18,
-      19
-     ]
-    }
-   ],
-   "hl": "Hexen-Musiktheater erleben",
-   "cost": "ab 8 €",
-   "note": "„Für die ganze Familie“, keine Altersangabe; am 25.12. auch 18 Uhr, weiterer Termin 15.12.; Ende geschätzt",
-   "k": [
-    "Szenisches Konzert nach „Die kleine Hexe“ auf der Vorbühne des Opernhauses"
-   ],
-   "chips": [
-    "Musiktheater",
-    "Hexe",
-    "Oper"
-   ],
-   "e": "Familienformat der Staatsoper.",
-   "q": "stuttgart.de Veranstaltungskalender",
-   "qid": [
-    "stuttgart-de-veranstaltungskalender",
-    "staatsoper-stuttgart-junge-oper-join",
-    "rausgegangen-de"
-   ],
-   "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/die-kleine-hexe-530149",
-   "neu": "2026-11-27",
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -1524,13 +1473,6 @@
      ]
     },
     {
-     "d": "2027-01-01",
-     "h": [
-      16,
-      17
-     ]
-    },
-    {
      "d": "2027-01-03",
      "h": [
       16,
@@ -1557,7 +1499,7 @@
    ],
    "u": "https://www.theateramfaden.de/produktion/der-sternaeugige-schaefer",
    "neu": "2026-11-27",
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -1603,7 +1545,7 @@
    ],
    "u": "https://lindenmuseum.de/gemeinsam-fantastisch/",
    "neu": "2026-11-27",
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -1666,7 +1608,7 @@
     "naturkundemuseum"
    ],
    "neu": "2026-11-28",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "u": "https://www.naturkundemuseum-bw.de/fileadmin/downloads/veranstaltungskalender/smns-veranstaltungskalender-2026-dez-jan-feb.pdf",
    "note": "Öffnungszeiten übliche Museumszeiten (Mo geschlossen); geschlossen 24./25.12., 31.12. und 1.1.",
    "skip": [
@@ -1717,7 +1659,7 @@
     "hej-levi-instagram"
    ],
    "neu": "2026-11-28",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "u": "https://tripsdrill.de/de/wildparadies/veranstaltung/winterwunderwald",
    "note": "28.11.2026–31.1.2027; Nostalgie-Fahrgeschäfte (Dampfkarussell, Dampfbahn, Kinderriesenrad) täglich Mo–Fr 11–17, Sa/So 10–17 Uhr; Verkaufsstände nur an Wochenenden und in den Ferien; Nikolaus 6./13./20.12. 16:30; Weihnachtsgeschichten 13./20.12. ab 13 Uhr. Am 24. und 31.12. nur bis 15:30 Uhr geöffnet.",
    "auto": true,
@@ -1760,7 +1702,7 @@
     "kindaling-stuttgart"
    ],
    "neu": "2026-11-28",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "u": "https://www.bga-illuminationen.de/veranstaltung/",
    "note": "Geöffnet 17.–20.12., 23.12., 25.–30.12. und 1.–6.1., jeweils 16:30–21 Uhr, letzter Einlass 20:30",
    "skip": [
@@ -2012,7 +1954,7 @@
     "lift-kinderkalender"
    ],
    "neu": "2026-11-30",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "n": "Polaris und das Geheimnis der Nacht im Planetarium",
    "a": [
     5,
@@ -2059,7 +2001,7 @@
     "lift-kinderkalender"
    ],
    "neu": "2026-11-30",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "n": "Plötzlich Astronaut – Kindershow im Planetarium",
    "a": [
     5,
@@ -2184,7 +2126,7 @@
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/der-kleine-prinz-450380",
    "px": "🎟️ Karten: 0711 650935",
    "neu": "2026-12-03",
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -2237,7 +2179,7 @@
    ],
    "u": "https://nellyspuppentheater.com/veranstaltung/die-kleine-raupe-37/",
    "neu": "2026-12-03",
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -2376,7 +2318,7 @@
    "u": "https://tredeschin.de/stucke/koenig-drosselbart",
    "px": "📅 Vorab reservieren",
    "neu": "2026-12-04",
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -2656,7 +2598,7 @@
     "stuttgart-de-veranstaltungskalender"
    ],
    "neu": "2026-12-08",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/34.stuttgarter-silvesterlauf-431937"
   },
   {
@@ -2720,20 +2662,6 @@
    ],
    "x": [
     {
-     "d": "2026-12-25",
-     "h": [
-      14.5,
-      17
-     ]
-    },
-    {
-     "d": "2026-12-25",
-     "h": [
-      19.5,
-      22
-     ]
-    },
-    {
      "d": "2026-12-26",
      "h": [
       15,
@@ -2785,10 +2713,11 @@
    "qid": [
     "lift-kinderkalender",
     "stuttgart-tourist-de",
-    "stuttgart-de-veranstaltungskalender"
+    "stuttgart-de-veranstaltungskalender",
+    "eventfinder-de"
    ],
    "neu": "2026-12-08",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "u": "https://www.mvp.de/stuttgart/veranstaltungen/drei-haselnuesse-fuer-aschenbroedel-das-musical-stuttgart/"
   },
   {
@@ -2860,7 +2789,7 @@
    ],
    "u": "https://mein-gerlingen.de/gerlingen-eisbahn/",
    "neu": "2026-12-09",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "note": "Feiertage: 24./31.12. 10–14 Uhr, 25./26.12. sowie 1./6.1. 11–20 Uhr"
   },
   {
@@ -2925,7 +2854,7 @@
     "stuttgart-de-veranstaltungskalender"
    ],
    "neu": "2026-12-10",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/leseohren-aufgeklappt-eine-geschichte-nur-fuer-dich-537214"
   },
   {
@@ -2971,7 +2900,7 @@
     "lift-kinderkalender"
    ],
    "neu": "2026-12-10",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "u": "https://www.mvp.de/stuttgart/veranstaltungen/der-loewe-lacht-ein-weihnachts-liederzirkus-theaterhaus-t2/"
   },
   {
@@ -3065,7 +2994,7 @@
     "weilimdorf-de"
    ],
    "neu": "2026-12-10",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "u": "https://www.weilimdorfer-heimatkreis.de/100-jahre-strassenbahn-in-weil-im-dorf-heimatkreis-laedt-zu-ausstellung-matinee-und-festtag-ins-alte-rathaus/"
   },
   {
@@ -3116,7 +3045,7 @@
     "theater-tredeschin"
    ],
    "neu": "2026-12-10",
-   "best": "2026-12-19",
+   "best": "2026-12-26",
    "u": "https://tredeschin.de/stucke/eine-reise-durch-die-welt-der-magie"
   },
   {
@@ -3175,7 +3104,7 @@
     "stuttgart-tourist-de"
    ],
    "neu": "2026-12-10",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "u": "https://tredeschin.de/stucke/jim-knopf-und-lukas-der-lokomotivfuehrer"
   },
   {
@@ -3219,7 +3148,7 @@
     "stuttgart-de-veranstaltungskalender"
    ],
    "neu": "2026-12-11",
-   "best": "2026-12-19",
+   "best": "2026-12-26",
    "u": "https://nellyspuppentheater.com/veranstaltung/vom-kleinen-maulwurf-der-wissen-wollte-wer-ihm-auf-den-kopf-gemacht-hat-40/"
   },
   {
@@ -3284,57 +3213,6 @@
   },
   {
    "c": "ev",
-   "n": "Herr der Diebe – Familienstück im Schauspielhaus",
-   "b": "Mitte (Schauspielhaus, Oberer Schloßgarten 6)",
-   "wo": "Schauspielhaus",
-   "ll": [
-    48.7807,
-    9.1856
-   ],
-   "t": "in",
-   "a": [
-    8,
-    10
-   ],
-   "x": [
-    {
-     "d": "2026-12-25",
-     "h": [
-      15,
-      16.5
-     ]
-    },
-    {
-     "d": "2026-12-25",
-     "h": [
-      18,
-      19.5
-     ]
-    }
-   ],
-   "hl": "Bandenabenteuer im Theater",
-   "cost": "Preise nicht angegeben (Schauspiel Stuttgart)",
-   "k": [
-    "Cornelia Funkes Roman: Bo und Prosper fliehen nach Venedig zu einer Straßenkinderbande um den maskierten Herrn der Diebe",
-    "Ca. 80 Minuten ohne Pause, danach Nachgespräch im Unteren Foyer"
-   ],
-   "chips": [
-    "Theater schauen",
-    "Mitfiebern",
-    "Geschichte erleben"
-   ],
-   "e": "Keine Altersangabe; Romanvorlage passt eher für Grundschulkinder ab 8. Vormittagsvorstellungen sind Gruppenbuchungen.",
-   "v": true,
-   "q": "schauspiel-stuttgart.de / stuttgart-tourist.de",
-   "qid": [
-    "stuttgart-tourist-de"
-   ],
-   "neu": "2026-12-12",
-   "best": "2026-12-24",
-   "u": "https://www.schauspiel-stuttgart.de/en/whats-on/a-z/the-thief-lord/"
-  },
-  {
-   "c": "ev",
    "n": "STROTMANNS Familientag – Zaubershow für Familien",
    "b": "Bad Cannstatt (Strotmanns Magic Lounge, Naststraße 41)",
    "wo": "Strotmanns Magic Lounge",
@@ -3348,13 +3226,6 @@
     10
    ],
    "x": [
-    {
-     "d": "2026-12-25",
-     "h": [
-      15,
-      17
-     ]
-    },
     {
      "d": "2027-01-06",
      "h": [
@@ -3410,7 +3281,7 @@
     "rausgegangen-de"
    ],
    "neu": "2026-12-12",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/strotmanns-familientag-504890"
   },
   {
@@ -3484,6 +3355,13 @@
       16,
       17
      ]
+    },
+    {
+     "d": "2027-01-11",
+     "h": [
+      9.75,
+      10.75
+     ]
     }
    ],
    "hl": "Märchen mit Klängen hören",
@@ -3503,7 +3381,7 @@
     "feuerbach-de"
    ],
    "neu": "2026-12-12",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "u": "https://www.feuerbach.de/aktuelles/news/2026/12/09/alle-termine-im-dezember-und-januar",
    "note": "Zweiter Termin Mo 11.01.2027, 9:45 Uhr (laut Satyagraha-Terminliste auf feuerbach.de); Anmeldung info@klotz-musik.de"
   },
@@ -3549,7 +3427,7 @@
     "lift-kinderkalender"
    ],
    "neu": "2026-12-12",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "u": "https://www.naturkundemuseum-bw.de/besuch/veranstaltungen"
   },
   {
@@ -3610,13 +3488,6 @@
     6
    ],
    "x": [
-    {
-     "d": "2026-12-25",
-     "h": [
-      9.5,
-      14
-     ]
-    },
     {
      "d": "2026-12-28",
      "h": [
@@ -3739,7 +3610,7 @@
    ],
    "u": "https://www.theater-stuttgart.de/spielplan/baba-jaga-ist-dagegen-auf-russisch/",
    "neu": "2026-12-13",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "note": "Auf Russisch; eine Vorstellung am 27.12. um 12 Uhr"
   },
   {
@@ -5216,7 +5087,7 @@
    ],
    "u": "https://tredeschin.de/spielplan",
    "neu": "2026-12-18",
-   "best": "2026-12-19"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -5257,7 +5128,7 @@
    ],
    "u": "https://www.kindaling.de/kinderkonzerte/stuttgart",
    "neu": "2026-12-18",
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -5302,7 +5173,7 @@
    ],
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/hase-hibiskus-und-der-schnupfenschnaeuz-538768",
    "neu": "2026-12-19",
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -5360,7 +5231,7 @@
     "stuttgart-tourist-de"
    ],
    "neu": "2026-12-19",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "u": "https://www.theateramfaden.de/produktion/der-hecht-hats-gesagt"
   },
   {
@@ -5372,7 +5243,7 @@
    ],
    "v": false,
    "neu": "2026-12-20",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "n": "Winter-Werkstatt im Moki-Store",
    "b": "West (Moki-Store, Schloßstraße 80)",
    "wo": "Moki-Store",
@@ -5533,7 +5404,7 @@
     "weilimdorf-de"
    ],
    "neu": "2026-12-21",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "u": "https://www.weilimdorf.de/veranstaltungen/traditionelle-waldweihnacht/"
   },
   {
@@ -5585,7 +5456,7 @@
     "lift-kinderkalender"
    ],
    "neu": "2026-12-21",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "u": "https://www.staatsgalerie.de/de/veranstaltungen/kalender/offene-werkstatt-vorbeikommen-und-mitmachen-28"
   },
   {
@@ -5784,7 +5655,7 @@
     "faz-nord"
    ],
    "neu": "2026-12-21",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/offener-treff-gedichte-fuer-wichte-537105",
    "note": "Donnerstags 10–12 Uhr außer in den Schulferien; 24.12. steht im Stadtkalender, widerspricht aber „außer in den Schulferien“ – nicht aufgenommen. Hinweis auf die Reihe aus Elternzeitung Luftballon (Dez. 2026, Foto von Nicolas)."
   },
@@ -5869,7 +5740,7 @@
    "note": "23.12.2026–08.01.2027 Mo–Fr 10–14 Uhr; geschlossen 24.–26.12., 31.12., 1.1. und 6.1. (laut Instagram). Indoorspielplatz im Obergeschoss.",
    "u": "https://www.sfz-pfaffenaecker.de/index.php?view=article&id=337:veranstaltung-drei-ein-zweizeiliger-veranstaltungstitel&catid=8",
    "neu": "2026-12-22",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "d": [
     "2026-12-23",
     "2027-01-08"
@@ -5953,7 +5824,7 @@
    ],
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/eucharistiefeier-mit-kinder-und-familiensegnung-538755",
    "neu": "2026-12-22",
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -5997,7 +5868,7 @@
    "note": "Koordinaten ungefähr",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/familiengottesdienst-mit-den-sternsingern-538670",
    "neu": "2026-12-22",
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -6041,7 +5912,7 @@
    "note": "Koordinaten ungefähr",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/familiengottesdienst-mit-den-sternsingern-539938",
    "neu": "2026-12-22",
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -6085,7 +5956,7 @@
    "note": "Endzeit im Kalender als 0:00, Dauer geschätzt; Eucharistiefeier, kein reiner Familiengottesdienst",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/st.josef-eucharistiefeier-mit-den-sternsingern-539199",
    "neu": "2026-12-22",
-   "best": "2026-12-24"
+   "best": "2026-12-26"
   },
   {
    "c": "ev",
@@ -6843,51 +6714,6 @@
   },
   {
    "c": "ev",
-   "n": "Ditzinger Weihnachtscircus auf der Glemsaue",
-   "b": "Umland (Ditzingen)",
-   "wo": "Festplatz Glemsaue Ditzingen",
-   "ll": [
-    48.8262,
-    9.0668
-   ],
-   "t": "in",
-   "a": [
-    3,
-    10
-   ],
-   "x": [
-    {
-     "d": "2026-12-25",
-     "h": [
-      15,
-      17
-     ]
-    }
-   ],
-   "hl": "Zirkus im Zelt erleben",
-   "cost": "Eintritt, Preise beim Veranstalter",
-   "k": [
-    "Weihnachtszirkus im Zelt auf dem Festplatz Glemsaue – Vorstellungen für die ganze Familie"
-   ],
-   "chips": [
-    "Zirkus",
-    "Artistik",
-    "Clowns"
-   ],
-   "e": "Kurz hinter Weilimdorf, mit Auto oder S6 bis Ditzingen gut erreichbar.",
-   "v": false,
-   "q": "LIFT Kinderkalender",
-   "qid": [
-    "lift-kinderkalender"
-   ],
-   "neu": "2026-12-24",
-   "best": "2026-12-24",
-   "u": "https://www.lift-online.de/e/ditzinger-weihnachtscircus-1542299/",
-   "note": "Im Abruf nur Do 24.12. 14 Uhr und Fr 25.12. 15 Uhr sichtbar (Liste endet am 25.12.), weitere Tage wahrscheinlich; Dauer geschätzt, Programm und Preise nicht im Abruf.",
-   "px": "🎪 Tickets vorher beim Circus klären"
-  },
-  {
-   "c": "ev",
    "n": "Miras Sternenreise im Theaterhaus",
    "b": "Feuerbach (Theaterhaus, Siemensstraße 11)",
    "wo": "Theaterhaus",
@@ -6926,7 +6752,7 @@
     "stuttgart-tourist-de"
    ],
    "neu": "2026-12-24",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "u": "https://www.theater-stuttgart.de/spielplan/baba-jaga-ist-dagegen-auf-russisch/",
    "note": "Nur Kurzeintrag 'Mi. 6.1. · 11:00 Uhr Miras Sternenreise – Theaterhaus – Kindertheater' in der Kindertheater-Liste gelesen; Altersangabe, Dauer und Inhalt nicht im Abruf – Alter und Endzeit geschätzt, beim Theaterhaus prüfen. Alter und Endzeit geschätzt, beim Theaterhaus prüfen."
   },
@@ -6970,7 +6796,7 @@
     "lift-kinderkalender"
    ],
    "neu": "2026-12-24",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "u": "https://www.lift-online.de/e/konrad-oder-das-kind-aus-der-konservenbuechse-1542432/",
    "note": "LIFT-Rubrik 'Für Schulkinder', Sa 26.12. 15 Uhr; Dauer geschätzt, weitere Termine nicht im Abruf."
   },
@@ -7010,7 +6836,7 @@
     "fellbach-jugendtechnikschule-stadtfeste"
    ],
    "neu": "2026-12-24",
-   "best": "2026-12-24",
+   "best": "2026-12-26",
    "u": "https://www.fellbach.de/de/Kultur,Genuss,Wein/Feste-und-Veranstaltungen/Veranstaltungskalender"
   },
   {
@@ -7205,6 +7031,369 @@
    ],
    "e": "Vormittagsvorstellung, auch für Kitagruppen",
    "note": "Endzeit geschätzt; dasselbe Stück auch am 24.1. in der Jungen Bühne Ludwigsburg"
+  },
+  {
+   "c": "ev",
+   "n": "Eucharistiefeier mit den Sternsingern in Salvator Giebel",
+   "b": "Weilimdorf (Giebel, Kath. Kirche Salvator, Giebelstraße 15)",
+   "wo": "Kirche Salvator",
+   "ll": [
+    48.8205,
+    9.0985
+   ],
+   "t": "in",
+   "a": [
+    0,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-06",
+     "h": [
+      9.5,
+      10.5
+     ]
+    }
+   ],
+   "hl": "Sternsinger erleben",
+   "cost": "frei",
+   "k": [
+    "Gottesdienst am Dreikönigstag mit den Sternsingern der Gemeinde Salvator in Giebel."
+   ],
+   "chips": [
+    "Sternsinger",
+    "Dreikönig",
+    "Gottesdienst",
+    "Familie"
+   ],
+   "e": "Ende auf der Seite nicht angegeben (ca. 1 Stunde angenommen). Ergänzt die Sternsinger-Aktion vom 02.01. im Gemeindehaus Salvator.",
+   "v": true,
+   "q": "stuttgart.de Veranstaltungskalender",
+   "qid": [
+    "stuttgart-de-veranstaltungskalender"
+   ],
+   "neu": "2026-12-26",
+   "best": "2026-12-26",
+   "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/salvator-eucharistiefeier-mit-den-sternsingern-539197"
+  },
+  {
+   "c": "ev",
+   "v": false,
+   "n": "Fellbacher Weihnachtscircus auf dem Festplatz Schmiden",
+   "b": "Umland (Fellbach-Schmiden, Festplatz)",
+   "wo": "Festplatz Schmiden",
+   "ll": [
+    48.8375,
+    9.2455
+   ],
+   "t": "in",
+   "a": [
+    3,
+    10
+   ],
+   "x": [
+    {
+     "d": "2026-12-26",
+     "h": [
+      16,
+      18.5
+     ]
+    }
+   ],
+   "hl": "Zirkusartisten im Zelt bestaunen",
+   "cost": "Tickets kostenpflichtig, Preise beim Veranstalter",
+   "note": "Im Abruf nur der Termin 26.12., 16 Uhr sichtbar; Ende geschätzt",
+   "k": [
+    "Weihnachtscircus im neu gestalteten Zelt mit internationalem Programm für die ganze Familie, u. a. mit Motorrad-Kugel."
+   ],
+   "chips": [
+    "Zirkus",
+    "Akrobatik",
+    "Weihnachtszeit",
+    "Show"
+   ],
+   "e": "Weitere Vorstellungstermine vor dem Besuch beim Veranstalter prüfen; Motorrad-Kugel kann für Kleine laut sein.",
+   "q": "eventfinder.de",
+   "qid": [
+    "eventfinder-de"
+   ],
+   "u": "https://www.eventfinder.de/veranstaltung/3288384/fellbacher-weihnachtscircus-in-fellbach-am-2026-12-26-um-16-00-uhr/",
+   "neu": "2026-12-26",
+   "best": "2026-12-26"
+  },
+  {
+   "c": "ev",
+   "v": true,
+   "n": "Die unendliche Geschichte im Schauspielhaus",
+   "b": "Mitte (Schauspielhaus, Oberer Schlossgarten)",
+   "wo": "Schauspielhaus",
+   "ll": [
+    48.7808,
+    9.1872
+   ],
+   "t": "in",
+   "a": [
+    7,
+    12
+   ],
+   "x": [
+    {
+     "d": "2026-12-27",
+     "h": [
+      16,
+      17.25
+     ]
+    }
+   ],
+   "hl": "Fantasiens Abenteuer miterleben",
+   "cost": "Eintritt kostenpflichtig, Preise beim Staatstheater",
+   "note": "Ab Klasse 2, ca. 1:15 Std. ohne Pause",
+   "k": [
+    "Michael Endes Klassiker um Bastian Balthasar Bux als Bühnenfassung von John von Düffel, eine Kooperation des Staatstheaters mit HMDK Stuttgart und HfMDK Frankfurt."
+   ],
+   "chips": [
+    "Theater",
+    "Fantasie",
+    "Bücherwelt",
+    "Abenteuer"
+   ],
+   "e": "Empfohlen ab Klasse 2, für Jüngere eher zu lang und düster.",
+   "q": "Schauspiel Stuttgart / eventfinder.de",
+   "qid": [
+    "eventfinder-de"
+   ],
+   "neu": "2026-12-26",
+   "best": "2026-12-26",
+   "u": "https://www.schauspiel-stuttgart.de/spielplan/a-z/die-unendliche-geschichte/"
+  },
+  {
+   "c": "ev",
+   "v": false,
+   "n": "Die Schneekönigin (auf Russisch) im Theater Atelier",
+   "b": "Ost (Theater Atelier, Stöckachstraße 55)",
+   "wo": "Theater Atelier",
+   "ll": [
+    48.7862,
+    9.1957
+   ],
+   "t": "in",
+   "a": [
+    4,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-16",
+     "h": [
+      12,
+      13.5
+     ]
+    }
+   ],
+   "hl": "Wintermärchen auf Russisch erleben",
+   "cost": "Tickets kostenpflichtig (über Reservix)",
+   "note": "In russischer Sprache; Ende geschätzt",
+   "k": [
+    "Kindertheater nach dem Märchen von der Schneekönigin in russischer Sprache auf einer der kleinsten Bühnen Stuttgarts."
+   ],
+   "chips": [
+    "Kindertheater",
+    "Märchen",
+    "Russisch",
+    "Winter"
+   ],
+   "e": "Gespielt wird auf Russisch – ideal für zweisprachige Familien.",
+   "q": "stuttgart-tourist.de / theater-stuttgart.de",
+   "qid": [
+    "stuttgart-tourist-de"
+   ],
+   "u": "https://www.theater-stuttgart.de/spielplan/die-schneekoenigin-auf-russisch-in-russischer-sprache/",
+   "neu": "2026-12-26",
+   "best": "2026-12-26"
+  },
+  {
+   "c": "ev",
+   "n": "Die weiße Jaranga – sibirisches Märchen im Theater am Faden",
+   "b": "Süd (Heslach)",
+   "wo": "Theater am Faden",
+   "ll": [
+    48.7617,
+    9.1567
+   ],
+   "t": "in",
+   "a": [
+    6,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-24",
+     "h": [
+      16,
+      17.5
+     ]
+    }
+   ],
+   "hl": "Marionetten-Märchen aus Sibirien erleben",
+   "cost": "Eintritt, Preise beim Theater (Reservierung über die Webseite)",
+   "k": [
+    "Marionettenspiel nach einem Märchen aus Tschukotka: Der kleine Säken wächst rasend schnell und reist in die obere Tundra zur schönen Tochter des Rentierzüchters Tanairgin."
+   ],
+   "chips": [
+    "Marionetten",
+    "Märchen",
+    "Theater",
+    "Winter"
+   ],
+   "e": "Spieldauer 90 Minuten mit Pause inkl. Einführung; die Seite nennt keine Altersangabe. Weiterer Termin am 30.01. um 16 Uhr.",
+   "v": true,
+   "q": "Theater am Faden",
+   "qid": [
+    "theater-am-faden"
+   ],
+   "neu": "2026-12-26",
+   "best": "2026-12-26",
+   "u": "https://www.theateramfaden.de/produktion/die-weisse-jaranga"
+  },
+  {
+   "c": "ev",
+   "n": "Hans im Glück im Theater Tredeschin",
+   "b": "Ost (Theater Tredeschin, Haußmannstraße)",
+   "wo": "Theater Tredeschin",
+   "ll": [
+    48.7838,
+    9.2018
+   ],
+   "t": "in",
+   "a": [
+    4,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-23",
+     "h": [
+      15,
+      16
+     ]
+    },
+    {
+     "d": "2027-01-24",
+     "h": [
+      15,
+      16
+     ]
+    }
+   ],
+   "hl": "Figurentheater-Märchen erleben",
+   "cost": "Eintritt, Preis beim Theater erfragen (Kinderstücke dort meist 10 €)",
+   "k": [
+    "Theaterspiel mit Figuren nach dem Grimm-Märchen vom Hans, der seinen Goldklumpen Stück für Stück eintauscht."
+   ],
+   "chips": [
+    "Figurentheater",
+    "Märchen",
+    "Theater"
+   ],
+   "e": "Ab 4 Jahren. Karten bitte vorbestellen (Tel. 0711 35887128 oder E-Mail); Theater liegt im Hinterhof.",
+   "v": true,
+   "q": "Theater Tredeschin",
+   "qid": [
+    "theater-tredeschin"
+   ],
+   "neu": "2026-12-26",
+   "best": "2026-12-26",
+   "u": "https://tredeschin.de/stucke/hans-im-glueck"
+  },
+  {
+   "c": "ev",
+   "b": "Mühlhausen (Hofen, Abenteuerspielplatz Neu-Stein-Hofen, Hartwaldstraße 150)",
+   "wo": "ABI Hofen",
+   "ll": [
+    48.8367,
+    9.2332
+   ],
+   "t": "out",
+   "a": [
+    3,
+    10
+   ],
+   "cost": "kostenlos",
+   "v": true,
+   "q": "Instagram @abi_hofen",
+   "qid": [
+    "abenteuerspielplatz-hofen-instagram"
+   ],
+   "neu": "2026-12-26",
+   "best": "2026-12-26",
+   "u": "https://www.instagram.com/p/Dguc-K5DQoY/",
+   "note": "Uhrzeit = reguläre Öffnung laut Website, Uhrzeit der Aktion nicht genannt",
+   "e": "Kinder unter 6 Jahren kommen mit einem Erwachsenen.",
+   "n": "Punsch und Stockbrot am Lagerfeuer auf dem Abenteuerspielplatz Hofen",
+   "x": [
+    {
+     "d": "2027-01-15",
+     "h": [
+      13,
+      18
+     ]
+    }
+   ],
+   "hl": "Stockbrot am Feuer backen",
+   "k": [
+    "Januaraktion auf dem ABI Hofen: Kinderpunsch und Stockbrot am Lagerfeuer, dazu Spielgelände und Tiere"
+   ],
+   "chips": [
+    "Lagerfeuer",
+    "Stockbrot",
+    "Tiere",
+    "Spielplatz"
+   ]
+  },
+  {
+   "c": "ev",
+   "b": "Mühlhausen (Hofen, Abenteuerspielplatz Neu-Stein-Hofen, Hartwaldstraße 150)",
+   "wo": "ABI Hofen",
+   "ll": [
+    48.8367,
+    9.2332
+   ],
+   "t": "out",
+   "a": [
+    3,
+    10
+   ],
+   "cost": "kostenlos",
+   "v": true,
+   "q": "Instagram @abi_hofen",
+   "qid": [
+    "abenteuerspielplatz-hofen-instagram"
+   ],
+   "neu": "2026-12-26",
+   "best": "2026-12-26",
+   "u": "https://www.instagram.com/p/Dguc-K5DQoY/",
+   "note": "Uhrzeit = reguläre Öffnung laut Website, Uhrzeit der Aktion nicht genannt",
+   "e": "Kinder unter 6 Jahren kommen mit einem Erwachsenen.",
+   "n": "Ponyspaziergang auf dem Abenteuerspielplatz Hofen",
+   "x": [
+    {
+     "d": "2027-01-16",
+     "h": [
+      11,
+      17
+     ]
+    }
+   ],
+   "hl": "Mit Ponys spazieren gehen",
+   "k": [
+    "Januaraktion auf dem ABI Hofen: Ponyspaziergang mit den Ponys des Abenteuerspielplatzes"
+   ],
+   "chips": [
+    "Ponys",
+    "Tiere",
+    "Draußen",
+    "Spielplatz"
+   ]
   }
  ],
  "radar": [
@@ -7389,13 +7578,6 @@
    "wann": "23.1. (Wobachspatzen, Wangen), 24.1. (Blau-Weiss), 6.2. (Zigeunerinsel), 7.2. (Stuttgarter Rössle, KG Rosenmontag) 2027",
    "todo": "22.12.: Wobachspatzen 23.1. neu im LWK-Kalender; Detailseiten der fünf Stuttgarter Vereine in den Abruf aufgenommen. Ab Anfang Januar Ort und Uhrzeit je Verein suchen (lwkstuttgart.de/termine), dann als Termin aufnehmen; Kursaal 31.1. und Obertürkheim 7.2. stehen schon als Termin, dort Uhrzeit ergänzen",
    "q": "lwkstuttgart.de"
-  },
-  {
-   "n": "Januarprogramm Abenteuerspielplatz Hofen",
-   "b": "Mühlhausen (Hofen, Hartwaldstraße 150)",
-   "wann": "15.1.2027 Punsch und Stockbrot am Lagerfeuer, 16.1.2027 Ponyspaziergang",
-   "todo": "Ab 26.12.2026 als Termine aufnehmen (regulär Fr 13–18 Uhr, Sa 11–17 Uhr laut Website; Uhrzeit der Aktionen nicht genannt).",
-   "q": "Instagram @abi_hofen (https://www.instagram.com/p/Dguc-K5DQoY/?img_index=3)"
   },
   {
    "n": "Himmelfahrtshocketse Waldheim Lindentäle",
