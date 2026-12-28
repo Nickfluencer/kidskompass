@@ -36,8 +36,9 @@
 .k-ric{flex:none;width:42px;height:42px;border-radius:13px;background:var(--kb);display:grid;place-items:center;font-size:1.3rem}
 .k-rt{flex:1;min-width:0;display:grid;gap:1px}
 .k-rt b{font-family:var(--display);font-weight:600;font-size:1rem;line-height:1.25;overflow-wrap:anywhere}
-.k-rt span{font-size:.82rem;color:var(--muted);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.k-rt .k-rs{color:var(--ink);font-weight:700;white-space:normal}
+.k-rt .k-ro{font-size:.92rem;line-height:1.3;color:var(--ink);font-weight:800;overflow-wrap:anywhere}
+.k-rt .k-rn{font-size:.82rem;line-height:1.3;color:var(--ort-nb);font-weight:600;overflow-wrap:anywhere}
+.k-rt .k-rs{display:flex;flex-wrap:wrap;column-gap:10px;font-size:.84rem;color:var(--ink);font-weight:700}
 .k-star{flex:none;color:var(--warn);font-size:1rem}
 .k4:not(.gem) .k-star{display:none}
 .k-chev{flex:none;color:var(--muted);font-size:.9rem;transition:transform .2s}
@@ -110,7 +111,7 @@ body:not(.newbie) .intro{display:none}
 <style>
 :root{
   /* Hell und warm: Creme als Grund, Orange als Akzent, Gelb für Auswahlfelder und draußen, Himmelblau für drinnen und aktive Knöpfe; alles weich gerundet. Eine Spalte, Satz-Filter oben, Top 3 groß, Alternativen kompakt */
-  --bg:#fffbf6; --surface:#ffffff; --ink:#3a332c; --muted:#8a7f74; --line:#f3e9dc; --cockpit:#eaf4ff; --cockpit-line:#cfe4fb;
+  --bg:#fffbf6; --surface:#ffffff; --ink:#3a332c; --muted:#8a7f74; --ort-nb:#6f655b; --line:#f3e9dc; --cockpit:#eaf4ff; --cockpit-line:#cfe4fb;
   --sage:#fff0c2; --sage-strong:#2f80c4; --peach:#ffa45c; --peach-soft:#ffe6d1; --sky:#ddeeff; --sky-strong:#2f6fa8;
   --ok:#2e7d52; --warn:#c45a1c;
   --display:"Fredoka", "Nunito", system-ui, sans-serif;
@@ -447,14 +448,14 @@ body.finding #qf,body.finding #evstate,body.finding #summary,body.finding #sub,b
 .k5-emo{font-size:2.1rem;line-height:1}
 .k5-main{min-width:0;padding:14px 14px 12px;display:flex;flex-direction:column;gap:10px}
 .k5-head{display:flex;align-items:flex-start;gap:8px}
-.k5-tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.k5-tx{min-width:0;display:flex;flex-direction:column;gap:3px}
+.k5-head h3{flex:1;min-width:0}
 .k4.k5 h3{font-size:1.16rem;line-height:1.2;color:var(--ink)}
-.k5-ort{display:flex;min-width:0;font-size:.84rem;font-weight:700;color:var(--muted)}
-.k5-wo{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.k5-bz{flex:none;white-space:nowrap}
-.k5-when{display:flex;flex-wrap:wrap;column-gap:12px;font-size:.88rem;font-weight:800;color:var(--ink)}
-.k5-when span{white-space:nowrap}
-.k5-mark{flex:none;width:44px;height:44px;margin:-8px -8px 0 0;border:0;border-radius:50%;background:none;color:var(--kf);font-size:1.3rem;line-height:1;cursor:pointer}
+/* v12: Ortsname allein und nie abgeschnitten, Stadtteil bei der Anfahrt (Variante B, entschieden 28.12.2026); gilt auch für Listen, Suche und Merkliste */
+.k5-ort{font-size:.96rem;line-height:1.3;font-weight:800;color:var(--ink);overflow-wrap:anywhere}
+.k5-when{font-size:.88rem;font-weight:800;color:var(--ink)}
+.k-bz{color:var(--ort-nb);font-weight:700}
+.k5-mark{flex:none;width:44px;height:44px;margin:-8px -8px -16px 0;border:0;border-radius:50%;background:none;color:var(--kf);font-size:1.3rem;line-height:1;cursor:pointer}
 .k5 .k-badges:empty{display:none}
 .k5 .kb{background:var(--tile);color:var(--ink)}
 .k5 .kb-day{background:var(--peach-soft);color:#7a3610}
@@ -935,11 +936,13 @@ function card(r,rank){
     ${full?srcP:warnP+srcP}
   </div>`;
   const bz=String(p.b||"").split(" (")[0], wo=p.wo||p.n;
-  const ortP=`<div class="k5-ort"><span class="k5-wo">${wo}</span>${bz&&bz!==wo?`<span class="k5-bz">&nbsp;· ${bz}</span>`:""}</div>`;
+  /* Stadtteil hinter der Anfahrt, außer er steht schon als ganzes Wort im Ortsnamen */
+  const bzIn=(" "+wo.replace(/[^\p{L}\p{N}]+/gu," ")+" ").includes(" "+bz.replace(/[^\p{L}\p{N}]+/gu," ").trim()+" ");
+  const goP=`${i.goShort}${bz&&!bzIn?` <span class="k-bz">· ${bz}</span>`:""}`;
   if(full) return `<article class="card k4 full k5 ${cat}${gem?" gem":""}" data-id="${id}">
     <div class="k5-side"><span class="k5-rank">${rank}</span><span class="k5-emo" aria-hidden="true">${emo}</span></div>
     <div class="k5-main">
-      <div class="k5-head"><div class="k5-tx"><h3>${i.hl}</h3>${ortP}<div class="k5-when"><span>🕒 ${i.wh}</span><span>${i.goShort}</span></div></div><button class="k5-mark" type="button" data-act="mark" aria-pressed="${gem}" aria-label="Merken">${gem?"★":"☆"}</button></div>
+      <div class="k5-tx"><div class="k5-head"><h3>${i.hl}</h3><button class="k5-mark" type="button" data-act="mark" aria-pressed="${gem}" aria-label="Merken">${gem?"★":"☆"}</button></div><div class="k5-ort">${wo}</div><div class="k5-when">🕒 ${i.wh}</div><div class="k5-when">${goP}</div></div>
       <div class="k-badges">${badges}</div>
       ${warnP}
       <div class="k-act k5-act"><button class="k-btn pri" type="button" data-act="share">📤 Teilen</button><a class="k-btn" href="${route}" target="_blank" rel="noopener">📍 Route</a><button class="k-btn" type="button" data-act="toggle" aria-expanded="false">Details <i>▾</i></button></div>
@@ -947,7 +950,7 @@ function card(r,rank){
     </div>
   </article>`;
   return `<article class="card k4 row ${cat}${gem?" gem":""}" data-id="${id}">
-    <button class="k-rowbtn" type="button" data-act="toggle" aria-expanded="false"><span class="k-ric" aria-hidden="true">${emo}</span><span class="k-rt"><b>${i.hl}${isNew?`<span class="k-rnew">Neu</span>`:""}</b><span>${p.n}</span><span class="k-rs">${sp?"✨ ":""}${war?"✓ ":""}${i.wh} · ${i.goShort}</span></span><span class="k-star" aria-label="gemerkt">★</span><span class="k-chev" aria-hidden="true">▾</span></button>
+    <button class="k-rowbtn" type="button" data-act="toggle" aria-expanded="false"><span class="k-ric" aria-hidden="true">${emo}</span><span class="k-rt"><b>${i.hl}${isNew?`<span class="k-rnew">Neu</span>`:""}</b><span class="k-ro">${wo}</span>${wo!==p.n?`<span class="k-rn">${p.n}</span>`:""}<span class="k-rs"><span>${war?"✓ ":""}${sp?"✨":"🕒"} ${i.wh}</span><span>${goP}</span></span></span><span class="k-star" aria-label="gemerkt">★</span><span class="k-chev" aria-hidden="true">▾</span></button>
     ${body}
   </article>`;
 }
