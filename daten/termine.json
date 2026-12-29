@@ -9,8 +9,8 @@
    "b": "Bad Cannstatt",
    "wo": "Haus der Familie",
    "ll": [
-    48.802,
-    9.217
+    48.8003,
+    9.2188
    ],
    "t": "in",
    "a": [
@@ -62,8 +62,8 @@
    "b": "Steinheim a. d. Murr",
    "wo": "Wellarium",
    "ll": [
-    48.966,
-    9.28
+    48.9735,
+    9.2676
    ],
    "t": "in",
    "a": [
@@ -134,8 +134,8 @@
    "b": "Mitte",
    "wo": "StadtPalais",
    "ll": [
-    48.779,
-    9.185
+    48.776,
+    9.1842
    ],
    "t": "in",
    "a": [
@@ -204,8 +204,8 @@
    "b": "Mitte",
    "wo": "Rathaus",
    "ll": [
-    48.7755,
-    9.179
+    48.775,
+    9.1778
    ],
    "t": "in",
    "a": [
@@ -289,7 +289,7 @@
    "wo": "Altstadt",
    "ll": [
     48.805,
-    9.214
+    9.2145
    ],
    "t": "out",
    "a": [
@@ -329,8 +329,8 @@
    "b": "Möhringen (Stage Palladium Theater)",
    "wo": "Stage Palladium",
    "ll": [
-    48.724,
-    9.157
+    48.7237,
+    9.1621
    ],
    "t": "in",
    "a": [
@@ -386,8 +386,8 @@
    "b": "Bad Cannstatt (Wilhelma)",
    "wo": "Wilhelma",
    "ll": [
-    48.8045,
-    9.2055
+    48.8041,
+    9.208
    ],
    "t": "out",
    "a": [
@@ -468,8 +468,8 @@
    "b": "West (Forststraße)",
    "wo": "Bethelkirche",
    "ll": [
-    48.7745,
-    9.1545
+    48.7786,
+    9.1591
    ],
    "t": "in",
    "a": [
@@ -532,8 +532,8 @@
    "b": "Süd (Zellerstraße)",
    "wo": "Paul-Fischer-Haus",
    "ll": [
-    48.7605,
-    9.1685
+    48.7617,
+    9.1759
    ],
    "t": "in",
    "a": [
@@ -592,8 +592,8 @@
    "b": "Mitte (Uni Campus Stadtmitte)",
    "wo": "Uni Stuttgart",
    "ll": [
-    48.7815,
-    9.1745
+    48.7826,
+    9.1748
    ],
    "t": "in",
    "a": [
@@ -634,8 +634,8 @@
    "b": "Mitte (Olgaeck)",
    "wo": "Theater am Olgaeck",
    "ll": [
-    48.7735,
-    9.1865
+    48.7732,
+    9.1867
    ],
    "t": "in",
    "a": [
@@ -688,7 +688,7 @@
    "b": "Mitte (Komödie im Marquardt)",
    "wo": "Komödie im Marquardt",
    "ll": [
-    48.7797,
+    48.7798,
     9.1787
    ],
    "t": "in",
@@ -804,8 +804,8 @@
    "b": "Mitte (Eberhardstraße)",
    "wo": "JES",
    "ll": [
-    48.7747,
-    9.176
+    48.7724,
+    9.1765
    ],
    "t": "in",
    "a": [
@@ -853,8 +853,8 @@
    "b": "Umland (Ludwigsburg)",
    "wo": "Palais Grävenitz Ludwigsburg",
    "ll": [
-    48.8963,
-    9.1918
+    48.9,
+    9.1929
    ],
    "t": "in",
    "a": [
@@ -904,8 +904,8 @@
    "b": "Mitte (Hohenheimer Straße)",
    "wo": "Kruschteltunnel",
    "ll": [
-    48.7681,
-    9.1857
+    48.7701,
+    9.1862
    ],
    "t": "in",
    "a": [
@@ -947,8 +947,8 @@
    "b": "Mitte (Schillerplatz)",
    "wo": "Junges Schloss",
    "ll": [
-    48.7771,
-    9.179
+    48.777,
+    9.1791
    ],
    "t": "in",
    "a": [
@@ -1012,8 +1012,8 @@
    "b": "Mitte (Carl-Zeiss-Planetarium)",
    "wo": "Planetarium",
    "ll": [
-    48.784,
-    9.188
+    48.7833,
+    9.1869
    ],
    "t": "in",
    "a": [
@@ -1094,8 +1094,8 @@
    "b": "Mitte (Schlossplatz)",
    "wo": "Schlossplatz",
    "ll": [
-    48.7784,
-    9.18
+    48.7783,
+    9.1806
    ],
    "t": "out",
    "a": [
@@ -1165,8 +1165,8 @@
    "b": "Feuerbach (Friedrichsbau Varieté, Siemensstr. 15)",
    "wo": "Friedrichsbau Varieté",
    "ll": [
-    48.8165,
-    9.164
+    48.8102,
+    9.1781
    ],
    "t": "in",
    "a": [
@@ -1218,8 +1218,8 @@
    "b": "Süd (Städtisches Lapidarium, Mörikestraße)",
    "wo": "Lapidarium",
    "ll": [
-    48.7652,
-    9.17
+    48.7673,
+    9.1677
    ],
    "t": "out",
    "a": [
@@ -1276,8 +1276,8 @@
    "b": "Bad Cannstatt (Cannstatter Wasen)",
    "wo": "Cannstatter Wasen",
    "ll": [
-    48.793,
-    9.219
+    48.7982,
+    9.2162
    ],
    "t": "in",
    "a": [
@@ -1316,8 +1316,8 @@
    "b": "Mitte (Carl-Zeiss-Planetarium)",
    "wo": "Planetarium",
    "ll": [
-    48.7836,
-    9.1857
+    48.7833,
+    9.1869
    ],
    "t": "in",
    "a": [
@@ -1362,8 +1362,8 @@
    "b": "Süd (Heslach)",
    "wo": "Theater am Faden",
    "ll": [
-    48.7605,
-    9.163
+    48.7608,
+    9.1507
    ],
    "t": "in",
    "a": [
@@ -1413,8 +1413,8 @@
    "b": "Nord (Museum am Löwentor / Schloss Rosenstein)",
    "wo": "Naturkundemuseum",
    "ll": [
-    48.8153,
-    9.1911
+    48.8053,
+    9.1901
    ],
    "t": "in",
    "a": [
@@ -1488,8 +1488,8 @@
    "b": "Umland (Cleebronn, Wildparadies Tripsdrill)",
    "wo": "Wildparadies Tripsdrill",
    "ll": [
-    49.0386,
-    9.0547
+    49.0288,
+    9.0493
    ],
    "t": "out",
    "a": [
@@ -1531,8 +1531,8 @@
    "b": "Umland (Nürtingen, Freibad Badstraße)",
    "wo": "Freibad Nürtingen",
    "ll": [
-    48.6303,
-    9.332
+    48.6317,
+    9.3274
    ],
    "t": "out",
    "a": [
@@ -1616,8 +1616,8 @@
    "b": "Mitte (FITZ, Eberhardstraße 61A)",
    "wo": "FITZ",
    "ll": [
-    48.7737,
-    9.1758
+    48.7727,
+    9.1763
    ],
    "t": "in",
    "a": [
@@ -1699,8 +1699,8 @@
    "b": "Vaihingen (Junge Akademie, Kupferstr. 36)",
    "wo": "Junge Akademie",
    "ll": [
-    48.727,
-    9.105
+    48.7272,
+    9.1213
    ],
    "t": "in",
    "a": [
@@ -1793,8 +1793,8 @@
    "b": "Mitte (Carl-Zeiss-Planetarium)",
    "wo": "Planetarium",
    "ll": [
-    48.784,
-    9.1866
+    48.7833,
+    9.1869
    ],
    "t": "in",
    "cost": "10 €, ermäßigt 6 €",
@@ -1847,8 +1847,8 @@
    "b": "Süd (Dreigroschentheater, Kolbstraße 4C)",
    "wo": "Dreigroschentheater",
    "ll": [
-    48.766,
-    9.168
+    48.7652,
+    9.1692
    ],
    "t": "in",
    "a": [
@@ -1893,8 +1893,8 @@
    "b": "Mitte (Theater am Olgaeck, Charlottenstraße 44)",
    "wo": "Theater am Olgaeck",
    "ll": [
-    48.7702,
-    9.1868
+    48.7732,
+    9.1867
    ],
    "t": "in",
    "a": [
@@ -1948,8 +1948,8 @@
    "b": "Umland (Asperg, Jagststraße 5)",
    "wo": "Asperg",
    "ll": [
-    48.904,
-    9.14
+    48.9025,
+    9.148
    ],
    "t": "out",
    "a": [
@@ -2027,8 +2027,8 @@
    "b": "Ost (Theater Tredeschin, Haußmannstraße)",
    "wo": "Theater Tredeschin",
    "ll": [
-    48.7838,
-    9.2008
+    48.7853,
+    9.2015
    ],
    "t": "in",
    "a": [
@@ -2097,8 +2097,8 @@
    "b": "Mitte (Linden-Museum, Hegelplatz)",
    "wo": "Linden-Museum",
    "ll": [
-    48.7802,
-    9.1695
+    48.7828,
+    9.1702
    ],
    "t": "in",
    "a": [
@@ -2141,8 +2141,8 @@
    "b": "Mitte (JES im Tagblatt-Turm, Eberhardstraße 61A)",
    "wo": "JES",
    "ll": [
-    48.7737,
-    9.1751
+    48.7724,
+    9.1765
    ],
    "t": "in",
    "a": [
@@ -2186,8 +2186,8 @@
    "b": "Umland (Waiblingen, Bürgerzentrum, An der Talaue 4)",
    "wo": "Bürgerzentrum Waiblingen",
    "ll": [
-    48.8306,
-    9.316
+    48.8318,
+    9.321
    ],
    "t": "in",
    "a": [
@@ -2231,8 +2231,8 @@
    "b": "Nord (Museum am Löwentor bzw. Schloss Rosenstein)",
    "wo": "Naturkundemuseum",
    "ll": [
-    48.8045,
-    9.199
+    48.8053,
+    9.1901
    ],
    "t": "in",
    "a": [
@@ -2297,8 +2297,8 @@
    "b": "Mitte (Kino Gloria und Treffpunkt Rotebühlplatz)",
    "wo": "Kino Gloria",
    "ll": [
-    48.7748,
-    9.1717
+    48.7802,
+    9.1792
    ],
    "t": "in",
    "a": [
@@ -2334,8 +2334,8 @@
    "b": "Weilimdorf (Lindenbachhalle / Fasanengarten)",
    "wo": "Lindenbachhalle",
    "ll": [
-    48.8085,
-    9.105
+    48.8156,
+    9.113
    ],
    "t": "out",
    "a": [
@@ -2381,8 +2381,8 @@
    "b": "Nord (Linden-Museum, Hegelplatz 1)",
    "wo": "Linden-Museum",
    "ll": [
-    48.7806,
-    9.1689
+    48.7828,
+    9.1702
    ],
    "t": "in",
    "a": [
@@ -2426,8 +2426,8 @@
    "b": "Umland (Gerlingen, Rathausplatz)",
    "wo": "Rathausplatz Gerlingen",
    "ll": [
-    48.799,
-    9.0636
+    48.7988,
+    9.0626
    ],
    "t": "out",
    "a": [
@@ -2563,8 +2563,8 @@
    "b": "Weilimdorf (Altes Rathaus, Ditzinger Straße 5)",
    "wo": "Altes Rathaus",
    "ll": [
-    48.8148,
-    9.1083
+    48.8161,
+    9.1099
    ],
    "t": "in",
    "a": [
@@ -2643,8 +2643,8 @@
    "b": "Ost (Theater Tredeschin, Haußmannstraße 134c)",
    "wo": "Theater Tredeschin",
    "ll": [
-    48.7838,
-    9.2008
+    48.7853,
+    9.2015
    ],
    "t": "in",
    "a": [
@@ -2694,8 +2694,8 @@
    "b": "Ost (Theater Tredeschin, Haußmannstraße 134c)",
    "wo": "Theater Tredeschin",
    "ll": [
-    48.7838,
-    9.2008
+    48.7853,
+    9.2015
    ],
    "t": "in",
    "a": [
@@ -2753,8 +2753,8 @@
    "b": "Mitte (Theater am Olgaeck, Charlottenstraße 44)",
    "wo": "Theater am Olgaeck",
    "ll": [
-    48.7712,
-    9.1868
+    48.7732,
+    9.1867
    ],
    "t": "in",
    "a": [
@@ -2797,8 +2797,8 @@
    "b": "Mitte (FITZ, Eberhardstraße 61A)",
    "wo": "FITZ",
    "ll": [
-    48.7745,
-    9.1745
+    48.7727,
+    9.1763
    ],
    "t": "in",
    "a": [
@@ -2854,11 +2854,11 @@
   {
    "c": "ev",
    "n": "STROTMANNS Familientag – Zaubershow für Familien",
-   "b": "Bad Cannstatt (Strotmanns Magic Lounge, Naststraße 41)",
+   "b": "Bad Cannstatt (Strotmanns Magic Lounge, Naststraße 31)",
    "wo": "Strotmanns Magic Lounge",
    "ll": [
-    48.8131,
-    9.2153
+    48.8155,
+    9.2133
    ],
    "t": "in",
    "a": [
@@ -2930,8 +2930,8 @@
    "b": "Möhringen (Stage Apollo Theater, Plieninger Straße 102)",
    "wo": "Stage Apollo Theater",
    "ll": [
-    48.7262,
-    9.1601
+    48.7223,
+    9.1625
    ],
    "t": "in",
    "a": [
@@ -2981,8 +2981,8 @@
    "b": "Feuerbach (Satyagraha-Zentrum, Scharfenschlossstraße 5)",
    "wo": "Satyagraha-Zentrum",
    "ll": [
-    48.8128,
-    9.1625
+    48.8088,
+    9.154
    ],
    "t": "in",
    "a": [
@@ -3032,8 +3032,8 @@
    "b": "Umland (Esslingen, DasNeueBlarer)",
    "wo": "DasNeueBlarer Esslingen",
    "ll": [
-    48.7425,
-    9.3085
+    48.7408,
+    9.3109
    ],
    "t": "in",
    "a": [
@@ -3076,8 +3076,8 @@
    "b": "Weilimdorf (Giebel, Mittenfeldstraße 61)",
    "wo": "SFZ Giebel",
    "ll": [
-    48.8205,
-    9.1
+    48.8053,
+    9.0907
    ],
    "t": "in",
    "a": [
@@ -3166,7 +3166,7 @@
    "wo": "Bürgerzentrum Waiblingen",
    "ll": [
     48.8318,
-    9.3155
+    9.321
    ],
    "t": "in",
    "a": [
@@ -3209,8 +3209,8 @@
    "b": "Umland (Kornwestheim, Das K, Stuttgarter Str. 65)",
    "wo": "Das K Kornwestheim",
    "ll": [
-    48.8605,
-    9.1838
+    48.8597,
+    9.1862
    ],
    "t": "in",
    "a": [
@@ -3253,8 +3253,8 @@
    "b": "Umland (Filderstadt-Bernhausen, Filharmonie, Tübinger Str. 40)",
    "wo": "Filharmonie Filderstadt",
    "ll": [
-    48.6845,
-    9.2265
+    48.6728,
+    9.2133
    ],
    "t": "in",
    "a": [
@@ -3297,8 +3297,8 @@
    "b": "Münster (Kath. Kirche St. Ottilia, Elbestraße 39)",
    "wo": "St. Ottilia",
    "ll": [
-    48.8214,
-    9.2155
+    48.8212,
+    9.2197
    ],
    "t": "in",
    "a": [
@@ -3340,8 +3340,8 @@
    "b": "Weilimdorf (Giebel, Gemeindehaus Salvator, Giebelstraße 15)",
    "wo": "Salvator Giebel",
    "ll": [
-    48.8213,
-    9.1
+    48.8045,
+    9.0897
    ],
    "t": "out",
    "a": [
@@ -3406,8 +3406,8 @@
    "b": "Umland (Ludwigsburg, Stadtbibliothek, Wilhelmstraße 9/1)",
    "wo": "Stadtbibliothek Ludwigsburg",
    "ll": [
-    48.8945,
-    9.1925
+    48.8954,
+    9.1922
    ],
    "t": "in",
    "a": [
@@ -3464,8 +3464,8 @@
    "b": "Umland (Ludwigsburg, Stadtbibliothek, Wilhelmstraße 9/1)",
    "wo": "Stadtbibliothek Ludwigsburg",
    "ll": [
-    48.8945,
-    9.1925
+    48.8954,
+    9.1922
    ],
    "t": "in",
    "a": [
@@ -3553,8 +3553,8 @@
    "b": "Münster (vor dem Kindertreff, Moselstraße 25)",
    "wo": "Kindertreff",
    "ll": [
-    48.8219,
-    9.2218
+    48.8218,
+    9.2221
    ],
    "t": "out",
    "a": [
@@ -3598,8 +3598,8 @@
    "b": "Ost (Toblerspielplatz, Strombergstraße 6)",
    "wo": "Toblerspielplatz",
    "ll": [
-    48.786,
-    9.205
+    48.7827,
+    9.2057
    ],
    "t": "out",
    "a": [
@@ -3643,8 +3643,8 @@
    "b": "Bad Cannstatt (Spielplatz August-Lämmle-Weg 20)",
    "wo": "Spielplatz August-Lämmle-Weg",
    "ll": [
-    48.8184,
-    9.2326
+    48.8183,
+    9.2332
    ],
    "t": "out",
    "a": [
@@ -3688,8 +3688,8 @@
    "b": "Untertürkheim (Spielplatz Alter Friedhof, Großglocknerstraße 53)",
    "wo": "Spielplatz Alter Friedhof",
    "ll": [
-    48.7784,
-    9.2515
+    48.7823,
+    9.2543
    ],
    "t": "out",
    "a": [
@@ -3734,7 +3734,7 @@
    "wo": "Spielplatz Wagenburgplatz",
    "ll": [
     48.7796,
-    9.1972
+    9.1973
    ],
    "t": "out",
    "a": [
@@ -3779,7 +3779,7 @@
    "wo": "Spielplatz Grüneisenanlage",
    "ll": [
     48.7735,
-    9.196
+    9.1964
    ],
    "t": "out",
    "a": [
@@ -3824,7 +3824,7 @@
    "wo": "Spielplatz Falchstraße",
    "ll": [
     48.8264,
-    9.2372
+    9.2366
    ],
    "t": "out",
    "a": [
@@ -3868,8 +3868,8 @@
    "b": "Feuerbach (Spielplatz Schelmenäcker, bei Leobener Straße 95)",
    "wo": "Spielplatz Schelmenäcker",
    "ll": [
-    48.8165,
-    9.1566
+    48.8162,
+    9.1555
    ],
    "t": "out",
    "a": [
@@ -3913,8 +3913,8 @@
    "b": "Nord (vor dem Kinder- und Jugendhaus Nord, Mittnachtstraße 20)",
    "wo": "Jugendhaus Nord",
    "ll": [
-    48.7971,
-    9.1936
+    48.7972,
+    9.1938
    ],
    "t": "out",
    "a": [
@@ -3958,8 +3958,8 @@
    "b": "Zuffenhausen (Rot, Hans-Scharoun-Platz)",
    "wo": "Hans-Scharoun-Platz",
    "ll": [
-    48.8313,
-    9.1871
+    48.8317,
+    9.1868
    ],
    "t": "out",
    "a": [
@@ -4003,8 +4003,8 @@
    "b": "Mühlhausen (Neugereut, Spielplatz Marabustraße bei Pelikanstraße 53 D)",
    "wo": "Spielplatz Marabustraße",
    "ll": [
-    48.8327,
-    9.2333
+    48.8318,
+    9.2345
    ],
    "t": "out",
    "a": [
@@ -4048,8 +4048,8 @@
    "b": "Zuffenhausen (Spielplatz Hohensteinplatz, bei Hohensteinstraße 25)",
    "wo": "Spielplatz Hohensteinplatz",
    "ll": [
-    48.8276,
-    9.1715
+    48.8283,
+    9.1712
    ],
    "t": "out",
    "a": [
@@ -4138,8 +4138,8 @@
    "b": "Botnang (Spielanlage Kauffmannstraße)",
    "wo": "Spielanlage Kauffmannstraße",
    "ll": [
-    48.7785,
-    9.1214
+    48.7783,
+    9.1223
    ],
    "t": "out",
    "a": [
@@ -4183,8 +4183,8 @@
    "b": "Stammheim (Kinder- und Jugendhaus, Marco-Polo-Weg 2A)",
    "wo": "Jugendhaus",
    "ll": [
-    48.8429,
-    9.159
+    48.8423,
+    9.1583
    ],
    "t": "in",
    "a": [
@@ -4228,8 +4228,8 @@
    "b": "Mitte (FITZ, Eberhardstraße 61A)",
    "wo": "FITZ",
    "ll": [
-    48.7737,
-    9.1745
+    48.7727,
+    9.1763
    ],
    "t": "in",
    "a": [
@@ -4282,8 +4282,8 @@
    "b": "Feuerbach (Theaterhaus, Siemensstraße 11)",
    "wo": "Theaterhaus",
    "ll": [
-    48.8189,
-    9.1699
+    48.8106,
+    9.1791
    ],
    "t": "in",
    "a": [
@@ -4355,8 +4355,8 @@
    "b": "Süd (Städtisches Lapidarium, Mörikestraße 24/1)",
    "wo": "Lapidarium",
    "ll": [
-    48.7652,
-    9.17
+    48.7673,
+    9.1677
    ],
    "t": "out",
    "a": [
@@ -4500,8 +4500,8 @@
    "b": "Umland (Waiblingen, Altstadt)",
    "wo": "Theater unterm Regenbogen Waiblingen",
    "ll": [
-    48.8322,
-    9.3168
+    48.8328,
+    9.3158
    ],
    "t": "in",
    "a": [
@@ -4544,8 +4544,8 @@
    "b": "Ost (Theater Tredeschin, Haußmannstraße)",
    "wo": "Theater Tredeschin",
    "ll": [
-    48.7838,
-    9.2008
+    48.7853,
+    9.2015
    ],
    "t": "in",
    "a": [
@@ -4595,8 +4595,8 @@
    "b": "Botnang (Liederkranzsaal)",
    "wo": "Liederkranzsaal",
    "ll": [
-    48.7787,
-    9.126
+    48.7753,
+    9.1308
    ],
    "t": "in",
    "a": [
@@ -4681,8 +4681,8 @@
    "b": "Süd (Heslach)",
    "wo": "Theater am Faden",
    "ll": [
-    48.7605,
-    9.163
+    48.7608,
+    9.1507
    ],
    "t": "in",
    "a": [
@@ -4762,8 +4762,8 @@
    "b": "Bad Cannstatt (Kursaal)",
    "wo": "Kursaal",
    "ll": [
-    48.8065,
-    9.2225
+    48.808,
+    9.2234
    ],
    "x": [
     {
@@ -4823,8 +4823,8 @@
    "b": "Mitte (Staatsgalerie, Konrad-Adenauer-Str. 30-32)",
    "wo": "Staatsgalerie",
    "ll": [
-    48.78,
-    9.187
+    48.7801,
+    9.1866
    ],
    "t": "in",
    "a": [
@@ -4867,8 +4867,8 @@
    "b": "Mitte (Jukus, Kulturareal Unterm Turm, Eberhardstraße 61A)",
    "wo": "Jukus",
    "ll": [
-    48.7748,
-    9.1763
+    48.7724,
+    9.1765
    ],
    "t": "in",
    "a": [
@@ -4911,8 +4911,8 @@
    "b": "Mitte (Jukus, Kulturareal Unterm Turm, Eberhardstraße 61A)",
    "wo": "Jukus",
    "ll": [
-    48.7748,
-    9.1763
+    48.7724,
+    9.1765
    ],
    "t": "in",
    "a": [
@@ -4955,8 +4955,8 @@
    "b": "Nord (FaZ Nord, Heilbronner Straße)",
    "wo": "FaZ Nord",
    "ll": [
-    48.7935,
-    9.1835
+    48.7941,
+    9.1818
    ],
    "t": "in",
    "a": [
@@ -5023,7 +5023,7 @@
    "b": "Plieningen (Heimatmuseum, Mönchhof)",
    "wo": "Heimatmuseum Plieningen",
    "ll": [
-    48.701,
+    48.7011,
     9.216
    ],
    "t": "in",
@@ -5070,8 +5070,8 @@
    "b": "Weilimdorf (Treffpunkt Pfaffenäcker, Kaiserslauterer Str. 14)",
    "wo": "Treffpunkt Pfaffenäcker",
    "ll": [
-    48.8132,
-    9.1247
+    48.8128,
+    9.1209
    ],
    "t": "in",
    "a": [
@@ -5147,8 +5147,8 @@
    "b": "Ost (Kath. Kirche Heilig Geist, Boslerstraße 1)",
    "wo": "Heilig Geist",
    "ll": [
-    48.7862,
-    9.2035
+    48.7878,
+    9.2144
    ],
    "t": "in",
    "a": [
@@ -5191,8 +5191,8 @@
    "b": "Sillenbuch (Heumaden, Kath. Kirche St. Thomas Morus, Korianderstraße 34)",
    "wo": "St. Thomas Morus",
    "ll": [
-    48.7268,
-    9.2178
+    48.7447,
+    9.2345
    ],
    "t": "in",
    "a": [
@@ -5235,8 +5235,8 @@
    "b": "Feuerbach (Kath. Kirche St. Josef, Oswald-Hesse-Straße 76)",
    "wo": "St. Josef",
    "ll": [
-    48.8135,
-    9.161
+    48.809,
+    9.1631
    ],
    "t": "in",
    "a": [
@@ -5279,8 +5279,8 @@
    "b": "Untertürkheim (Stadtteilbibliothek)",
    "wo": "Stadtteilbibliothek",
    "ll": [
-    48.7796,
-    9.2496
+    48.7807,
+    9.2545
    ],
    "t": "in",
    "a": [
@@ -5323,8 +5323,8 @@
    "b": "Mühlhausen (Altes Rathaus)",
    "wo": "Altes Rathaus",
    "ll": [
-    48.8417,
-    9.2302
+    48.8426,
+    9.2303
    ],
    "t": "in",
    "a": [
@@ -5543,8 +5543,8 @@
    "b": "Mitte (Schillerplatz)",
    "wo": "Junges Schloss",
    "ll": [
-    48.7771,
-    9.179
+    48.777,
+    9.1791
    ],
    "t": "in",
    "a": [
@@ -5788,8 +5788,8 @@
    "b": "Umland (Ludwigsburg)",
    "wo": "Residenzschloss Ludwigsburg",
    "ll": [
-    48.8996,
-    9.1961
+    48.8993,
+    9.196
    ],
    "t": "in",
    "a": [
@@ -5854,8 +5854,8 @@
    "b": "Umland (Ludwigsburg)",
    "wo": "Residenzschloss Ludwigsburg",
    "ll": [
-    48.8996,
-    9.1961
+    48.8993,
+    9.196
    ],
    "t": "in",
    "a": [
@@ -5913,8 +5913,8 @@
    "b": "Bad Cannstatt",
    "wo": "Turnhalle Jahn-Realschule",
    "ll": [
-    48.8035,
-    9.224
+    48.8084,
+    9.2173
    ],
    "t": "in",
    "a": [
@@ -5959,8 +5959,8 @@
    "b": "Umland (Ludwigsburg)",
    "wo": "Karlskaserne Ludwigsburg",
    "ll": [
-    48.8935,
-    9.1905
+    48.8911,
+    9.1983
    ],
    "t": "in",
    "a": [
@@ -6003,8 +6003,8 @@
    "b": "Feuerbach (Theaterhaus, Siemensstraße 11)",
    "wo": "Theaterhaus",
    "ll": [
-    48.8297,
-    9.1652
+    48.8106,
+    9.1791
    ],
    "t": "in",
    "a": [
@@ -6047,8 +6047,8 @@
    "b": "Umland (Fellbach, Guntram-Palm-Platz)",
    "wo": "Guntram-Palm-Platz Fellbach",
    "ll": [
-    48.8098,
-    9.2768
+    48.8081,
+    9.2734
    ],
    "t": "out",
    "a": [
@@ -6086,8 +6086,8 @@
    "b": "Umland (Leonberg, Stadtpark)",
    "wo": "Stadtparksee Leonberg",
    "ll": [
-    48.7975,
-    9.0125
+    48.794,
+    9.0149
    ],
    "t": "out",
    "a": [
@@ -6131,8 +6131,8 @@
    "b": "Umland (Leonberg, Altstadt)",
    "wo": "Altstadt Leonberg",
    "ll": [
-    48.8006,
-    9.0147
+    48.8015,
+    9.0152
    ],
    "t": "out",
    "a": [
@@ -6175,8 +6175,8 @@
    "b": "Mitte (FITZ, Eberhardstraße 61A)",
    "wo": "FITZ",
    "ll": [
-    48.7745,
-    9.1745
+    48.7727,
+    9.1763
    ],
    "t": "in",
    "v": true,
@@ -6234,8 +6234,8 @@
    "b": "Mitte (FITZ, Eberhardstraße 61A)",
    "wo": "FITZ",
    "ll": [
-    48.7745,
-    9.1745
+    48.7727,
+    9.1763
    ],
    "t": "in",
    "v": true,
@@ -6279,8 +6279,8 @@
    "b": "Weilimdorf (Giebel, Kath. Kirche Salvator, Giebelstraße 15)",
    "wo": "Kirche Salvator",
    "ll": [
-    48.8205,
-    9.0985
+    48.8045,
+    9.0897
    ],
    "t": "in",
    "a": [
@@ -6324,8 +6324,8 @@
    "b": "Ost (Theater Atelier, Stöckachstraße 55)",
    "wo": "Theater Atelier",
    "ll": [
-    48.7862,
-    9.1957
+    48.7923,
+    9.2026
    ],
    "t": "in",
    "a": [
@@ -6375,8 +6375,8 @@
    "b": "Süd (Heslach)",
    "wo": "Theater am Faden",
    "ll": [
-    48.7617,
-    9.1567
+    48.7608,
+    9.1507
    ],
    "t": "in",
    "a": [
@@ -6419,8 +6419,8 @@
    "b": "Ost (Theater Tredeschin, Haußmannstraße)",
    "wo": "Theater Tredeschin",
    "ll": [
-    48.7838,
-    9.2018
+    48.7853,
+    9.2015
    ],
    "t": "in",
    "a": [
@@ -6559,8 +6559,8 @@
    "b": "Feuerbach",
    "wo": "VitArena",
    "ll": [
-    48.8163,
-    9.1614
+    48.8083,
+    9.1414
    ],
    "t": "in",
    "a": [
@@ -6676,8 +6676,8 @@
    "b": "Süd",
    "wo": "Dreigroschentheater",
    "ll": [
-    48.7655,
-    9.1685
+    48.7652,
+    9.1692
    ],
    "t": "in",
    "a": [
@@ -6721,8 +6721,8 @@
    "b": "Mitte (Schillerplatz)",
    "wo": "Junges Schloss",
    "ll": [
-    48.7771,
-    9.179
+    48.777,
+    9.1791
    ],
    "t": "in",
    "a": [
@@ -6765,8 +6765,8 @@
    "b": "Mitte (Schillerplatz)",
    "wo": "Junges Schloss",
    "ll": [
-    48.7771,
-    9.179
+    48.777,
+    9.1791
    ],
    "t": "in",
    "a": [
@@ -6809,8 +6809,8 @@
    "b": "Zuffenhausen",
    "wo": "Hohensteinschule",
    "ll": [
-    48.8297,
-    9.1717
+    48.827,
+    9.1721
    ],
    "t": "in",
    "a": [
@@ -6853,8 +6853,8 @@
    "b": "West",
    "wo": "Bürgerzentrum West",
    "ll": [
-    48.7748,
-    9.1505
+    48.7753,
+    9.1553
    ],
    "t": "in",
    "a": [
@@ -6897,8 +6897,8 @@
    "b": "Feuerbach",
    "wo": "Festhalle Feuerbach",
    "ll": [
-    48.8133,
-    9.1647
+    48.8128,
+    9.1569
    ],
    "t": "in",
    "a": [
@@ -6941,8 +6941,8 @@
    "b": "West",
    "wo": "Bürgerzentrum West",
    "ll": [
-    48.7748,
-    9.1505
+    48.7753,
+    9.1553
    ],
    "t": "in",
    "a": [
@@ -6984,8 +6984,8 @@
    "b": "Weilimdorf (Stadtteilbibliothek, Löwen-Markt)",
    "wo": "Stadtteilbibliothek",
    "ll": [
-    48.8143,
-    9.1094
+    48.814,
+    9.1138
    ],
    "t": "in",
    "a": [
@@ -7076,8 +7076,8 @@
    "b": "Umland (Ditzingen, Festplatz Glemsaue)",
    "wo": "Festplatz Glemsaue",
    "ll": [
-    48.8262,
-    9.0655
+    48.8295,
+    9.0675
    ],
    "t": "in",
    "a": [
@@ -7118,8 +7118,8 @@
    "b": "Zuffenhausen (Kath. Kirche St. Antonius)",
    "wo": "St. Antonius",
    "ll": [
-    48.8318,
-    9.1695
+    48.833,
+    9.1713
    ],
    "t": "in",
    "a": [
@@ -7168,16 +7168,16 @@
   {
    "c": "ev",
    "n": "Leseohren aufgeklappt in der Stadtteilbücherei Mühlhausen",
-   "b": "Mühlhausen (Stadtteilbücherei)",
+   "b": "Mühlhausen (Neugereut, Flamingoweg 26)",
    "wo": "Stadtteilbücherei",
    "ll": [
-    48.8418,
-    9.2282
+    48.8321,
+    9.2308
    ],
    "t": "in",
    "a": [
-    2,
-    6
+    3,
+    7
    ],
    "x": [
     {
@@ -7205,9 +7205,9 @@
     "lift-kinderkalender"
    ],
    "neu": "2026-12-28",
-   "best": "2026-12-28",
+   "best": "2026-12-29",
    "u": "https://www.lift-online.de/e/leseohren-aufgeklappt-1549312/",
-   "note": "nur bei lift gefunden (Sa 09.01. 10 Uhr), Koordinaten ungefähr"
+   "note": "Anmeldung erforderlich"
   },
   {
    "c": "ev",
@@ -7215,7 +7215,7 @@
    "b": "Umland (Fellbach)",
    "wo": "Festplatz Schmiden (Fellbach)",
    "ll": [
-    48.837,
+    48.8319,
     9.257
    ],
    "t": "in",
@@ -7340,16 +7340,16 @@
   {
    "c": "ev",
    "n": "Der Schneedieb in der Stadtteilbücherei Mühlhausen",
-   "b": "Mühlhausen",
+   "b": "Mühlhausen (Neugereut, Flamingoweg 26)",
    "wo": "Stadtteilbücherei",
    "ll": [
-    48.843,
-    9.234
+    48.8321,
+    9.2308
    ],
    "t": "in",
    "a": [
-    1,
-    4
+    3,
+    7
    ],
    "x": [
     {
@@ -7377,8 +7377,9 @@
     "lift-kinderkalender"
    ],
    "neu": "2026-12-29",
-   "best": "2026-12-28",
-   "u": "https://www.lift-online.de/kinder/fuer-die-kleinsten/"
+   "best": "2026-12-29",
+   "u": "https://www.lift-online.de/kinder/fuer-die-kleinsten/",
+   "note": "Anmeldung erforderlich"
   },
   {
    "c": "ev",
@@ -7386,8 +7387,8 @@
    "b": "Münster",
    "wo": "Stadtteilbücherei",
    "ll": [
-    48.823,
-    9.215
+    48.8218,
+    9.2221
    ],
    "t": "in",
    "a": [
@@ -7429,8 +7430,8 @@
    "b": "Bad Cannstatt (Hallschlag)",
    "wo": "Otto-Riethmüller-Haus",
    "ll": [
-    48.8143,
-    9.2153
+    48.8145,
+    9.1966
    ],
    "t": "in",
    "a": [
@@ -7471,8 +7472,8 @@
    "n": "Kinderfasching des TV Zazenhausen",
    "b": "Zuffenhausen (Zazenhausen)",
    "ll": [
-    48.8525,
-    9.185
+    48.843,
+    9.1902
    ],
    "t": "in",
    "a": [
