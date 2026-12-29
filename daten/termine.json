@@ -187,9 +187,16 @@
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/lego-winter-city-535595",
    "qid": [
     "stuttgart-de-veranstaltungskalender",
-    "stadtpalais"
+    "stadtpalais",
+    "miss-talina-instagram"
    ],
-   "best": "2026-12-28"
+   "best": "2026-12-28",
+   "skip": [
+    [
+     "2026-12-31",
+     "2027-01-01"
+    ]
+   ]
   },
   {
    "c": "ev",
@@ -838,7 +845,7 @@
     "jes-instagram",
     "stuttgart-tourist-de"
    ],
-   "best": "2026-12-28"
+   "best": "2026-12-29"
   },
   {
    "c": "ev",
@@ -1936,7 +1943,7 @@
   {
    "c": "ev",
    "neu": "2026-12-03",
-   "best": "2026-12-03",
+   "best": "2026-12-29",
    "n": "Weihnachtswunderland Asperg",
    "b": "Umland (Asperg, Jagststraße 5)",
    "wo": "Asperg",
@@ -1985,7 +1992,7 @@
    },
    "hl": "Lichterwunderland bestaunen",
    "cost": "kostenlos (Spenden willkommen)",
-   "note": "Privat gestaltet; im Vorjahr täglich 17–20 Uhr, geschlossen 24./25./31.12. – Saison 2026 nicht bestätigt",
+   "note": "Privat gestaltet; laut @miss.talina (22.12.) bis 6.1. geöffnet, am 31.12. zu; Uhrzeit 17–20 Uhr aus dem Vorjahr",
    "k": [
     "Liebevoll geschmücktes Grundstück voller Lichter und Weihnachtsfiguren"
    ],
@@ -1998,10 +2005,21 @@
    "v": false,
    "q": "Instagram @miniheldenstuttgart",
    "qid": [
-    "minihelden-stuttgart-sammelposts-instagram"
+    "minihelden-stuttgart-sammelposts-instagram",
+    "miss-talina-instagram"
    ],
    "u": "https://www.instagram.com/miniheldenstuttgart/reel/DgVWgvIit9_/",
-   "auto": true
+   "auto": true,
+   "skip": [
+    [
+     "2026-12-24",
+     "2026-12-25"
+    ],
+    [
+     "2026-12-31",
+     "2026-12-31"
+    ]
+   ]
   },
   {
    "c": "ev",
@@ -2160,7 +2178,7 @@
     "jes-instagram"
    ],
    "neu": "2026-12-05",
-   "best": "2026-12-22"
+   "best": "2026-12-29"
   },
   {
    "c": "ev",
@@ -3521,10 +3539,11 @@
    "v": true,
    "q": "Instagram @mobifant_neckar_badcannstatt (Fahrplan Januar)",
    "qid": [
-    "mobifant-neckar-bad-cannstatt-fahrplan-instagram"
+    "mobifant-neckar-bad-cannstatt-fahrplan-instagram",
+    "sfz-oberturkheim-instagram"
    ],
    "neu": "2026-12-16",
-   "best": "2026-12-22",
+   "best": "2026-12-29",
    "u": "https://www.instagram.com/p/Dgr0fpml8X5/",
    "px": "🌧️ Wetterabhängig, bei Regen fällt es evtl. aus"
   },
@@ -5624,7 +5643,7 @@
    "c": "ev",
    "v": true,
    "neu": "2026-12-22",
-   "best": "2026-12-22",
+   "best": "2026-12-29",
    "n": "Winterwald-Abenteuer in Allmersbach im Tal",
    "b": "Umland (Allmersbach im Tal, Heutensbach, Spielplatz beim Schützenhaus)",
    "wo": "Heutensbach",
@@ -5672,7 +5691,7 @@
    "c": "ev",
    "v": true,
    "neu": "2026-12-22",
-   "best": "2026-12-22",
+   "best": "2026-12-29",
    "n": "Winterzauber – und was machen die Tiere? in Weissach im Tal",
    "b": "Umland (Weissach im Tal, Parkplatz bei Bruch, K 1908 Richtung Lutzenberg)",
    "wo": "Weissach im Tal",
@@ -5720,7 +5739,7 @@
    "c": "ev",
    "v": true,
    "neu": "2026-12-22",
-   "best": "2026-12-22",
+   "best": "2026-12-29",
    "n": "Alpaka-Ferientag in der Waldmühle Waiblingen",
    "b": "Umland (Waiblingen, Waldmühleweg 81/1)",
    "wo": "Waldmühle Waiblingen",
@@ -7485,6 +7504,735 @@
    ],
    "neu": "2026-12-29",
    "best": "2026-12-28"
+  },
+  {
+   "c": "ev",
+   "n": "Wichtelweg Ohmden",
+   "b": "Umland (Ohmden bei Kirchheim/Teck, Bergwald, Joseph-Azzolini-Weg)",
+   "wo": "Bergwald Ohmden",
+   "ll": [
+    48.6415,
+    9.5266
+   ],
+   "t": "out",
+   "a": [
+    2,
+    10
+   ],
+   "d": [
+    "2026-12-13",
+    "2027-01-06"
+   ],
+   "o": {
+    "0": [
+     9,
+     16
+    ],
+    "1": [
+     9,
+     16
+    ],
+    "2": [
+     9,
+     16
+    ],
+    "3": [
+     9,
+     16
+    ],
+    "4": [
+     9,
+     16
+    ],
+    "5": [
+     9,
+     16
+    ],
+    "6": [
+     9,
+     16
+    ]
+   },
+   "hl": "Wichtelhäuser im Wald suchen",
+   "cost": "kostenlos (Spenden willkommen)",
+   "note": "Besuch bei Tageslicht, bis 16 Uhr raus aus dem Wald; am 6.1. Abschluss mit Waffeln und Süßigkeiten-Wurfmaschine",
+   "k": [
+    "Rundweg von etwa 1 km mit selbst gebauten Wichtelhäusern, rund 40 Minuten mit Kindern"
+   ],
+   "chips": [
+    "Wichtel",
+    "Wald",
+    "Entdecken",
+    "Spazieren"
+   ],
+   "e": "Kurze Runde ohne Anmeldung, Parkplatz am Bergwald.",
+   "v": true,
+   "q": "wichtelweg.de (Tipp aus Instagram-Story @stzfamilie)",
+   "qid": [
+    "stz-familie-instagram"
+   ],
+   "neu": "2026-12-29",
+   "best": "2026-12-29",
+   "u": "https://wichtelweg.de/",
+   "px": "🥾 Nach Regen matschig, Trage statt Kinderwagen",
+   "auto": true
+  },
+  {
+   "c": "ev",
+   "n": "Wichtelweg Dachtel",
+   "b": "Umland (Aidlingen-Dachtel, Unterdorf)",
+   "wo": "Aidlingen-Dachtel",
+   "ll": [
+    48.6781,
+    8.855
+   ],
+   "t": "out",
+   "a": [
+    2,
+    10
+   ],
+   "d": [
+    "2026-12-13",
+    "2027-01-06"
+   ],
+   "hl": "Wichtelhäuser im Dorf entdecken",
+   "cost": "kostenlos",
+   "note": "Startpunkt und Uhrzeiten nicht genannt, vorher prüfen; Karte zeigt die Ortsmitte am Backhaus",
+   "k": [
+    "18 Stationen mit Wichtelhäusern und einer Geschichte auf etwa 1,2 km"
+   ],
+   "chips": [
+    "Wichtel",
+    "Geschichte",
+    "Entdecken",
+    "Spazieren"
+   ],
+   "e": "Kurze Runde durchs Dorf von der Dorfgemeinschaft Dachtel.",
+   "v": true,
+   "q": "Dorfgemeinschaft Dachtel / Stuttgarter Zeitung",
+   "qid": [],
+   "neu": "2026-12-29",
+   "best": "2026-12-29",
+   "u": "https://www.stuttgarter-zeitung.de/lokales/boeblingen/weihnachtlicher-rundweg-warum-in-dachtel-ploetzlich-ueberall-kleine-wichtelhaeuser-stehen-79887457.html",
+   "auto": true
+  },
+  {
+   "c": "ev",
+   "n": "flott, flott! – Mitmach-Ausstellung im Ludwigsburg Museum",
+   "b": "Umland (Ludwigsburg, Ludwigsburg Museum im MIK, Eberhardstraße 1)",
+   "wo": "Ludwigsburg Museum",
+   "ll": [
+    48.8964,
+    9.1927
+   ],
+   "t": "in",
+   "a": [
+    5,
+    10
+   ],
+   "d": [
+    "2026-10-17",
+    "2027-04-04"
+   ],
+   "o": {
+    "0": [
+     10,
+     18
+    ],
+    "2": [
+     10,
+     18
+    ],
+    "3": [
+     10,
+     18
+    ],
+    "4": [
+     10,
+     18
+    ],
+    "5": [
+     10,
+     18
+    ],
+    "6": [
+     10,
+     18
+    ]
+   },
+   "skip": [
+    [
+     "2026-12-31",
+     "2027-01-01"
+    ],
+    [
+     "2027-01-06",
+     "2027-01-06"
+    ],
+    [
+     "2027-03-26",
+     "2027-03-26"
+    ],
+    [
+     "2027-03-28",
+     "2027-03-28"
+    ]
+   ],
+   "hl": "Rennautos bauen und testen",
+   "cost": "Eintritt selbst bestimmen",
+   "note": "Laut Museum ab Grundschulalter; Zeitfenster vorher buchen; an Feiertagen zu",
+   "k": [
+    "Mitmachstationen rund um Bewegung: Parcours, Reaktionsspiele, Rennstrecke und Murmelbahn-Post"
+   ],
+   "chips": [
+    "Bauen",
+    "Murmelbahn",
+    "Parcours",
+    "Ausstellung"
+   ],
+   "e": "Drinnen, nah am Ludwigsburger Marktplatz.",
+   "v": true,
+   "q": "ludwigsburgmuseum.ludwigsburg.de (Tipp aus Instagram @stzfamilie)",
+   "qid": [
+    "stz-familie-instagram"
+   ],
+   "neu": "2026-12-29",
+   "best": "2026-12-29",
+   "u": "https://ludwigsburgmuseum.ludwigsburg.de/ausstellungen/flott-flott",
+   "px": "🧦 Dicke Socken mitbringen"
+  },
+  {
+   "c": "ev",
+   "n": "Ferienöffnung auf dem Stadtteilbauernhof Bad Cannstatt",
+   "b": "Bad Cannstatt (Stadtteilbauernhof, In den Wannenäckern 27)",
+   "wo": "Stadtteilbauernhof",
+   "ll": [
+    48.812,
+    9.2377
+   ],
+   "t": "out",
+   "a": [
+    2,
+    10
+   ],
+   "x": [
+    {
+     "d": "2026-12-29",
+     "h": [
+      9,
+      17
+     ]
+    },
+    {
+     "d": "2026-12-30",
+     "h": [
+      9,
+      17
+     ]
+    },
+    {
+     "d": "2027-01-04",
+     "h": [
+      9,
+      17
+     ]
+    },
+    {
+     "d": "2027-01-05",
+     "h": [
+      9,
+      17
+     ]
+    },
+    {
+     "d": "2027-01-07",
+     "h": [
+      9,
+      17
+     ]
+    },
+    {
+     "d": "2027-01-08",
+     "h": [
+      9,
+      17
+     ]
+    }
+   ],
+   "hl": "Schafe und Pferde besuchen",
+   "cost": "kostenlos (Spende fürs Futter willkommen)",
+   "note": "Zeiten laut Instagram; in den Schulferien samstags zu",
+   "k": [
+    "Farmalltag mit Tieren, dazu Lagerfeuer zum Aufwärmen"
+   ],
+   "chips": [
+    "Tiere",
+    "Lagerfeuer",
+    "Bauernhof",
+    "Ferien"
+   ],
+   "e": "Aufwärmen am Lagerfeuer.",
+   "v": true,
+   "q": "Instagram @stadtteilbauernhof",
+   "qid": [
+    "stadtteilbauernhof-bad-cannstatt-instagram"
+   ],
+   "neu": "2026-12-29",
+   "best": "2026-12-29",
+   "u": "https://www.instagram.com/p/DhFsTXPhf4k/"
+  },
+  {
+   "c": "ev",
+   "n": "Ferienöffnung auf der Jugendfarm Birkach",
+   "b": "Birkach (Jugendfarm, Aulendorfer Straße 50)",
+   "wo": "Jugendfarm Birkach",
+   "ll": [
+    48.7285,
+    9.2017
+   ],
+   "t": "out",
+   "a": [
+    3,
+    10
+   ],
+   "x": [
+    {
+     "d": "2026-12-29",
+     "h": [
+      14,
+      18
+     ]
+    },
+    {
+     "d": "2026-12-30",
+     "h": [
+      14,
+      18
+     ]
+    },
+    {
+     "d": "2027-01-04",
+     "h": [
+      14,
+      18
+     ]
+    }
+   ],
+   "hl": "Ziegen und Hasen besuchen",
+   "cost": "kostenlos",
+   "note": "5., 7. und 8.1.: Instagram nennt 10–18 Uhr, der Kalender der Website „geschlossen“ (Christbaumsammlung); vorher prüfen",
+   "k": [
+    "Offene Farm mit Ziegen, Pferden, Hasen und Hühnern"
+   ],
+   "chips": [
+    "Tiere",
+    "Jugendfarm",
+    "Draußen",
+    "Ferien"
+   ],
+   "e": "Mit kleinen Kindern gemeinsam über die Farm.",
+   "v": true,
+   "q": "Instagram @jugendfarm_birkach",
+   "qid": [
+    "jugendfarm-birkach-instagram"
+   ],
+   "neu": "2026-12-29",
+   "best": "2026-12-29",
+   "u": "https://www.instagram.com/p/DhQ3cCxHzKH/"
+  },
+  {
+   "c": "ev",
+   "b": "Zuffenhausen (Kinder- und Jugendfarm, Hirschsprungallee 15)",
+   "wo": "Jugendfarm Zuffenhausen",
+   "ll": [
+    48.8249,
+    9.154
+   ],
+   "cost": "kostenlos",
+   "v": true,
+   "q": "Instagram @jugi_zuffenhausen (Januarprogramm)",
+   "qid": [
+    "kinder-und-jugendfarm-zuffenhausen-instagram"
+   ],
+   "neu": "2026-12-29",
+   "best": "2026-12-29",
+   "u": "https://www.instagram.com/p/DhF4eIBBSZT/",
+   "note": "Uhrzeit = Öffnungszeit der Farm, Beginn der Aktion nicht genannt",
+   "n": "Holzwerkstatt auf der Jugendfarm Zuffenhausen",
+   "t": "in",
+   "a": [
+    6,
+    12
+   ],
+   "x": [
+    {
+     "d": "2027-01-12",
+     "h": [
+      13.5,
+      18
+     ]
+    },
+    {
+     "d": "2027-01-29",
+     "h": [
+      13.5,
+      18
+     ]
+    },
+    {
+     "d": "2027-01-30",
+     "h": [
+      13.5,
+      18
+     ]
+    }
+   ],
+   "hl": "Mit Holz basteln",
+   "k": [
+    "Basteln in der Holzwerkstatt, dazu Tiere und Farmgelände"
+   ],
+   "chips": [
+    "Holz",
+    "Werkstatt",
+    "Basteln",
+    "Tiere"
+   ],
+   "e": "Kinder ab 6 Jahren sind hier bewusst ohne Eltern unterwegs."
+  },
+  {
+   "c": "ev",
+   "b": "Zuffenhausen (Kinder- und Jugendfarm, Hirschsprungallee 15)",
+   "wo": "Jugendfarm Zuffenhausen",
+   "ll": [
+    48.8249,
+    9.154
+   ],
+   "cost": "kostenlos",
+   "v": true,
+   "q": "Instagram @jugi_zuffenhausen (Januarprogramm)",
+   "qid": [
+    "kinder-und-jugendfarm-zuffenhausen-instagram"
+   ],
+   "neu": "2026-12-29",
+   "best": "2026-12-29",
+   "u": "https://www.instagram.com/p/DhF4eIBBSZT/",
+   "note": "Uhrzeit = Öffnungszeit der Farm, Beginn der Aktion nicht genannt",
+   "n": "Schmieden auf der Jugendfarm Zuffenhausen",
+   "t": "out",
+   "a": [
+    6,
+    12
+   ],
+   "x": [
+    {
+     "d": "2027-01-13",
+     "h": [
+      13.5,
+      18
+     ]
+    }
+   ],
+   "hl": "An der Feldschmiede schmieden",
+   "k": [
+    "Schmieden an der Feldschmiede; je nach Wetter noch einmal am 23.1."
+   ],
+   "chips": [
+    "Schmieden",
+    "Feuer",
+    "Handwerk",
+    "Tiere"
+   ],
+   "e": "Kinder ab 6 Jahren sind hier bewusst ohne Eltern unterwegs."
+  },
+  {
+   "c": "ev",
+   "b": "Zuffenhausen (Kinder- und Jugendfarm, Hirschsprungallee 15)",
+   "wo": "Jugendfarm Zuffenhausen",
+   "ll": [
+    48.8249,
+    9.154
+   ],
+   "cost": "kostenlos",
+   "v": true,
+   "q": "Instagram @jugi_zuffenhausen (Januarprogramm)",
+   "qid": [
+    "kinder-und-jugendfarm-zuffenhausen-instagram"
+   ],
+   "neu": "2026-12-29",
+   "best": "2026-12-29",
+   "u": "https://www.instagram.com/p/DhF4eIBBSZT/",
+   "note": "Uhrzeit = Öffnungszeit der Farm, Beginn der Aktion nicht genannt",
+   "n": "Lagerfeuer und Stockbrot auf der Jugendfarm Zuffenhausen",
+   "t": "out",
+   "a": [
+    5,
+    12
+   ],
+   "x": [
+    {
+     "d": "2027-01-14",
+     "h": [
+      13.5,
+      18
+     ]
+    },
+    {
+     "d": "2027-01-21",
+     "h": [
+      13.5,
+      18
+     ]
+    },
+    {
+     "d": "2027-01-28",
+     "h": [
+      13.5,
+      18
+     ]
+    }
+   ],
+   "hl": "Stockbrot am Feuer backen",
+   "k": [
+    "Lagerfeuer mit Stockbrot; am 14.1. zusätzlich Pferdespaziergang nach Anmeldung"
+   ],
+   "chips": [
+    "Lagerfeuer",
+    "Stockbrot",
+    "Tiere",
+    "Draußen"
+   ],
+   "e": "Donnerstags 15:30–17:30 Uhr auch Starter Kids für 5- bis 7-Jährige, Geschwister spielen im Sandkasten."
+  },
+  {
+   "c": "ev",
+   "b": "Zuffenhausen (Kinder- und Jugendfarm, Hirschsprungallee 15)",
+   "wo": "Jugendfarm Zuffenhausen",
+   "ll": [
+    48.8249,
+    9.154
+   ],
+   "cost": "kostenlos",
+   "v": true,
+   "q": "Instagram @jugi_zuffenhausen (Januarprogramm)",
+   "qid": [
+    "kinder-und-jugendfarm-zuffenhausen-instagram"
+   ],
+   "neu": "2026-12-29",
+   "best": "2026-12-29",
+   "u": "https://www.instagram.com/p/DhF4eIBBSZT/",
+   "note": "Uhrzeit = Öffnungszeit der Farm, Beginn der Aktion nicht genannt",
+   "n": "Spieletag auf der Jugendfarm Zuffenhausen",
+   "t": "out",
+   "a": [
+    6,
+    12
+   ],
+   "x": [
+    {
+     "d": "2027-01-15",
+     "h": [
+      13.5,
+      18
+     ]
+    }
+   ],
+   "hl": "Spielen und Suppe vom Lagerfeuer",
+   "k": [
+    "Spieletag auf der Farm mit Suppe vom Lagerfeuer; Pferdespaziergang nach Anmeldung"
+   ],
+   "chips": [
+    "Spiele",
+    "Lagerfeuer",
+    "Ponys",
+    "Draußen"
+   ],
+   "e": "Kinder ab 6 Jahren sind hier bewusst ohne Eltern unterwegs."
+  },
+  {
+   "c": "ev",
+   "b": "Zuffenhausen (Kinder- und Jugendfarm, Hirschsprungallee 15)",
+   "wo": "Jugendfarm Zuffenhausen",
+   "ll": [
+    48.8249,
+    9.154
+   ],
+   "cost": "kostenlos",
+   "v": true,
+   "q": "Instagram @jugi_zuffenhausen (Januarprogramm)",
+   "qid": [
+    "kinder-und-jugendfarm-zuffenhausen-instagram"
+   ],
+   "neu": "2026-12-29",
+   "best": "2026-12-29",
+   "u": "https://www.instagram.com/p/DhF4eIBBSZT/",
+   "note": "Uhrzeit = Öffnungszeit der Farm, Beginn der Aktion nicht genannt",
+   "n": "Neujahrsparty mit Disco auf der Jugendfarm Zuffenhausen",
+   "t": "in",
+   "a": [
+    6,
+    12
+   ],
+   "x": [
+    {
+     "d": "2027-01-16",
+     "h": [
+      13.5,
+      18
+     ]
+    }
+   ],
+   "hl": "Tanzen in der Farm-Disco",
+   "k": [
+    "Neujahrsparty mit Disco, Musikwünsche der Kinder sind gefragt"
+   ],
+   "chips": [
+    "Disco",
+    "Tanzen",
+    "Party",
+    "Jugendfarm"
+   ],
+   "e": "Kinder ab 6 Jahren sind hier bewusst ohne Eltern unterwegs."
+  },
+  {
+   "c": "ev",
+   "b": "Zuffenhausen (Kinder- und Jugendfarm, Hirschsprungallee 15)",
+   "wo": "Jugendfarm Zuffenhausen",
+   "ll": [
+    48.8249,
+    9.154
+   ],
+   "cost": "kostenlos",
+   "v": true,
+   "q": "Instagram @jugi_zuffenhausen (Januarprogramm)",
+   "qid": [
+    "kinder-und-jugendfarm-zuffenhausen-instagram"
+   ],
+   "neu": "2026-12-29",
+   "best": "2026-12-29",
+   "u": "https://www.instagram.com/p/DhF4eIBBSZT/",
+   "note": "Uhrzeit = Öffnungszeit der Farm, Beginn der Aktion nicht genannt",
+   "n": "Taschenwärmer nähen auf der Jugendfarm Zuffenhausen",
+   "t": "in",
+   "a": [
+    6,
+    12
+   ],
+   "x": [
+    {
+     "d": "2027-01-19",
+     "h": [
+      13.5,
+      18
+     ]
+    }
+   ],
+   "hl": "Taschenwärmer nähen und kochen",
+   "k": [
+    "Taschenwärmer nähen und gemeinsam im Farmhaus kochen"
+   ],
+   "chips": [
+    "Nähen",
+    "Kochen",
+    "Basteln",
+    "Tiere"
+   ],
+   "e": "Kinder ab 6 Jahren sind hier bewusst ohne Eltern unterwegs."
+  },
+  {
+   "c": "ev",
+   "b": "Ost (Spielhaus, Ausweichort Metzstraße 26)",
+   "wo": "Spielhaus Metzstraße",
+   "ll": [
+    48.7919,
+    9.2017
+   ],
+   "t": "in",
+   "a": [
+    6,
+    13
+   ],
+   "v": true,
+   "q": "Instagram @spielhausstuttgart (Januarprogramm)",
+   "qid": [
+    "spielhaus-unterer-schlossgarten-instagram"
+   ],
+   "neu": "2026-12-29",
+   "best": "2026-12-29",
+   "u": "https://www.instagram.com/p/DhGFYjSlgjO/",
+   "n": "Karton-Wünsche – offener Nachmittag im Spielhaus",
+   "x": [
+    {
+     "d": "2027-01-13",
+     "h": [
+      14,
+      17
+     ]
+    }
+   ],
+   "hl": "Mit Karton basteln",
+   "cost": "",
+   "note": "Kosten nicht genannt; das Spielhaus im Schlossgarten wird saniert, die Angebote laufen in der Metzstraße",
+   "k": [
+    "Erster offener Nachmittag nach der Winterpause, Motto „Karton-Wünsche“"
+   ],
+   "chips": [
+    "Karton",
+    "Basteln",
+    "Werkstatt"
+   ],
+   "e": "Drinnen, nah am Schlossgarten."
+  },
+  {
+   "c": "ev",
+   "b": "Ost (Spielhaus, Ausweichort Metzstraße 26)",
+   "wo": "Spielhaus Metzstraße",
+   "ll": [
+    48.7919,
+    9.2017
+   ],
+   "t": "in",
+   "a": [
+    6,
+    13
+   ],
+   "v": true,
+   "q": "Instagram @spielhausstuttgart (Januarprogramm)",
+   "qid": [
+    "spielhaus-unterer-schlossgarten-instagram"
+   ],
+   "neu": "2026-12-29",
+   "best": "2026-12-29",
+   "u": "https://www.instagram.com/p/DhGFYjSlgjO/",
+   "n": "Buchkinder-Werkstatt im Spielhaus",
+   "x": [
+    {
+     "d": "2027-01-15",
+     "h": [
+      14,
+      17
+     ]
+    },
+    {
+     "d": "2027-01-29",
+     "h": [
+      14,
+      17
+     ]
+    }
+   ],
+   "hl": "Eigene Geschichten drucken",
+   "cost": "kostenlos",
+   "note": "Das Spielhaus im Schlossgarten wird saniert, die Werkstatt läuft in der Metzstraße",
+   "k": [
+    "Geschichten erfinden, malen, drucken und binden"
+   ],
+   "chips": [
+    "Drucken",
+    "Geschichten",
+    "Malen",
+    "Werkstatt"
+   ],
+   "e": "Offene Werkstatt der Buchkinder Stuttgart."
   }
  ],
  "radar": [
@@ -7732,6 +8480,41 @@
    "wann": "21.–31.1.2027",
    "todo": "24.12.: FITZ-Kinderstücke „unsichtbar“ (22.–24.1.) und „Ding.“ (27.1.) eingetragen; „Ding.“ Ludwigsburg (24.1.) steht schon. Weitere Kinderstücke anderer Spielorte bei Bedarf suchen.",
    "q": "Instagram @fitz.stuttgart"
+  },
+  {
+   "n": "Januarprogramm Jugendfarm Zuffenhausen ab 20.1.",
+   "b": "Zuffenhausen (Hirschsprungallee 15)",
+   "wann": "20. und 22.1. Murmelbahn bauen, 23.1. Baugelände oder Schmieden, 26.1. Kochen und Reiten an der Longe, 27.1. Granola machen und Lagerfeuer; je 13:30–18 Uhr",
+   "todo": "Ab 10.1.2027 als Termine übernehmen, Beleg steht schon",
+   "q": "Instagram @jugi_zuffenhausen, https://www.instagram.com/p/DhF4eIBBSZT/"
+  },
+  {
+   "n": "Januarprogramm Spielhaus ab 22.1.",
+   "b": "Ost (Metzstraße 26)",
+   "wann": "22.1. Ein Tag auf der Polizeistation, 27.1. Druckwerkstatt; je 14–17 Uhr",
+   "todo": "Ab 10.1.2027 als Termine übernehmen, Beleg steht schon",
+   "q": "Instagram @spielhausstuttgart, https://www.instagram.com/p/DhGFYjSlgjO/"
+  },
+  {
+   "n": "Offene Druckwerkstatt in den Faschingsferien im Spielhaus",
+   "b": "Ost (Metzstraße 26)",
+   "wann": "Faschingsferien 8.–12.2.2027, Mo–Fr 13–17 Uhr, kostenlos und ohne Anmeldung",
+   "todo": "Ab 20.1.2027 als Termin übernehmen (Beitrag nennt nur „Montag bis Freitag“, Ort bestätigen)",
+   "q": "Instagram @spielhausstuttgart, https://www.instagram.com/p/DhNHIiHnHz5/"
+  },
+  {
+   "n": "Familienangebote in der Heidelbeere Februar und März",
+   "b": "Obertürkheim (Heidelbeerstraße 5)",
+   "wann": "7.2. Handpuppen basteln, 17.2. Klangreise für Babys und Familien (Anmeldung), 23.3. Kreativer Frühling 15–17 Uhr",
+   "todo": "Ab Ende Januar 2027 Uhrzeiten suchen und übernehmen",
+   "q": "Instagram @sfz.heidelbeere, https://www.instagram.com/p/DhPnBcDjVfu/"
+  },
+  {
+   "n": "Breakfast Club in der Spielstadt Leonberg",
+   "b": "Umland (Leonberg)",
+   "wann": "erster Termin So 24.1.2027, Frühstück für die Großen, Spielen und Waffeln für Kinder, mit Anmeldung",
+   "todo": "Ab 10.1.2027 Uhrzeit und Preis suchen (stehen auf den Folien des Beitrags)",
+   "q": "Instagram @spielwelten_familienzeit, https://www.instagram.com/p/DhLqydAAI9B/"
   }
  ],
  "schema": {
