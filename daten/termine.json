@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:48",
+ "updated": "2026-12-29T05:50",
  "fenster_tage": 7,
  "hinweis": "events: werden auf der Seite angezeigt (Datum in x oder Zeitraum in d). radar: wiederkehrende/angekündigte Termine ohne bestätigtes Datum – werden nicht angezeigt, sondern vom täglichen Update geprüft und bei Bestätigung nach events verschoben.",
  "events": [
@@ -47,7 +47,7 @@
     "haus-der-familie-instagram",
     "rausmacherin-instagram"
    ],
-   "u_versucht": "2026-12-27",
+   "u_versucht": "2026-12-29",
    "best": "2026-12-11",
    "skip": [
     [
@@ -581,51 +581,6 @@
   },
   {
    "c": "ev",
-   "n": "Der kleine Drache Kokosnuss reist um die Welt – Live-Hörspiel",
-   "b": "Mitte (Liederhalle)",
-   "wo": "Liederhalle",
-   "ll": [
-    48.7795,
-    9.1715
-   ],
-   "t": "in",
-   "a": [
-    6,
-    10
-   ],
-   "x": [
-    {
-     "d": "2026-12-28",
-     "h": [
-      15,
-      16.5
-     ]
-    }
-   ],
-   "cost": "ab 25,95 €",
-   "note": "Kinder 6–14 nur mit erwachsener Begleitung",
-   "px": "📅 Tickets vorab",
-   "k": [
-    "Live-Hörspiel mit Musik im Mozartsaal"
-   ],
-   "chips": [
-    "Hörspiel live",
-    "Musik",
-    "Zuhören"
-   ],
-   "e": "Einlass ab 14 Uhr, Saal-Einlass 14:30 Uhr; Lichtbildausweis für alle Besucher nötig.",
-   "v": true,
-   "q": "mvp.de / Reservix",
-   "hl": "Hörspiel live erleben",
-   "u": "https://www.mvp.de/stuttgart/veranstaltungen/der-kleine-drache-kokosnuss-reist-um-die-welt-stuttgart/",
-   "qid": [
-    "lift-kinderkalender",
-    "eventfinder-de"
-   ],
-   "best": "2026-12-28"
-  },
-  {
-   "c": "ev",
    "n": "Familienkonzert mit Kuni Käpsele an der Uni Stuttgart",
    "b": "Mitte (Uni Campus Stadtmitte)",
    "wo": "Uni Stuttgart",
@@ -735,13 +690,6 @@
     10
    ],
    "x": [
-    {
-     "d": "2026-12-28",
-     "h": [
-      15,
-      16
-     ]
-    },
     {
      "d": "2026-12-29",
      "h": [
@@ -1754,13 +1702,6 @@
    ],
    "x": [
     {
-     "d": "2026-12-28",
-     "h": [
-      18.5,
-      20.5
-     ]
-    },
-    {
      "d": "2026-12-29",
      "h": [
       18.5,
@@ -2124,12 +2065,13 @@
     "theater-tredeschin",
     "lift-kinderkalender",
     "wir-im-hallschlag",
-    "stuttgart-tourist-de"
+    "stuttgart-tourist-de",
+    "hallschlag-aktuell-hak"
    ],
    "u": "https://tredeschin.de/stucke/koenig-drosselbart",
    "px": "📅 Vorab reservieren",
    "neu": "2026-12-04",
-   "best": "2026-12-27"
+   "best": "2026-12-28"
   },
   {
    "c": "ev",
@@ -2259,10 +2201,11 @@
    "hl": "Beim Konzert mitmachen",
    "u": "https://saloniker.de/kindermitmachkonzert/",
    "qid": [
-    "saloniker"
+    "saloniker",
+    "marmorsaal-weienburgpark"
    ],
    "neu": "2026-12-05",
-   "best": "2026-12-27"
+   "best": "2026-12-28"
   },
   {
    "c": "ev",
@@ -2458,52 +2401,6 @@
    "neu": "2026-12-08",
    "best": "2026-12-28",
    "u": "https://lindenmuseum.de/wie-der-rabe/"
-  },
-  {
-   "c": "ev",
-   "n": "Drei Haselnüsse für Aschenbrödel – Das Musical in der Liederhalle",
-   "b": "Mitte (Liederhalle, Hegelsaal, Berliner Platz 1-3)",
-   "wo": "Liederhalle",
-   "ll": [
-    48.7787,
-    9.1712
-   ],
-   "t": "in",
-   "a": [
-    6,
-    10
-   ],
-   "x": [
-    {
-     "d": "2026-12-28",
-     "h": [
-      14.5,
-      17
-     ]
-    }
-   ],
-   "hl": "Märchen-Musical anschauen",
-   "cost": "ab 40,49 €",
-   "k": [
-    "Bühnenmusical nach dem Filmklassiker, mit der bekannten Titelmelodie; für Jung und Alt."
-   ],
-   "chips": [
-    "Musical",
-    "Märchen",
-    "Weihnachten"
-   ],
-   "note": "Zeiten laut Ticketportal (Stand 1.12.), Ende geschätzt; nachmittags besser für Kinder",
-   "v": true,
-   "q": "LIFT-Kinderkalender, stuttgart-tourist.de",
-   "qid": [
-    "lift-kinderkalender",
-    "stuttgart-tourist-de",
-    "stuttgart-de-veranstaltungskalender",
-    "eventfinder-de"
-   ],
-   "neu": "2026-12-08",
-   "best": "2026-12-28",
-   "u": "https://www.mvp.de/stuttgart/veranstaltungen/drei-haselnuesse-fuer-aschenbroedel-das-musical-stuttgart/"
   },
   {
    "c": "ev",
@@ -3053,10 +2950,11 @@
    "v": true,
    "q": "stuttgart.de Veranstaltungskalender",
    "qid": [
-    "stuttgart-de-veranstaltungskalender"
+    "stuttgart-de-veranstaltungskalender",
+    "eventfinder-de"
    ],
    "neu": "2026-12-12",
-   "best": "2026-12-21",
+   "best": "2026-12-28",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/der-nussknacker-grand-classic-ballet-die-traditionelle-wintertournee-530750"
   },
   {
@@ -3147,10 +3045,11 @@
    "v": true,
    "q": "saloniker.de",
    "qid": [
-    "saloniker"
+    "saloniker",
+    "marmorsaal-weienburgpark"
    ],
    "neu": "2026-12-12",
-   "best": "2026-12-27",
+   "best": "2026-12-28",
    "u": "https://saloniker.de/kindermitmachkonzert/"
   },
   {
@@ -3168,13 +3067,6 @@
     6
    ],
    "x": [
-    {
-     "d": "2026-12-28",
-     "h": [
-      9.5,
-      14
-     ]
-    },
     {
      "d": "2026-12-29",
      "h": [
@@ -5446,7 +5338,7 @@
     "vereine-muhlhausen-monchfeld-freiberg"
    ],
    "neu": "2026-12-22",
-   "best": "2026-12-22",
+   "best": "2026-12-28",
    "u": "https://www.bv-muehlhausen.de/veranstaltungen/",
    "note": "Alter geschätzt (frühere VHS-Kinderkurse dort 5–8 J.); Ende unbekannt; nicht bei stuttgart.de gefunden (Abruf + 1 WebSearch); Ende geschätzt"
   },
@@ -6658,13 +6550,6 @@
    ],
    "x": [
     {
-     "d": "2026-12-28",
-     "h": [
-      9.75,
-      14
-     ]
-    },
-    {
      "d": "2026-12-29",
      "h": [
       9.75,
@@ -7304,6 +7189,302 @@
    "best": "2026-12-28",
    "u": "https://www.lift-online.de/e/leseohren-aufgeklappt-1549312/",
    "note": "nur bei lift gefunden (Sa 09.01. 10 Uhr), Koordinaten ungefähr"
+  },
+  {
+   "c": "ev",
+   "n": "Fellbacher Weihnachtscircus auf dem Festplatz Schmiden",
+   "b": "Umland (Fellbach)",
+   "wo": "Festplatz Schmiden (Fellbach)",
+   "ll": [
+    48.837,
+    9.257
+   ],
+   "t": "in",
+   "a": [
+    3,
+    10
+   ],
+   "x": [
+    {
+     "d": "2026-12-29",
+     "h": [
+      16,
+      18
+     ]
+    },
+    {
+     "d": "2026-12-30",
+     "h": [
+      16,
+      18
+     ]
+    },
+    {
+     "d": "2026-12-31",
+     "h": [
+      16,
+      18
+     ]
+    },
+    {
+     "d": "2027-01-01",
+     "h": [
+      16,
+      18
+     ]
+    },
+    {
+     "d": "2027-01-02",
+     "h": [
+      16,
+      18
+     ]
+    },
+    {
+     "d": "2027-01-03",
+     "h": [
+      16,
+      18
+     ]
+    },
+    {
+     "d": "2027-01-04",
+     "h": [
+      16,
+      18
+     ]
+    },
+    {
+     "d": "2027-01-05",
+     "h": [
+      16,
+      18
+     ]
+    },
+    {
+     "d": "2027-01-06",
+     "h": [
+      16,
+      18
+     ]
+    },
+    {
+     "d": "2027-01-07",
+     "h": [
+      16,
+      18
+     ]
+    },
+    {
+     "d": "2027-01-08",
+     "h": [
+      16,
+      18
+     ]
+    },
+    {
+     "d": "2027-01-09",
+     "h": [
+      16,
+      18
+     ]
+    },
+    {
+     "d": "2027-01-10",
+     "h": [
+      16,
+      18
+     ]
+    }
+   ],
+   "cost": "Tickets ab ca. 18 € (01.01./09.01. ab ca. 10 €, 10.01. ab ca. 6 €), Kinderpreise nicht angegeben",
+   "k": [
+    "Weihnachtscircus im beheizten Zelt, täglich 16 Uhr bis 10.01.2027",
+    "rund zwei Stunden Show für die ganze Familie, Tickets über Eventim"
+   ],
+   "chips": [
+    "Zirkus",
+    "Artistik",
+    "Show"
+   ],
+   "e": "Klassischer Zirkusnachmittag in den Ferien, nah an Stuttgart, mit günstigeren Tickets an einzelnen Tagen.",
+   "hl": "Artisten in der Manege staunen",
+   "v": false,
+   "q": "eventfinder.de / mvp.de Veranstaltungsseite",
+   "qid": [
+    "eventfinder-de"
+   ],
+   "neu": "2026-12-29",
+   "best": "2026-12-28",
+   "u": "https://www.mvp.de/baden-wuerttemberg/veranstaltungen/fellbacher-weihnachtscircus-festplatz-schmiden-fellbach/"
+  },
+  {
+   "c": "ev",
+   "n": "Der Schneedieb in der Stadtteilbücherei Mühlhausen",
+   "b": "Mühlhausen",
+   "wo": "Stadtteilbücherei",
+   "ll": [
+    48.843,
+    9.234
+   ],
+   "t": "in",
+   "a": [
+    1,
+    4
+   ],
+   "x": [
+    {
+     "d": "2027-01-12",
+     "h": [
+      15,
+      16
+     ]
+    }
+   ],
+   "cost": "keine Angabe",
+   "k": [
+    "Vorlese-/Bilderbuchtermin für die Kleinsten in der Stadtteilbücherei"
+   ],
+   "chips": [
+    "Vorlesen",
+    "Bilderbuch",
+    "Bücherei"
+   ],
+   "e": "Kurzer Bücherei-Termin für Kleinkinder, gut mit Ausleihen zu verbinden.",
+   "hl": "Wintergeschichte zuhören",
+   "v": false,
+   "q": "lift Kinderkalender",
+   "qid": [
+    "lift-kinderkalender"
+   ],
+   "neu": "2026-12-29",
+   "best": "2026-12-28",
+   "u": "https://www.lift-online.de/kinder/fuer-die-kleinsten/"
+  },
+  {
+   "c": "ev",
+   "n": "Ginpuin – Auf der Suche nach dem großen Glück in der Stadtteilbücherei Münster",
+   "b": "Münster",
+   "wo": "Stadtteilbücherei",
+   "ll": [
+    48.823,
+    9.215
+   ],
+   "t": "in",
+   "a": [
+    1,
+    4
+   ],
+   "x": [
+    {
+     "d": "2027-01-12",
+     "h": [
+      15.5,
+      16.5
+     ]
+    }
+   ],
+   "cost": "keine Angabe",
+   "k": [
+    "Vorlese-/Bilderbuchtermin für die Kleinsten in der Stadtteilbücherei Münster"
+   ],
+   "chips": [
+    "Vorlesen",
+    "Bilderbuch",
+    "Bücherei"
+   ],
+   "e": "Kurzer Bücherei-Termin für Kleinkinder im Stadtteil.",
+   "hl": "Pinguin-Geschichte zuhören",
+   "v": false,
+   "q": "lift Kinderkalender",
+   "qid": [
+    "lift-kinderkalender"
+   ],
+   "neu": "2026-12-29",
+   "best": "2026-12-28",
+   "u": "https://www.lift-online.de/kinder/fuer-die-kleinsten/"
+  },
+  {
+   "c": "ev",
+   "n": "Otto-Open: Kinderfasching mit den Tanzmäusen des TV Aldingen",
+   "b": "Bad Cannstatt (Hallschlag)",
+   "wo": "Otto-Riethmüller-Haus",
+   "ll": [
+    48.8143,
+    9.2153
+   ],
+   "t": "in",
+   "a": [
+    3,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-30",
+     "h": [
+      14.5,
+      18
+     ]
+    }
+   ],
+   "cost": "Preis beim Veranstalter erfragen",
+   "k": [
+    "Faschingsparty für Kinder im Otto-Riethmüller-Haus mit den Tanzmäusen des TV Aldingen"
+   ],
+   "chips": [
+    "Verkleiden",
+    "Tanzen",
+    "Faschingsparty"
+   ],
+   "e": "Stadtteil-Faschingsparty, Sigmund-Lindauer-Weg 37.",
+   "hl": "Verkleiden und tanzen",
+   "v": false,
+   "q": "wir-im-hallschlag.de Veranstaltungen",
+   "qid": [
+    "hallschlag-aktuell-hak"
+   ],
+   "neu": "2026-12-29",
+   "best": "2026-12-28",
+   "u": "https://www.wir-im-hallschlag.de/en/veranstaltungen/"
+  },
+  {
+   "c": "ev",
+   "n": "Kinderfasching des TV Zazenhausen",
+   "b": "Zuffenhausen (Zazenhausen)",
+   "ll": [
+    48.8525,
+    9.185
+   ],
+   "t": "in",
+   "a": [
+    2,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-02-05",
+     "h": null
+    }
+   ],
+   "cost": "Preis beim Veranstalter erfragen",
+   "note": "Uhrzeit und Ort noch nicht veröffentlicht – vorher beim TV Zazenhausen nachfragen",
+   "k": [
+    "Kinderfasching des Turnvereins Zazenhausen im Stadtteil"
+   ],
+   "chips": [
+    "Verkleiden",
+    "Feiern",
+    "Spiele"
+   ],
+   "e": "Kleiner Stadtteil-Fasching, gut für Familien aus dem Stuttgarter Norden.",
+   "hl": "Verkleiden und feiern",
+   "v": false,
+   "q": "bv-zazenhausen.de Termine",
+   "qid": [
+    "burgerverein-zazenhausen"
+   ],
+   "neu": "2026-12-29",
+   "best": "2026-12-28"
   }
  ],
  "radar": [
