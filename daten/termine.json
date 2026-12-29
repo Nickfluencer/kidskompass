@@ -8234,6 +8234,56 @@
     "Werkstatt"
    ],
    "e": "Offene Werkstatt der Buchkinder Stuttgart."
+  },
+  {
+   "c": "ev",
+   "n": "Kochen und Basteln (inklusiv) im Quartiershaus Kitz 7",
+   "b": "Feuerbach (Quartiershaus Kitz 7, Kitzbüheler Weg 7)",
+   "wo": "Quartiershaus Kitz 7",
+   "ll": [
+    48.8098,
+    9.1487
+   ],
+   "t": "in",
+   "a": [
+    3,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-09",
+     "h": [
+      11,
+      14
+     ]
+    },
+    {
+     "d": "2027-01-23",
+     "h": [
+      11,
+      14
+     ]
+    }
+   ],
+   "hl": "Gemeinsam kochen und basteln",
+   "cost": "Preis nicht angegeben",
+   "note": "Offenes, inklusives Angebot für alle im Quartier (Quartiersarbeit „Feuerbacher Balkon“ der Ev. Kirchengemeinde Feuerbach mit Feuerbacher Stiftung „Zeit für Menschen“ und MuT); Kinder und Alter nicht ausdrücklich genannt.",
+   "k": [
+    "Gemeinsam kochen und basteln im Quartiershaus, offen für alle"
+   ],
+   "chips": [
+    "Kochen",
+    "Basteln",
+    "Inklusiv"
+   ],
+   "e": "Nachbarschaftstreff mitten im Quartier am Wiener Platz",
+   "v": true,
+   "q": "Instagram @wir.sind.feuerbach",
+   "qid": [
+    "wir-sind-feuerbach-stadtteil-account-instagram"
+   ],
+   "neu": "2026-12-29",
+   "best": "2026-12-29"
   }
  ],
  "radar": [
