@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:49",
+ "updated": "2026-12-30T13:47",
  "fenster_tage": 7,
  "hinweis": "events: werden auf der Seite angezeigt (Datum in x oder Zeitraum in d). radar: wiederkehrende/angekündigte Termine ohne bestätigtes Datum – werden nicht angezeigt, sondern vom täglichen Update geprüft und bei Bestätigung nach events verschoben.",
  "events": [
@@ -8646,6 +8646,50 @@
    "best": "2026-12-30",
    "u": "https://www.lwkstuttgart.de/termine/kinderfasching-cvb-wobachspatzen-60-e-v,276.html",
    "note": "Ende geschätzt; Koordinaten ungefähr nach Adresse Im Aurain 3, 74321 Bietigheim-Bissingen"
+  },
+  {
+   "c": "ev",
+   "n": "Leseohren-Nachmittag im Bürgertreff Gablenberg",
+   "b": "Ost (Gablenberg)",
+   "wo": "Bürgertreff Gablenberg",
+   "ll": [
+    48.7813,
+    9.2075
+   ],
+   "t": "in",
+   "a": [
+    3,
+    6
+   ],
+   "x": [
+    {
+     "d": "2027-01-31",
+     "h": [
+      15,
+      16.5
+     ]
+    }
+   ],
+   "hl": "Geschichten zuhören",
+   "cost": "Preis nicht angegeben",
+   "k": [
+    "Vorlese-Nachmittag für Kinder im Bürgertreff",
+    "Wagenburgstraße 148C"
+   ],
+   "chips": [
+    "Vorlesen",
+    "Bücher",
+    "Zuhören"
+   ],
+   "e": "Kleiner Stadtteiltreff mit Café-Atmosphäre.",
+   "v": true,
+   "q": "Instagram @burgertreff.gablenberg_ev (Januarprogramm 2027)",
+   "qid": [
+    "buergertreff-gablenberg-instagram"
+   ],
+   "neu": "2026-12-30",
+   "best": "2026-12-30",
+   "note": "Alter 3–6 J. wie bei früheren Leseohren-Sonntagen; Stecknadel ungefähr (gegenüber Laboratorium, Nr. 147), noch per Google Maps bestätigen"
   }
  ],
  "radar": [
