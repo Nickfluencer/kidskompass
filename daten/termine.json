@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:50",
+ "updated": "2026-12-30T05:49",
  "fenster_tage": 7,
  "hinweis": "events: werden auf der Seite angezeigt (Datum in x oder Zeitraum in d). radar: wiederkehrende/angekündigte Termine ohne bestätigtes Datum – werden nicht angezeigt, sondern vom täglichen Update geprüft und bei Bestätigung nach events verschoben.",
  "events": [
@@ -190,7 +190,7 @@
     "stadtpalais",
     "miss-talina-instagram"
    ],
-   "best": "2026-12-28",
+   "best": "2026-12-30",
    "skip": [
     [
      "2026-12-31",
@@ -378,7 +378,7 @@
     "stuttgart-tourist-de",
     "eventfinder-de"
    ],
-   "best": "2026-12-28"
+   "best": "2026-12-30"
   },
   {
    "c": "ev",
@@ -460,7 +460,7 @@
     "stuttgart-tourist-de",
     "stuttgarter-zeitung-familie"
    ],
-   "best": "2026-12-28"
+   "best": "2026-12-30"
   },
   {
    "c": "ev",
@@ -524,7 +524,7 @@
    "qid": [
     "rausmacherin-instagram"
    ],
-   "best": "2026-12-27"
+   "best": "2026-12-30"
   },
   {
    "c": "ev",
@@ -584,7 +584,7 @@
     "ev-kirchengemeinde-markus-haigst",
     "rausmacherin-instagram"
    ],
-   "best": "2026-12-28"
+   "best": "2026-12-30"
   },
   {
    "c": "ev",
@@ -698,13 +698,6 @@
    ],
    "x": [
     {
-     "d": "2026-12-29",
-     "h": [
-      15,
-      16
-     ]
-    },
-    {
      "d": "2026-12-30",
      "h": [
       15,
@@ -796,56 +789,7 @@
     "schauspielbuehnen-komoedie-im-marquardt",
     "stuttgart-tourist-de"
    ],
-   "best": "2026-12-28"
-  },
-  {
-   "c": "ev",
-   "n": "Nils Holgersson im JES",
-   "b": "Mitte (Eberhardstraße)",
-   "wo": "JES",
-   "ll": [
-    48.7724,
-    9.1765
-   ],
-   "t": "in",
-   "a": [
-    8,
-    12
-   ],
-   "x": [
-    {
-     "d": "2026-12-29",
-     "h": [
-      15,
-      16.17
-     ]
-    }
-   ],
-   "hl": "Mit den Wildgänsen reisen",
-   "cost": "Kinder 7 €, Erwachsene 12 €",
-   "note": "20.12. ausverkauft; weitere Termine 26., 27. und 29.12.",
-   "k": [
-    "Musikalischer Roadtrip nach Selma Lagerlöf, 70 Minuten, ab 8 Jahren"
-   ],
-   "chips": [
-    "Theater schauen",
-    "Musik hören",
-    "Abenteuer erleben"
-   ],
-   "e": "Viele Dezember-Termine ausverkauft – früh buchen.",
-   "v": true,
-   "q": "jes-stuttgart.de",
-   "u": "https://www.jes-stuttgart.de/nils-holgersson/",
-   "px": "🎟️ 27.12. ausverkauft (Stand 27.12.)",
-   "qid": [
-    "jes-junges-ensemble-stuttgart",
-    "lift-kinderkalender",
-    "raus-mit-uns-de",
-    "raus-mit-uns-wochen-sammelpost-instagram",
-    "jes-instagram",
-    "stuttgart-tourist-de"
-   ],
-   "best": "2026-12-29"
+   "best": "2026-12-30"
   },
   {
    "c": "ev",
@@ -1022,13 +966,6 @@
    ],
    "x": [
     {
-     "d": "2026-12-29",
-     "h": [
-      11.5,
-      12.5
-     ]
-    },
-    {
      "d": "2026-12-30",
      "h": [
       11.5,
@@ -1086,7 +1023,7 @@
     "planetarium",
     "stuttgart-tourist-de"
    ],
-   "best": "2026-12-28"
+   "best": "2026-12-30"
   },
   {
    "c": "ev",
@@ -1127,7 +1064,7 @@
    "note": "täglich 11–22:30 Uhr, letzter Einlass 21:30; Feiertage: 24.12. 11–15, 25.–27.12. 12–18, ab 28.12. 11–21, Silvester 11–15, Neujahr 11–18, 6.1. 11–18 Uhr; wetterbedingte Änderungen möglich",
    "px": "🛼 Kinder unter 6 frei, müssen aber sicher auf den Beinen sein",
    "neu": "2026-11-22",
-   "best": "2026-12-28",
+   "best": "2026-12-30",
    "o": {
     "0": [
      11,
@@ -1266,7 +1203,7 @@
    "u": "https://www.lapidarium-stuttgart.de/winterlichter-im-lapidarium/",
    "px": "🔦 Taschenlampe mitbringen, Wege teils unbefestigt",
    "neu": "2026-11-24",
-   "best": "2026-12-28",
+   "best": "2026-12-30",
    "note": "Öffentliche Laternenführungen 17:30–18:30 Uhr am 19.12., 2.1., 9.1. und 16.1. (26.12. abgesagt); Laternen begrenzt vor Ort ausleihbar, eigene Laterne/Taschenlampe mitbringen; feste Schuhe."
   },
   {
@@ -1307,53 +1244,7 @@
    ],
    "u": "https://www.stuttgart-tourist.de/en/e-weltweihnachtscircus-20262027",
    "neu": "2026-11-27",
-   "best": "2026-12-28"
-  },
-  {
-   "c": "ev",
-   "v": true,
-   "n": "Armstrong – Mausreise zum Mond im Planetarium",
-   "b": "Mitte (Carl-Zeiss-Planetarium)",
-   "wo": "Planetarium",
-   "ll": [
-    48.7833,
-    9.1869
-   ],
-   "t": "in",
-   "a": [
-    4,
-    9
-   ],
-   "x": [
-    {
-     "d": "2026-12-29",
-     "h": [
-      10,
-      11
-     ]
-    }
-   ],
-   "hl": "Mondreise im Kuppelkino",
-   "cost": "6–10 €",
-   "note": "Weitere Termine 18., 23. und 29.12.",
-   "k": [
-    "Fulldome-Kindershow nach dem Bilderbuch „Armstrong“ über eine Maus, die zum Mond will"
-   ],
-   "chips": [
-    "Weltall",
-    "Planetarium",
-    "Bilderbuch"
-   ],
-   "e": "Für 4- bis 9-Jährige, Reservierung empfohlen.",
-   "q": "stuttgart.de Veranstaltungskalender",
-   "qid": [
-    "stuttgart-de-veranstaltungskalender",
-    "planetarium",
-    "lift-kinderkalender"
-   ],
-   "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/armstrong-die-abenteuerliche-reise-einer-maus-zum-mond-527957",
-   "neu": "2026-11-27",
-   "best": "2026-12-28"
+   "best": "2026-12-30"
   },
   {
    "c": "ev",
@@ -1405,7 +1296,7 @@
    ],
    "u": "https://www.theateramfaden.de/produktion/der-sternaeugige-schaefer",
    "neu": "2026-11-27",
-   "best": "2026-12-27"
+   "best": "2026-12-30"
   },
   {
    "c": "ev",
@@ -1468,7 +1359,7 @@
     "naturkundemuseum"
    ],
    "neu": "2026-11-28",
-   "best": "2026-12-28",
+   "best": "2026-12-30",
    "u": "https://www.naturkundemuseum-bw.de/fileadmin/downloads/veranstaltungskalender/smns-veranstaltungskalender-2026-dez-jan-feb.pdf",
    "note": "Öffnungszeiten übliche Museumszeiten (Mo geschlossen); geschlossen 24./25.12., 31.12. und 1.1.",
    "skip": [
@@ -1519,7 +1410,7 @@
     "hej-levi-instagram"
    ],
    "neu": "2026-11-28",
-   "best": "2026-12-28",
+   "best": "2026-12-30",
    "u": "https://tripsdrill.de/de/wildparadies/veranstaltung/winterwunderwald",
    "note": "28.11.2026–31.1.2027; Nostalgie-Fahrgeschäfte (Dampfkarussell, Dampfbahn, Kinderriesenrad) täglich Mo–Fr 11–17, Sa/So 10–17 Uhr; Verkaufsstände nur an Wochenenden und in den Ferien; Nikolaus 6./13./20.12. 16:30; Weihnachtsgeschichten 13./20.12. ab 13 Uhr. Am 24. und 31.12. nur bis 15:30 Uhr geöffnet.",
    "auto": true,
@@ -1562,7 +1453,7 @@
     "kindaling-stuttgart"
    ],
    "neu": "2026-11-28",
-   "best": "2026-12-28",
+   "best": "2026-12-30",
    "u": "https://www.bga-illuminationen.de/veranstaltung/",
    "note": "Geöffnet 17.–20.12., 23.12., 25.–30.12. und 1.–6.1., jeweils 16:30–21 Uhr, letzter Einlass 20:30",
    "skip": [
@@ -1626,13 +1517,6 @@
    ],
    "x": [
     {
-     "d": "2026-12-29",
-     "h": [
-      15,
-      16
-     ]
-    },
-    {
      "d": "2026-12-30",
      "h": [
       15,
@@ -1690,7 +1574,7 @@
     "lift-kinderkalender"
    ],
    "neu": "2026-11-29",
-   "best": "2026-12-28",
+   "best": "2026-12-30",
    "px": "🎟️ 29.12. ausverkauft (Stand 24.12.)"
   },
   {
@@ -1708,13 +1592,6 @@
     10
    ],
    "x": [
-    {
-     "d": "2026-12-29",
-     "h": [
-      18.5,
-      20.5
-     ]
-    },
     {
      "d": "2026-12-30",
      "h": [
@@ -1786,7 +1663,7 @@
     "stuttgart-tourist-de"
    ],
    "neu": "2026-11-29",
-   "best": "2026-12-28"
+   "best": "2026-12-30"
   },
   {
    "c": "ev",
@@ -1885,7 +1762,7 @@
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/der-kleine-prinz-450380",
    "px": "🎟️ Karten: 0711 650935",
    "neu": "2026-12-03",
-   "best": "2026-12-27"
+   "best": "2026-12-30"
   },
   {
    "c": "ev",
@@ -2087,9 +1964,9 @@
     "hallschlag-aktuell-hak"
    ],
    "u": "https://tredeschin.de/stucke/koenig-drosselbart",
-   "px": "📅 Vorab reservieren",
+   "px": "🎟️ 31.12. ausverkauft (Stand 30.12.)",
    "neu": "2026-12-04",
-   "best": "2026-12-28"
+   "best": "2026-12-30"
   },
   {
    "c": "ev",
@@ -2241,20 +2118,6 @@
    ],
    "x": [
     {
-     "d": "2026-12-29",
-     "h": [
-      11,
-      12
-     ]
-    },
-    {
-     "d": "2026-12-29",
-     "h": [
-      14,
-      15
-     ]
-    },
-    {
      "d": "2026-12-30",
      "h": [
       11,
@@ -2289,7 +2152,7 @@
     "naturkundemuseum"
    ],
    "neu": "2026-12-05",
-   "best": "2026-12-28"
+   "best": "2026-12-30"
   },
   {
    "c": "ev",
@@ -2372,7 +2235,7 @@
     "weilimdorf-de"
    ],
    "neu": "2026-12-08",
-   "best": "2026-12-28",
+   "best": "2026-12-30",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/34.stuttgarter-silvesterlauf-431937"
   },
   {
@@ -2417,7 +2280,7 @@
     "linden-museum"
    ],
    "neu": "2026-12-08",
-   "best": "2026-12-28",
+   "best": "2026-12-30",
    "u": "https://lindenmuseum.de/wie-der-rabe/"
   },
   {
@@ -2489,7 +2352,7 @@
    ],
    "u": "https://mein-gerlingen.de/gerlingen-eisbahn/",
    "neu": "2026-12-09",
-   "best": "2026-12-28",
+   "best": "2026-12-30",
    "note": "Feiertage: 24./31.12. 10–14 Uhr, 25./26.12. sowie 1./6.1. 11–20 Uhr"
   },
   {
@@ -2634,7 +2497,7 @@
     "weilimdorf-de"
    ],
    "neu": "2026-12-10",
-   "best": "2026-12-28",
+   "best": "2026-12-30",
    "u": "https://www.weilimdorfer-heimatkreis.de/100-jahre-strassenbahn-in-weil-im-dorf-heimatkreis-laedt-zu-ausstellung-matinee-und-festtag-ins-alte-rathaus/"
   },
   {
@@ -2972,7 +2835,7 @@
     "eventfinder-de"
    ],
    "neu": "2026-12-12",
-   "best": "2026-12-28",
+   "best": "2026-12-30",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/der-nussknacker-grand-classic-ballet-die-traditionelle-wintertournee-530750"
   },
   {
@@ -3085,13 +2948,6 @@
     6
    ],
    "x": [
-    {
-     "d": "2026-12-29",
-     "h": [
-      9.5,
-      14
-     ]
-    },
     {
      "d": "2026-12-30",
      "h": [
@@ -3328,10 +3184,11 @@
    "v": true,
    "q": "stuttgart.de Veranstaltungskalender",
    "qid": [
-    "stuttgart-de-veranstaltungskalender"
+    "stuttgart-de-veranstaltungskalender",
+    "kath-kirche-stuttgart-ost"
    ],
    "neu": "2026-12-15",
-   "best": "2026-12-15",
+   "best": "2026-12-30",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/familiengottesdienst-mit-den-sternsingern-und-anschl.neujahrsumtrunk-536230"
   },
   {
@@ -4343,10 +4200,11 @@
    "v": true,
    "q": "Produktionszentrum Tanz+Performance (Produzent), Ticketportale mvp.de/regioactive",
    "qid": [
-    "theaterhaus"
+    "theaterhaus",
+    "produktionszentrum-tanz-performance"
    ],
    "neu": "2026-12-17",
-   "best": "2026-12-17",
+   "best": "2026-12-30",
    "u": "https://www.produktionszentrum.de/calendar/hier-tanze-ich-pippi-oder-das-ulkige-maedchen-mit-den-grossen-schuhen/"
   },
   {
@@ -4536,7 +4394,7 @@
    ],
    "u": "https://www.lift-online.de/e/der-bibabutzemann-1544969/",
    "neu": "2026-12-18",
-   "best": "2026-12-28"
+   "best": "2026-12-30"
   },
   {
    "c": "ev",
@@ -5178,12 +5036,13 @@
    "v": true,
    "q": "stuttgart.de Veranstaltungskalender",
    "qid": [
-    "stuttgart-de-veranstaltungskalender"
+    "stuttgart-de-veranstaltungskalender",
+    "kath-kirche-stuttgart-ost"
    ],
    "note": "Koordinaten ungefähr",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/familiengottesdienst-mit-den-sternsingern-538670",
    "neu": "2026-12-22",
-   "best": "2026-12-28"
+   "best": "2026-12-30"
   },
   {
    "c": "ev",
@@ -5222,12 +5081,13 @@
    "v": true,
    "q": "stuttgart.de Veranstaltungskalender",
    "qid": [
-    "stuttgart-de-veranstaltungskalender"
+    "stuttgart-de-veranstaltungskalender",
+    "kath-kirche-stuttgart-ost"
    ],
    "note": "Koordinaten ungefähr",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/familiengottesdienst-mit-den-sternsingern-539938",
    "neu": "2026-12-22",
-   "best": "2026-12-28"
+   "best": "2026-12-30"
   },
   {
    "c": "ev",
@@ -5266,12 +5126,13 @@
    "v": true,
    "q": "stuttgart.de Veranstaltungskalender (Kath. Pfarramt St. Josef)",
    "qid": [
-    "stuttgart-de-veranstaltungskalender"
+    "stuttgart-de-veranstaltungskalender",
+    "kath-kirche-stuttgart-ost"
    ],
    "note": "Endzeit im Kalender als 0:00, Dauer geschätzt; Eucharistiefeier, kein reiner Familiengottesdienst",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/st.josef-eucharistiefeier-mit-den-sternsingern-539199",
    "neu": "2026-12-22",
-   "best": "2026-12-28"
+   "best": "2026-12-30"
   },
   {
    "c": "ev",
@@ -6077,7 +5938,7 @@
     "fellbach-jugendtechnikschule-stadtfeste"
    ],
    "neu": "2026-12-24",
-   "best": "2026-12-28",
+   "best": "2026-12-30",
    "u": "https://www.fellbach.de/de/Kultur,Genuss,Wein/Feste-und-Veranstaltungen/Veranstaltungskalender"
   },
   {
@@ -6311,10 +6172,11 @@
    "v": true,
    "q": "stuttgart.de Veranstaltungskalender",
    "qid": [
-    "stuttgart-de-veranstaltungskalender"
+    "stuttgart-de-veranstaltungskalender",
+    "kath-kirche-stuttgart-ost"
    ],
    "neu": "2026-12-26",
-   "best": "2026-12-28",
+   "best": "2026-12-30",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/salvator-eucharistiefeier-mit-den-sternsingern-539197"
   },
   {
@@ -6569,13 +6431,6 @@
    ],
    "x": [
     {
-     "d": "2026-12-29",
-     "h": [
-      9.75,
-      14
-     ]
-    },
-    {
      "d": "2026-12-30",
      "h": [
       9.75,
@@ -6668,7 +6523,7 @@
    "px": "🧦 Stoppersocken Pflicht",
    "u": "https://sportvg-feuerbach.de/vitarena/offene-bewegungszeiten-in-der-weihnachtszeit",
    "neu": "2026-12-27",
-   "best": "2026-12-28"
+   "best": "2026-12-30"
   },
   {
    "c": "ev",
@@ -6845,7 +6700,7 @@
    ],
    "u": "https://www.lwkstuttgart.de/termine/kinderfasching,251.html",
    "neu": "2026-12-27",
-   "best": "2026-12-27"
+   "best": "2026-12-30"
   },
   {
    "c": "ev",
@@ -7102,7 +6957,7 @@
     "lift-kinderkalender"
    ],
    "neu": "2026-12-28",
-   "best": "2026-12-28",
+   "best": "2026-12-30",
    "u": "https://www.lift-online.de/e/ditzinger-weihnachtscircus-1542312/",
    "note": "Spielt laut Stuttgarter Zeitung (23.12.) bis 10. Januar in den ganzen Ferien; belegt ist Mo 28.12. 16 Uhr (LIFT) – weitere Vorstellungszeiten und Preise beim Zirkus prüfen.",
    "px": "🎪 Warm anziehen, im Zelt kann es kühl sein",
@@ -7161,7 +7016,7 @@
    ],
    "neu": "2026-12-28",
    "best": "2026-12-28",
-   "u_versucht": "2026-12-28",
+   "u_versucht": "2026-12-30",
    "note": "Termine aus der Terminliste auf stuttgart-nordstern.de (Startseite, Detailseite Sternsingeraktion 2027 nicht im Abruf). Ende geschätzt. Adresse der Kirche nicht geprüft (Gemeinde-Nachbarschaftshilfe St. Antonius: Tellstraße 8). stuttgart.de listet zudem 'Eucharistiefeier mit den Sternsingern' 06.01.2027 unter Zuffenhausen (…-540099, Ort nicht im Abruf)",
    "px": "⭐ Hauptprobe der Sternsinger Sa 2.1. 10 Uhr im Gemeindezentrum Zur Hl. Dreifaltigkeit"
   },
@@ -7224,13 +7079,6 @@
     10
    ],
    "x": [
-    {
-     "d": "2026-12-29",
-     "h": [
-      16,
-      18
-     ]
-    },
     {
      "d": "2026-12-30",
      "h": [
@@ -7334,7 +7182,7 @@
     "eventfinder-de"
    ],
    "neu": "2026-12-29",
-   "best": "2026-12-28",
+   "best": "2026-12-30",
    "u": "https://www.mvp.de/baden-wuerttemberg/veranstaltungen/fellbacher-weihnachtscircus-festplatz-schmiden-fellbach/"
   },
   {
@@ -7504,7 +7352,8 @@
     "burgerverein-zazenhausen"
    ],
    "neu": "2026-12-29",
-   "best": "2026-12-28"
+   "best": "2026-12-28",
+   "u_versucht": "2026-12-30"
   },
   {
    "c": "ev",
@@ -7573,7 +7422,7 @@
     "stz-familie-instagram"
    ],
    "neu": "2026-12-29",
-   "best": "2026-12-29",
+   "best": "2026-12-30",
    "u": "https://wichtelweg.de/",
    "px": "🥾 Nach Regen matschig, Trage statt Kinderwagen",
    "auto": true
@@ -7613,7 +7462,7 @@
    "q": "Dorfgemeinschaft Dachtel / Stuttgarter Zeitung",
    "qid": [],
    "neu": "2026-12-29",
-   "best": "2026-12-29",
+   "best": "2026-12-30",
    "u": "https://www.stuttgarter-zeitung.de/lokales/boeblingen/weihnachtlicher-rundweg-warum-in-dachtel-ploetzlich-ueberall-kleine-wichtelhaeuser-stehen-79887457.html",
    "auto": true
   },
@@ -7718,13 +7567,6 @@
    ],
    "x": [
     {
-     "d": "2026-12-29",
-     "h": [
-      9,
-      17
-     ]
-    },
-    {
      "d": "2026-12-30",
      "h": [
       9,
@@ -7797,13 +7639,6 @@
     10
    ],
    "x": [
-    {
-     "d": "2026-12-29",
-     "h": [
-      14,
-      18
-     ]
-    },
     {
      "d": "2026-12-30",
      "h": [
@@ -8283,7 +8118,534 @@
     "wir-sind-feuerbach-stadtteil-account-instagram"
    ],
    "neu": "2026-12-29",
-   "best": "2026-12-29"
+   "best": "2026-12-29",
+   "u_versucht": "2026-12-30"
+  },
+  {
+   "c": "ev",
+   "n": "Es klopft bei Wanja in der Nacht – Bilderbuchshow in der Stadtteilbibliothek Stammheim",
+   "b": "Stammheim (Stadtteilbibliothek, Kornwestheimer Straße 7)",
+   "wo": "Stadtteilbibliothek",
+   "ll": [
+    48.8487,
+    9.157
+   ],
+   "t": "in",
+   "a": [
+    3,
+    8
+   ],
+   "x": [
+    {
+     "d": "2027-01-12",
+     "h": null
+    }
+   ],
+   "hl": "Bilderbuch auf Leinwand sehen",
+   "cost": "vermutlich kostenlos",
+   "k": [
+    "Bilderbuchshow nach dem Buch von Tilde Michels mit Bildern von Reinhard Michl: Fuchs, Hase und Bär suchen im Schneesturm Schutz bei Wanja"
+   ],
+   "chips": [
+    "Bilderbuch",
+    "Zuhören",
+    "Bibliothek"
+   ],
+   "e": "Kurzer Nachmittagstermin in der Stammheimer Bücherei",
+   "v": true,
+   "q": "stuttgart.de Veranstaltungskalender",
+   "qid": [
+    "stuttgart-de-veranstaltungskalender"
+   ],
+   "neu": "2026-12-30",
+   "best": "2026-12-30",
+   "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/es-klopft-bei-wanja-in-der-nacht-von-reinhard-michl-535722",
+   "note": "Datum und Ort laut stuttgart.de-Liste (Suche Vorlesen + Bibliotheksseite Stammheim); Detailseite nicht lesbar – Uhrzeit, Alter und Preis nicht belegt (Alter geschätzt), Koordinaten ungefähr."
+  },
+  {
+   "c": "ev",
+   "n": "Lieselotte macht nicht mit – Bilderbuchshow in der Stadtteilbibliothek Stammheim",
+   "b": "Stammheim (Stadtteilbibliothek, Kornwestheimer Straße 7)",
+   "wo": "Stadtteilbibliothek",
+   "ll": [
+    48.8487,
+    9.157
+   ],
+   "t": "in",
+   "a": [
+    3,
+    8
+   ],
+   "x": [
+    {
+     "d": "2027-01-26",
+     "h": null
+    }
+   ],
+   "hl": "Bilderbuch auf Leinwand sehen",
+   "cost": "vermutlich kostenlos",
+   "k": [
+    "Bilderbuchshow nach dem Buch von Alexander Steffensmeier über die eigensinnige Kuh Lieselotte"
+   ],
+   "chips": [
+    "Bilderbuch",
+    "Zuhören",
+    "Bibliothek"
+   ],
+   "e": "Kurzer Nachmittagstermin in der Stammheimer Bücherei",
+   "v": true,
+   "q": "stuttgart.de Veranstaltungskalender",
+   "qid": [
+    "stuttgart-de-veranstaltungskalender"
+   ],
+   "neu": "2026-12-30",
+   "best": "2026-12-30",
+   "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/lieselotte-macht-nicht-mit-von-alexander-steffensmeier-540395",
+   "note": "Datum und Ort laut stuttgart.de-Liste (Suche Vorlesen + Bibliotheksseite Stammheim); Detailseite nicht lesbar – Uhrzeit, Alter und Preis nicht belegt (Alter geschätzt), Koordinaten ungefähr."
+  },
+  {
+   "c": "ev",
+   "n": "Dschungelbuch – das Musical in der Filharmonie Filderstadt",
+   "b": "Umland (Filderstadt-Bernhausen, Filharmonie, Tübinger Str. 40)",
+   "wo": "Filharmonie Filderstadt",
+   "ll": [
+    48.6728,
+    9.2133
+   ],
+   "t": "in",
+   "a": [
+    4,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-23",
+     "h": [
+      15,
+      17
+     ]
+    }
+   ],
+   "hl": "Familienmusical anschauen",
+   "cost": "ab 34 €, ermäßigt für Kinder 0–14 J.",
+   "k": [
+    "Theater Liberi spielt Mogli, Balu und Baghira als Familienmusical, ab 4 J.",
+    "Dauer 2 Std. inkl. 25 Min. Pause"
+   ],
+   "chips": [
+    "Musical",
+    "Dschungelbuch",
+    "Familie"
+   ],
+   "e": "Einlass 1 Std. vorher; Gastveranstaltung, Tickets über Vorverkauf.",
+   "v": true,
+   "q": "Filharmonie Filderstadt (Veranstaltungsliste)",
+   "qid": [
+    "filharmonie-filderstadt"
+   ],
+   "neu": "2026-12-30",
+   "best": "2026-12-30",
+   "u": "https://www.filharmonie-filderstadt.de/veranstaltungen.html",
+   "note": "Ende aus Dauer 2 Std. (mvp.de). Detailseite https://www.filharmonie-filderstadt.de/kultur/kultur-veranstaltungen/detail/dschungelbuch-das-musical-1.html nicht im Abruf; ll wie Findus-Eintrag (Tübinger Str. 40)."
+  },
+  {
+   "c": "ev",
+   "n": "Birkacher Neujahrsfeuer mit Laternen-Sternlauf",
+   "b": "Birkach",
+   "wo": "Birkacher Feld",
+   "ll": [
+    48.719,
+    9.2
+   ],
+   "t": "out",
+   "a": [
+    0,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-15",
+     "h": [
+      17.5,
+      19.5
+     ]
+    }
+   ],
+   "hl": "Laternenlauf zum Feuer",
+   "cost": "frei (Verpflegung gegen Bezahlung)",
+   "k": [
+    "Sternlauf mit Laternen ab 17:30 Uhr von drei Startpunkten (Parkplatz Grundschule Birkach, Karlshofstraße Steckfeld, Spielplatz Asemwald) zum Birkacher Feld",
+    "Gegen 18 Uhr wird das große Neujahrsfeuer der Freiwilligen Feuerwehr entzündet, dazu Kinderpunsch und Würstchen"
+   ],
+   "chips": [
+    "Feuerwehr",
+    "Laterne",
+    "Feuer",
+    "Draußen"
+   ],
+   "e": "Nachbarschaftstreff mit Glühwein zum Jahresbeginn",
+   "v": true,
+   "q": "stuttgart.de Veranstaltungskalender (per WebSearch gefunden und gelesen)",
+   "qid": [
+    "stuttgart-de-veranstaltungskalender"
+   ],
+   "neu": "2026-12-30",
+   "best": "2026-12-30",
+   "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/birkacher-neujahrsfeuer-gemeinsam-ins-neue-jahr-539983",
+   "note": "Ende geschätzt (Seite nennt keins). Ort: Birkacher Feld beim Treffpunkt Drei Linden, keine Straßenadresse; Koordinaten ungefähr. Veranstalter Freiwillige Feuerwehr Abt. Birkach. 7. Auflage"
+  },
+  {
+   "c": "ev",
+   "n": "Familiengottesdienst mit Sternsinger-Aussendung in Christus König Vaihingen",
+   "b": "Vaihingen (Kath. Kirche Christus König, Fanny-Leicht-Straße 29)",
+   "wo": "Christus König",
+   "ll": [
+    48.734,
+    9.111
+   ],
+   "t": "in",
+   "a": [
+    0,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-03",
+     "h": [
+      10,
+      11
+     ]
+    }
+   ],
+   "hl": "Sternsinger aussenden",
+   "cost": "frei",
+   "k": [
+    "Sonntagsgottesdienst als Familien- und Jugendgottesdienst, die Sternsinger werden ausgesandt"
+   ],
+   "chips": [
+    "Sternsinger",
+    "Gottesdienst",
+    "Familie"
+   ],
+   "e": "Familiengottesdienst zum Jahresbeginn, Sternsinger bringen den Segen",
+   "v": true,
+   "q": "Gottesdienstkalender der kath. Kirche Stuttgart (kath-kirche-stuttgart-ost.de) lesbar",
+   "qid": [
+    "kath-kirche-stuttgart-ost"
+   ],
+   "neu": "2026-12-30",
+   "best": "2026-12-30",
+   "u": "https://www.kath-kirche-stuttgart-ost.de/gottesdienste",
+   "note": "Beginn 10 Uhr, Ende geschätzt; Koordinaten ungefähr nach Adresse Fanny-Leicht-Straße 29, 70563 Stuttgart"
+  },
+  {
+   "c": "ev",
+   "n": "Ökumenischer Gottesdienst mit Kindergottesdienst in St. Antonius Hohenheim",
+   "b": "Plieningen (Hohenheim, Kath. Kirche St. Antonius, Paracelsusstraße 87)",
+   "wo": "St. Antonius",
+   "ll": [
+    48.713,
+    9.213
+   ],
+   "t": "in",
+   "a": [
+    0,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-06",
+     "h": [
+      11,
+      12
+     ]
+    }
+   ],
+   "hl": "Kindergottesdienst feiern",
+   "cost": "frei",
+   "k": [
+    "Ökumenischer Gottesdienst zu Erscheinung des Herrn (Dreikönig) mit Kindergottesdienst"
+   ],
+   "chips": [
+    "Dreikönig",
+    "Gottesdienst",
+    "Kinder"
+   ],
+   "e": "Familiengottesdienst zum Jahresbeginn, Sternsinger bringen den Segen",
+   "v": true,
+   "q": "Gottesdienstkalender der kath. Kirche Stuttgart (kath-kirche-stuttgart-ost.de) lesbar",
+   "qid": [
+    "kath-kirche-stuttgart-ost"
+   ],
+   "neu": "2026-12-30",
+   "best": "2026-12-30",
+   "u": "https://www.kath-kirche-stuttgart-ost.de/gottesdienste",
+   "note": "Koordinaten ungefähr nach Adresse Paracelsusstraße 87, 70599 Stuttgart; Sternsinger nicht ausdrücklich genannt"
+  },
+  {
+   "c": "ev",
+   "n": "Familiengottesdienst mit den Sternsingern in St. Josef Heslach",
+   "b": "Süd (Heslach, Gemeindesaal St. Josef, Finkenstraße 39)",
+   "wo": "St. Josef Heslach",
+   "ll": [
+    48.7605,
+    9.1555
+   ],
+   "t": "in",
+   "a": [
+    0,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-06",
+     "h": [
+      10.5,
+      11.5
+     ]
+    }
+   ],
+   "hl": "Sternsinger erleben",
+   "cost": "frei",
+   "k": [
+    "Familiengottesdienst zur Erscheinung des Herrn mit den Sternsingern im Gemeindesaal",
+    "Anschließend kleines Mittagessen"
+   ],
+   "chips": [
+    "Sternsinger",
+    "Dreikönig",
+    "Mittagessen"
+   ],
+   "e": "Familiengottesdienst zum Jahresbeginn, Sternsinger bringen den Segen",
+   "v": true,
+   "q": "Gottesdienstkalender der kath. Kirche Stuttgart (kath-kirche-stuttgart-ost.de) lesbar",
+   "qid": [
+    "kath-kirche-stuttgart-ost"
+   ],
+   "neu": "2026-12-30",
+   "best": "2026-12-30",
+   "u": "https://www.kath-kirche-stuttgart-ost.de/gottesdienste",
+   "note": "Im Gemeindesaal Finkenstr. 39 (Kirche Finkenstr. 36); Koordinaten ungefähr"
+  },
+  {
+   "c": "ev",
+   "n": "Familiengottesdienst mit den Sternsingern in Zum Guten Hirten Stammheim",
+   "b": "Stammheim (Kath. Kirche Zum Guten Hirten, Melchiorstraße 18)",
+   "wo": "Zum Guten Hirten",
+   "ll": [
+    48.8505,
+    9.1545
+   ],
+   "t": "in",
+   "a": [
+    0,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-06",
+     "h": [
+      9.5,
+      10.5
+     ]
+    }
+   ],
+   "hl": "Sternsinger erleben",
+   "cost": "frei",
+   "k": [
+    "Familiengottesdienst (Eucharistiefeier) mit den Sternsingern an Dreikönig"
+   ],
+   "chips": [
+    "Sternsinger",
+    "Dreikönig",
+    "Familie"
+   ],
+   "e": "Familiengottesdienst zum Jahresbeginn, Sternsinger bringen den Segen",
+   "v": true,
+   "q": "Gottesdienstkalender der kath. Kirche Stuttgart (kath-kirche-stuttgart-ost.de) lesbar",
+   "qid": [
+    "kath-kirche-stuttgart-ost"
+   ],
+   "neu": "2026-12-30",
+   "best": "2026-12-30",
+   "u": "https://www.kath-kirche-stuttgart-ost.de/gottesdienste",
+   "note": "Beginn 9:30 Uhr, Ende geschätzt; Koordinaten ungefähr nach Adresse Melchiorstraße 18, 70439 Stuttgart"
+  },
+  {
+   "c": "ev",
+   "n": "Gottesdienst mit Kindergottesdienst und Sternsingern in Herz Jesu Gaisburg",
+   "b": "Ost (Gaisburg, Kath. Kirche Herz Jesu, Schurwaldstraße 1)",
+   "wo": "Herz Jesu",
+   "ll": [
+    48.7848,
+    9.2165
+   ],
+   "t": "in",
+   "a": [
+    0,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-06",
+     "h": [
+      11,
+      12
+     ]
+    }
+   ],
+   "hl": "Kindergottesdienst feiern",
+   "cost": "frei",
+   "k": [
+    "Eucharistiefeier mit den Sternsingern an Dreikönig, mit Kindergottesdienst"
+   ],
+   "chips": [
+    "Sternsinger",
+    "Dreikönig",
+    "Kinder"
+   ],
+   "e": "Familiengottesdienst zum Jahresbeginn, Sternsinger bringen den Segen",
+   "v": true,
+   "q": "Gottesdienstkalender der kath. Kirche Stuttgart (kath-kirche-stuttgart-ost.de) lesbar",
+   "qid": [
+    "kath-kirche-stuttgart-ost"
+   ],
+   "neu": "2026-12-30",
+   "best": "2026-12-30",
+   "u": "https://www.kath-kirche-stuttgart-ost.de/gottesdienste",
+   "note": "Koordinaten ungefähr nach Adresse Schurwaldstraße 1, 70186 Stuttgart"
+  },
+  {
+   "c": "ev",
+   "n": "Gottesdienst mit Kindergottesdienst und Sternsingern in St. Nikolaus",
+   "b": "Ost (Stöckach, Kath. Kirche St. Nikolaus, Werastraße 120)",
+   "wo": "St. Nikolaus",
+   "ll": [
+    48.786,
+    9.1935
+   ],
+   "t": "in",
+   "a": [
+    0,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-06",
+     "h": [
+      11,
+      12
+     ]
+    }
+   ],
+   "hl": "Kindergottesdienst feiern",
+   "cost": "frei",
+   "k": [
+    "Eucharistiefeier mit den Sternsingern an Dreikönig, mit Kindergottesdienst"
+   ],
+   "chips": [
+    "Sternsinger",
+    "Dreikönig",
+    "Kinder"
+   ],
+   "e": "Familiengottesdienst zum Jahresbeginn, Sternsinger bringen den Segen",
+   "v": true,
+   "q": "Gottesdienstkalender der kath. Kirche Stuttgart (kath-kirche-stuttgart-ost.de) lesbar",
+   "qid": [
+    "kath-kirche-stuttgart-ost"
+   ],
+   "neu": "2026-12-30",
+   "best": "2026-12-30",
+   "u": "https://www.kath-kirche-stuttgart-ost.de/gottesdienste",
+   "note": "Beginn 11 Uhr, Ende geschätzt; Koordinaten ungefähr nach Adresse Werastraße 120, 70190 Stuttgart"
+  },
+  {
+   "c": "ev",
+   "n": "Ökumenischer Gottesdienst mit Aussendung der Sternsinger in St. Clemens Botnang",
+   "b": "Botnang (Kath. Kirche St. Clemens, Lortzingstraße 21)",
+   "wo": "St. Clemens",
+   "ll": [
+    48.7775,
+    9.1235
+   ],
+   "t": "in",
+   "a": [
+    0,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-01",
+     "h": [
+      15,
+      16
+     ]
+    }
+   ],
+   "hl": "Sternsinger aussenden",
+   "cost": "frei",
+   "k": [
+    "Ökumenischer Neujahrsgottesdienst, die Sternsinger werden ausgesandt"
+   ],
+   "chips": [
+    "Sternsinger",
+    "Neujahr",
+    "Gottesdienst"
+   ],
+   "e": "Familiengottesdienst zum Jahresbeginn, Sternsinger bringen den Segen",
+   "v": true,
+   "q": "Gottesdienstkalender der kath. Kirche Stuttgart (kath-kirche-stuttgart-ost.de) lesbar",
+   "qid": [
+    "kath-kirche-stuttgart-ost"
+   ],
+   "neu": "2026-12-30",
+   "best": "2026-12-30",
+   "u": "https://www.kath-kirche-stuttgart-ost.de/gottesdienste",
+   "note": "Beginn 15 Uhr, Ende geschätzt; Koordinaten ungefähr nach Adresse Lortzingstraße 21, 70195 Stuttgart"
+  },
+  {
+   "c": "ev",
+   "n": "Kinderfasching der CVB Wobachspatzen in der Aurainhalle",
+   "b": "Umland (Bietigheim-Bissingen, Aurainhalle, Im Aurain 3)",
+   "wo": "Aurainhalle Bietigheim-Bissingen",
+   "ll": [
+    48.959,
+    9.129
+   ],
+   "t": "in",
+   "a": [
+    3,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-23",
+     "h": [
+      14.5,
+      17.5
+     ]
+    }
+   ],
+   "hl": "verkleidet feiern",
+   "cost": "Kinder 2,50 €, Erwachsene 5 €",
+   "k": [
+    "Kinderfasching des Carnevalvereins Wobachspatzen, Saalöffnung 13:31 Uhr, Beginn 14:31 Uhr"
+   ],
+   "chips": [
+    "Fasching",
+    "Verkleiden",
+    "Tanzen"
+   ],
+   "e": "Günstiger Vereinsfasching, Eltern feiern mit",
+   "v": true,
+   "q": "LWK-Terminkalender (Detailseite im Abruf lesbar)",
+   "qid": [
+    "lwk-stuttgart"
+   ],
+   "neu": "2026-12-30",
+   "best": "2026-12-30",
+   "u": "https://www.lwkstuttgart.de/termine/kinderfasching-cvb-wobachspatzen-60-e-v,276.html",
+   "note": "Ende geschätzt; Koordinaten ungefähr nach Adresse Im Aurain 3, 74321 Bietigheim-Bissingen"
   }
  ],
  "radar": [
