@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:42",
+ "updated": "2027-01-01T05:46",
  "fenster_tage": 7,
  "hinweis": "events: werden auf der Seite angezeigt (Datum in x oder Zeitraum in d). radar: wiederkehrende/angekündigte Termine ohne bestätigtes Datum – werden nicht angezeigt, sondern vom täglichen Update geprüft und bei Bestätigung nach events verschoben.",
  "events": [
@@ -2229,7 +2229,7 @@
     "stuttgart-de-veranstaltungskalender"
    ],
    "neu": "2026-12-10",
-   "best": "2026-12-31",
+   "best": "2027-01-01",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/leseohren-aufgeklappt-eine-geschichte-nur-fuer-dich-537214"
   },
   {
@@ -2590,7 +2590,7 @@
     "rausgegangen-de"
    ],
    "neu": "2026-12-12",
-   "best": "2026-12-31",
+   "best": "2027-01-01",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/strotmanns-familientag-504890"
   },
   {
@@ -2684,7 +2684,7 @@
     "feuerbach-de"
    ],
    "neu": "2026-12-12",
-   "best": "2026-12-31",
+   "best": "2027-01-01",
    "u": "https://www.feuerbach.de/aktuelles/news/2026/12/09/alle-termine-im-dezember-und-januar",
    "note": "Zweiter Termin Mo 11.01.2027, 9:45 Uhr (laut Satyagraha-Terminliste auf feuerbach.de); Anmeldung info@klotz-musik.de"
   },
@@ -4285,7 +4285,7 @@
    ],
    "u": "https://www.kindaling.de/kinderkonzerte/neujahrs-babykonzert-stuttgart-liederkranzsaal/stuttgart-botnang",
    "neu": "2026-12-18",
-   "best": "2026-12-31"
+   "best": "2027-01-01"
   },
   {
    "c": "ev",
@@ -4330,7 +4330,7 @@
    ],
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/hase-hibiskus-und-der-schnupfenschnaeuz-538768",
    "neu": "2026-12-19",
-   "best": "2026-12-31"
+   "best": "2027-01-01"
   },
   {
    "c": "ev",
@@ -4678,7 +4678,7 @@
     "faz-nord"
    ],
    "neu": "2026-12-21",
-   "best": "2026-12-31",
+   "best": "2027-01-01",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/offener-treff-gedichte-fuer-wichte-537105",
    "note": "Donnerstags 10–12 Uhr außer in den Schulferien; 24.12. steht im Stadtkalender, widerspricht aber „außer in den Schulferien“ – nicht aufgenommen. Hinweis auf die Reihe aus Elternzeitung Luftballon (Dez. 2026, Foto von Nicolas)."
   },
@@ -4849,7 +4849,7 @@
    "note": "Koordinaten ungefähr",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/familiengottesdienst-mit-den-sternsingern-538670",
    "neu": "2026-12-22",
-   "best": "2026-12-31"
+   "best": "2027-01-01"
   },
   {
    "c": "ev",
@@ -4894,7 +4894,7 @@
    "note": "Koordinaten ungefähr",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/familiengottesdienst-mit-den-sternsingern-539938",
    "neu": "2026-12-22",
-   "best": "2026-12-31"
+   "best": "2027-01-01"
   },
   {
    "c": "ev",
@@ -4939,7 +4939,7 @@
    "note": "Endzeit im Kalender als 0:00, Dauer geschätzt; Eucharistiefeier, kein reiner Familiengottesdienst",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/st.josef-eucharistiefeier-mit-den-sternsingern-539199",
    "neu": "2026-12-22",
-   "best": "2026-12-31"
+   "best": "2027-01-01"
   },
   {
    "c": "ev",
@@ -5997,7 +5997,7 @@
     "kath-kirche-stuttgart-ost"
    ],
    "neu": "2026-12-26",
-   "best": "2026-12-31",
+   "best": "2027-01-01",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/salvator-eucharistiefeier-mit-den-sternsingern-539197"
   },
   {
@@ -6050,7 +6050,7 @@
    ],
    "u": "https://www.theater-stuttgart.de/spielplan/die-schneekoenigin-auf-russisch-in-russischer-sprache/",
    "neu": "2026-12-26",
-   "best": "2026-12-31"
+   "best": "2027-01-01"
   },
   {
    "c": "ev",
@@ -6703,7 +6703,7 @@
     "lift-kinderkalender"
    ],
    "neu": "2026-12-28",
-   "best": "2026-12-31",
+   "best": "2027-01-01",
    "u": "https://www.lift-online.de/e/ein-geschenk-fuer-den-koenig-1549332/",
    "note": "Ende und Preis nicht angegeben (ca. 45 Min. und kostenlos angenommen)"
   },
@@ -7942,7 +7942,10 @@
    "x": [
     {
      "d": "2027-01-12",
-     "h": null
+     "h": [
+      16,
+      17
+     ]
     }
    ],
    "hl": "Bilderbuch auf Leinwand sehen",
@@ -7962,7 +7965,7 @@
     "stuttgart-de-veranstaltungskalender"
    ],
    "neu": "2026-12-30",
-   "best": "2026-12-31",
+   "best": "2027-01-01",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/es-klopft-bei-wanja-in-der-nacht-von-reinhard-michl-535722",
    "note": "Datum und Ort laut stuttgart.de-Liste (Suche Vorlesen + Bibliotheksseite Stammheim); Detailseite nicht lesbar – Uhrzeit, Alter und Preis nicht belegt (Alter geschätzt), Koordinaten ungefähr."
   },
@@ -7983,7 +7986,10 @@
    "x": [
     {
      "d": "2027-01-26",
-     "h": null
+     "h": [
+      16,
+      17
+     ]
     }
    ],
    "hl": "Bilderbuch auf Leinwand sehen",
@@ -8003,7 +8009,7 @@
     "stuttgart-de-veranstaltungskalender"
    ],
    "neu": "2026-12-30",
-   "best": "2026-12-31",
+   "best": "2027-01-01",
    "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/lieselotte-macht-nicht-mit-von-alexander-steffensmeier-540395",
    "note": "Datum und Ort laut stuttgart.de-Liste (Suche Vorlesen + Bibliotheksseite Stammheim); Detailseite nicht lesbar – Uhrzeit, Alter und Preis nicht belegt (Alter geschätzt), Koordinaten ungefähr."
   },
@@ -8499,7 +8505,7 @@
   {
    "c": "ev",
    "neu": "2026-12-31",
-   "best": "2026-12-31",
+   "best": "2027-01-01",
    "n": "Leseohren aufgeklappt in der Stadtteilbibliothek Weilimdorf",
    "b": "Weilimdorf (Stadtteilbibliothek, Löwen-Markt 1)",
    "wo": "Stadtteilbibliothek",
