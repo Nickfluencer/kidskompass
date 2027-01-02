@@ -188,7 +188,8 @@
    "qid": [
     "stuttgart-de-veranstaltungskalender",
     "stadtpalais",
-    "miss-talina-instagram"
+    "miss-talina-instagram",
+    "rausmacherin-instagram"
    ],
    "best": "2027-01-02",
    "skip": [
@@ -458,7 +459,8 @@
     "lift-kinderkalender",
     "wilhelma-aktionstage",
     "stuttgart-tourist-de",
-    "stuttgarter-zeitung-familie"
+    "stuttgarter-zeitung-familie",
+    "rausmacherin-instagram"
    ],
    "best": "2027-01-02"
   },
@@ -9505,6 +9507,129 @@
    "u": "https://www.theater-stuttgart.de/spielplan/eine-reise-mit-geschichten-2/",
    "neu": "2027-01-02",
    "best": "2027-01-02"
+  },
+  {
+   "c": "ev",
+   "n": "Riesenrad auf dem Schlossplatz",
+   "b": "Mitte (Ehrenhof Neues Schloss)",
+   "wo": "Schlossplatz",
+   "ll": [
+    48.7783,
+    9.1806
+   ],
+   "t": "out",
+   "a": [
+    2,
+    10
+   ],
+   "d": [
+    "2027-01-02",
+    "2027-01-06"
+   ],
+   "o": {
+    "0": [
+     11,
+     20
+    ],
+    "1": [
+     11,
+     20
+    ],
+    "2": [
+     11,
+     20
+    ],
+    "3": [
+     11,
+     20
+    ],
+    "6": [
+     11,
+     21
+    ]
+   },
+   "hl": "Riesenrad fahren",
+   "cost": "Erwachsene 8 €, ermäßigt 6 €",
+   "k": [
+    "Gondelfahrt mit Blick aus 58 Metern Höhe über die Innenstadt, letzte Tage bis 6. Januar"
+   ],
+   "chips": [
+    "Riesenrad",
+    "Aussicht",
+    "Lichter",
+    "Staunen"
+   ],
+   "e": "Direkt neben der Rollschuhbahn, bei Dunkelheit besonders schön.",
+   "note": "Sa 2.1. 11–21 Uhr, So 3.1. bis Mi 6.1. 11–20 Uhr; bei Veranstaltungen im Neuen Schloss abweichende Zeiten möglich (stuttgart.riesenrad.info)",
+   "v": true,
+   "q": "Instagram @rausmacherin / stuttgart.de",
+   "qid": [
+    "rausmacherin-instagram",
+    "stuttgart-de-veranstaltungskalender"
+   ],
+   "u": "https://www.stuttgart.de/veranstaltungskalender/veranstaltungen/riesenrad-auf-dem-schlossplatz-538022.php",
+   "neu": "2027-01-02",
+   "best": "2027-01-02"
+  },
+  {
+   "c": "ev",
+   "n": "Herrenberger Weihnachtscircus auf der Festwiese am Jahnweg",
+   "b": "Umland (Herrenberg)",
+   "wo": "Festwiese Herrenberg",
+   "ll": [
+    48.5999,
+    8.8686
+   ],
+   "t": "in",
+   "a": [
+    3,
+    10
+   ],
+   "x": [
+    {
+     "d": "2027-01-02",
+     "h": [
+      15,
+      17.5
+     ]
+    },
+    {
+     "d": "2027-01-03",
+     "h": [
+      15,
+      17.5
+     ]
+    },
+    {
+     "d": "2027-01-05",
+     "h": [
+      15,
+      17.5
+     ]
+    }
+   ],
+   "hl": "Artisten und Clown bestaunen",
+   "cost": "Tickets ca. 20–49 € über Eventim, Kinderpreise nicht angegeben",
+   "k": [
+    "Weihnachtszirkus im Zelt mit Luftakrobatik, BMX-Stunts und Clown Giuliano, rund zweieinhalb Stunden mit Pause",
+    "vor dem Zelt kleiner Weihnachtsmarkt mit Kindereisenbahn"
+   ],
+   "chips": [
+    "Zirkus",
+    "Artistik",
+    "Clown",
+    "Kindereisenbahn"
+   ],
+   "e": "Weihnachtsmarkt mit Essen und Getränken vor dem Zelt.",
+   "note": "Spielt laut Stuttgarter Zeitung bis 6. Januar; Sa 2.1. und So 3.1. auch 19 Uhr. Zeiten stammen aus dem Ticketverkauf, vorher prüfen; weitere Vorstellungen bei Eventim",
+   "v": false,
+   "q": "Instagram-Story @stzfamilie / Ticketverkauf (Eventim)",
+   "qid": [
+    "stz-familie-instagram"
+   ],
+   "u": "https://oazis.app/de/event/herrenberger-weihnachtscircus-2027-01-03-2-as9",
+   "neu": "2027-01-02",
+   "best": "2027-01-02"
   }
  ],
  "radar": [
@@ -9780,6 +9905,20 @@
    "wann": "21.–31.1.2027",
    "todo": "31.12.: FITZ-Kinderstücke „unsichtbar“ (22.–24.1.), „Ding.“ (27./28.1.), „Sawdust Symphony“ (24./25.1., ab 8) und „WhatAZoo“ (29.–31.1., 1,5–4 J.) eingetragen. Weitere Kinderstücke anderer Spielorte bei Bedarf suchen.",
    "q": "Instagram @fitz.stuttgart / fitz-stuttgart.de/kinder"
+  },
+  {
+   "n": "Herrenberger Weihnachtscircus",
+   "b": "Umland (Herrenberg, Festwiese am Jahnweg)",
+   "wann": "jährlich Mitte Dezember bis 6. Januar",
+   "todo": "Ab Mitte November 2027 Vorstellungszeiten und Preise suchen",
+   "q": "Instagram-Story @stzfamilie, Stuttgarter Zeitung"
+  },
+  {
+   "n": "Riesenrad auf dem Schlossplatz",
+   "b": "Mitte (Ehrenhof Neues Schloss)",
+   "wann": "jährlich Mitte November bis 6. Januar",
+   "todo": "Ab Anfang November 2027 Zeiten und Preise auf stuttgart.de suchen",
+   "q": "Instagram @rausmacherin, stuttgart.de"
   }
  ],
  "schema": {
